@@ -129,11 +129,12 @@ mappings:
       artificial intelligence: at the start of the first interaction each day, at least every
       three hours of continuous interaction or as a persistent disclosure, and in response to
       prompts asking (6-1-1710(3)). For known minors the disclosure must be a persistent
-      visible disclaimer, an intermittent audio disclaimer, or given at the start of each
-      interaction and at least every three hours, and in response to prompts (6-1-1710(2)(a)).
-      Rule 11.2 sets the form. It discloses the interaction; it does not mark generated
-      content, so partial.
+      visible disclaimer for a product with a screen, an intermittent audio disclaimer for a
+      product without one, or given at the start of each interaction and at least every three
+      hours, and in response to prompts (6-1-1710(2)(a)). Rule 11.2 sets the form. It
+      discloses the interaction; it does not mark generated content, so partial.
     reviewer: "PENDING REVIEW"
+
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: "Art.18"
@@ -145,7 +146,8 @@ mappings:
       synthetic content (the Labeling Measures, mapped under CN-GENAI) and to take effective
       measures to tell users they are interacting with an AI service, not a natural person.
       Art.18 para.2 adds dynamic pop-up reminders that content is AI-generated when a user
-      shows over-dependence or addiction, and a reminder after every two hours of continuous
-      use. Judgement call: full, since it covers both content labelling and interaction
-      disclosure.
+      shows over-dependence or addiction, and a reminder about usage time after every two
+      hours of continuous use. Judgement call: full, since it covers both interaction
+      disclosure and, by reference to the Labeling Measures, content labelling; the labelling
+      detail itself is mapped under CN-GENAI.
     reviewer: "PENDING REVIEW"

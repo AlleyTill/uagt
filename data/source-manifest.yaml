@@ -372,8 +372,8 @@ frameworks:
         status: >
           Adopted by the Department of Law on 19 Nov 2026 together with the ADMT rules (see
           US-CO-ADMT); Attorney General opinion requested; not yet published in the Colorado
-          Register or in effect as of 6 Dec 2026. Rule 1.3 makes the rules effective on the
-          date the Secretary of State publishes.
+          Register or in effect as of 6 Dec 2026. Rule 1.3 makes them effective on the
+          effective date the Secretary of State publishes in the Colorado Code of Regulations.
         tracked: true
         notes: >
           Pinned as adopted, as for US-CO-ADMT. Rationales cite them as "Rule n"; refs stay on
@@ -387,30 +387,31 @@ frameworks:
       6-1-1708, a number SB26-189 also used; the Attorney General's adopted rules cite it as
       6-1-1710, and refs here follow the rules. The final C.R.S. numbering was not checked.
       HB26-1263 section 1 adds definitions to 6-1-1701 ((3.5), (10.5), (12.5), (15.3), (15.5),
-      (16.5), (18)). Signed 29 May 2026; the Act took effect 12 Aug 2026 (section 3), its
-      operator duties apply on and after 1 Jan 2027 (6-1-1710(2)-(5)) and annual reporting on
-      and after 1 Jul 2027 (6-1-1710(6)). Scope: a conversational AI service is an AI system
-      accessible to the general public that primarily simulates human conversation and
-      interaction (6-1-1701(3.5)(a)), with twelve exclusions, including developer and research
-      tools, commerce and customer-service assistants, business productivity tools, internal
-      business use, HIPAA covered entities, school tools and embedded features not designed to
-      simulate emotional companionship (6-1-1701(3.5)(b)); Rule 9.2 looks beyond an operator's
-      stated design intent. The duties to minors apply where the operator knows, including by
-      age estimation, that a user is a minor (6-1-1710(1)(c), (2); Rule 10). Enforcement: the
-      Attorney General enforces part 17 through the Colorado Consumer Protection Act and a
-      violation of part 17 is a deceptive trade practice (6-1-1706(1)(a), (2)(a), as enacted
-      by SB26-189); 6-1-1706(1)(b) (exclusive enforcement) and 6-1-1706(3) (notice and cure)
-      name only 6-1-1702 to 6-1-1705 and developers and deployers, so whether they reach
-      operators is unresolved. The X.AI v. Weiser stay (see US-CO-ADMT) covers SB24-205 and
-      legislation replacing or amending it; whether it reaches HB26-1263 is unresolved.
-      Nothing in the section requires disclosure of trade secrets or authorises content
-      moderation inconsistent with the US Constitution (6-1-1710(7)). A separate entry from
-      US-CO-ADMT, which leaves HB26-1263 out.
+      (16.5), (18)). Signed 29 May 2026; the Act took effect 12 Aug 2026 (section 3), the
+      duties to known minors (6-1-1710(2)(a)-(h)) and (3)-(5) apply on and after 1 Jan 2027,
+      while the age-estimation sentences of (2) carry no date of their own and annual
+      reporting on and after 1 Jul 2027 (6-1-1710(6)). Scope: a conversational AI service is
+      an AI system accessible to the general public that primarily simulates human
+      conversation and interaction (6-1-1701(3.5)(a)), with twelve exclusions, including
+      developer and research tools, commerce and customer-service assistants, business
+      productivity tools, internal business use, HIPAA covered entities, school tools and
+      embedded features not designed to simulate emotional companionship (6-1-1701(3.5)(b));
+      Rule 9.2 looks beyond an operator's stated design intent. The duties to minors apply
+      where the operator knows, including by age estimation, that a user is a minor
+      (6-1-1710(1)(c), (2); Rule 10). Enforcement: the Attorney General enforces part 17
+      through the Colorado Consumer Protection Act and a violation of part 17 is a deceptive
+      trade practice (6-1-1706(1)(a), (2)(a), as enacted by SB26-189); 6-1-1706(1)(b)
+      (exclusive enforcement) and 6-1-1706(3) (notice and cure) name only 6-1-1702 to 6-1-1705
+      and developers and deployers, so whether they reach operators is unresolved. The X.AI v.
+      Weiser stay (see US-CO-ADMT) covers SB24-205 and legislation replacing or amending it;
+      whether it reaches HB26-1263 is unresolved. Nothing in the section requires disclosure
+      of trade secrets or authorises content moderation inconsistent with the US Constitution
+      (6-1-1710(7)). A separate entry from US-CO-ADMT, which leaves HB26-1263 out.
 
   # China Anthropomorphic AI Interactive Services Measures - OPTIONAL attached framework. Strong
   # on AI-interaction disclosure and content labelling (MC-D4-04); partial across governance, risk,
   # data, safety and operations for emotional-companion services; none on literacy, documentation,
-  # accuracy, management review, suppliers and model governance.
+  # operator competence, accuracy, testing, management review, suppliers and model governance.
   - id: CN-ANTHRO
     name: "People's Republic of China - Interim Measures for the Management of Anthropomorphic AI Interactive Services (CAC Order No. 21)"
     version: "CAC Order No. 21 (2026)"
@@ -434,12 +435,14 @@ frameworks:
       research without continuing emotional interaction are out of scope (Art.2 para.3).
       Parent laws (Art.1): the Cybersecurity Law, Data Security Law, Personal Information
       Protection Law and the Regulations on the Online Protection of Minors. Penalties under
-      other law, or warnings, orders to rectify and fines of 10,000-100,000 yuan
-      (100,000-200,000 yuan where life or health is harmed) (Art.30). The Measures refer to,
-      but do not restate, the Labeling Measures (Art.18; mapped under CN-GENAI) and the
-      Algorithmic Recommendation Provisions (Art.26; not mapped). A separate entry from
-      CN-GENAI, which proposed it as one (see the CN-GENAI notes). Services may fall under
-      both; each entry maps its own instrument.
+      other law; otherwise warnings, public criticism, orders to rectify within a time limit
+      and possible suspension of account registration or related services, and, on refusal to
+      rectify or in serious cases, an order to stop the service and fines of 10,000-100,000
+      yuan (100,000-200,000 yuan where citizens' life or health is endangered with harmful
+      consequences) (Art.30). The Measures refer to, but do not restate, the Labeling Measures
+      (Art.18; mapped under CN-GENAI) and the Algorithmic Recommendation Provisions (Art.26;
+      not mapped). A separate entry from CN-GENAI, which proposed it as one (see the CN-GENAI
+      notes). Services may fall under both; each entry maps its own instrument.
 
 
 # Companion sources referenced in rationale but not themselves mapped targets. They inform

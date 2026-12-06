@@ -141,6 +141,7 @@ mappings:
       registered or 100,000 monthly active users, where national-security or public-interest
       risks exist, or on notice. Art.23 sets its content, including handling of users' extreme
       situations, user scale, usage time and age structure, and protections for minors and the
-      elderly. It assesses effects on users but is framed as a security assessment, not a
-      fundamental-rights impact assessment.
+      elderly. Unlike the CN-GENAI security assessment (credited under MC-D2-01), its required
+      content looks at effects on users and vulnerable groups, so it is credited here; it is
+      still framed as a security assessment, not a fundamental-rights impact assessment.
     reviewer: "PENDING REVIEW"

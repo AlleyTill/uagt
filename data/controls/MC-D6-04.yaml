@@ -128,13 +128,13 @@ mappings:
     reviewer: "PENDING REVIEW"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
-    ref: "Art.22(1)"
-    label: "Security assessment at launch"
-    relationship: partial
-    confidence: low
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
     rationale: >
-      Art.22(1) requires a security assessment before launch or when functions are added,
-      covering the safety measures in place (Art.23(1)). Art.28 encourages, but does not
-      require, security testing in an AI sandbox platform. An assessment, not defined testing
-      and validation against criteria. Judgement call: partial rather than none.
+      No testing or validation duty. The security assessment due on launch or when functions
+      are added (Art.22(1)) covers the state of safety measures (Art.23(1)) but sets no test
+      criteria (credited under MC-D2-02, as CN-GENAI treats its security assessment). Art.28
+      only encourages security testing in an AI sandbox platform.
     reviewer: "PENDING REVIEW"

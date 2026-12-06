@@ -134,15 +134,18 @@ mappings:
     rationale: >
       The Act constrains design: no points or similar rewards at unpredictable intervals to
       drive a known minor's engagement (6-1-1710(2)(b); Rule 12.2 lists leaderboards, badges,
-      streaks and similar features), measures against responses that simulate emotional
-      dependence, including explicit claims to be human or sentient and romantic role-play
-      (6-1-1710(2)(d)), and no claims of licensed-professional equivalence (6-1-1710(5)). Rule
-      9.2 treats anthropomorphic and sycophantic design as signs that a service simulates
-      companionship. Specific prohibitions, not a design-and-development process.
+      streaks and similar features), for known minors, reasonable measures against responses
+      simulating emotional dependence or isolation from real-world supports, including
+      explicit claims to be human or artificially sentient, statements simulating romantic
+      companionship and adult-minor romantic role-play (6-1-1710(2)(d)), and no claims of
+      licensed-professional equivalence (6-1-1710(5)). Rule 9.2 treats anthropomorphic and
+      sycophantic design as signs that a service simulates companionship. Specific
+      prohibitions, not a design-and-development process.
     reviewer: "PENDING REVIEW"
+
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
-    ref: "Art.8(5)-(6), Art.10 para.2, Art.19"
+    ref: "Art.8(5)-(6), Art.14 para.1, Art.19"
     label: "Design limits: dependence, manipulation, exit"
     relationship: partial
     confidence: medium

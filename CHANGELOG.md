@@ -11,17 +11,17 @@ standard changes, MINOR for added controls/mappings, PATCH for corrections.
 ## [Unreleased]
 
 ### Added — MINOR: China Anthropomorphic AI measures
-- **12th framework: China's Interim Measures for the Management of Anthropomorphic AI Interactive
-  Services** (`CN-ANTHRO`; CAC Order No. 21 with NDRC, MIIT, the Ministry of Public Security and
-  SAMR; published 10 Apr 2026, in force 15 Jul 2026), mapped across all 28 controls against the
-  official Chinese text on cac.gov.cn. Result: **1 full / 20 partial / 7 none** (4% strong; 7 of
-  the 20 partials low confidence). Strong on AI-interaction disclosure and content labelling
-  (`MC-D4-04`, Art.18). Partial on safety management systems and lifecycle risk assessment
-  (`MC-D1-01`, `MC-D2-01`), the security assessment (`MC-D2-02`), algorithm filing (`MC-D1-03`),
-  training data (`MC-D3-01` to `MC-D3-03`), interaction-data protection (`MC-D3-04`), log
-  retention (`MC-D4-03`), crisis intervention (`MC-D6-02`), data security (`MC-D6-03`), design
-  limits on dependence and manipulation (`MC-D6-05`), risk identification in operation (`MC-D7-01`)
-  and major-risk handling (`MC-D7-02`).
+- **12th framework: China's Interim Measures for the Management of Anthropomorphic AI
+  Interactive Services** (`CN-ANTHRO`; CAC Order No. 21 with NDRC, MIIT, the Ministry of Public
+  Security and SAMR; published 10 Apr 2026, in force 15 Jul 2026), mapped across all 28 controls
+  against the official Chinese text on cac.gov.cn. Result: **1 full / 18 partial / 9 none** (4%
+  strong; 5 of the 18 partials low confidence). Strong on AI-interaction disclosure and content
+  labelling (`MC-D4-04`, Art.18). Partial on safety management systems and lifecycle risk
+  assessment (`MC-D1-01`, `MC-D2-01`), the security assessment (`MC-D2-02`), algorithm filing
+  (`MC-D1-03`), training data (`MC-D3-01` to `MC-D3-03`), interaction-data protection
+  (`MC-D3-04`), log retention (`MC-D4-03`), crisis intervention (`MC-D6-02`), data security
+  (`MC-D6-03`), design limits on dependence and manipulation (`MC-D6-05`), risk identification
+  in operation (`MC-D7-01`) and major-risk handling (`MC-D7-02`).
 - Proposed on #8 as a candidate for its own entry; the CN-GENAI notes and the `MC-D2-02` CN-GENAI
   rationale now point to `CN-ANTHRO`. README: twelve frameworks.
 - All 28 mappings carry `reviewer: "PENDING REVIEW"`. Manifest 0.6.0 → 0.7.0.

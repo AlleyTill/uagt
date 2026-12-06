@@ -129,14 +129,13 @@ mappings:
     reviewer: "PENDING REVIEW"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
-    ref: "Art.19"
-    label: "Exit path and interaction settings"
-    relationship: partial
-    confidence: low
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
     rationale: >
-      Art.19 requires an easy exit, stopping promptly when a user asks to leave by window,
-      voice or keyword, and bars obstructing exit through continued interaction; Art.14 para.2
-      requires a minors' mode with reality reminders and time limits. This configures the
-      human-AI interaction; operator competence is addressed only by Art.9's staffing.
-      Judgement call: partial rather than none.
+      The Measures do not address the competence of people overseeing the system; Art.9
+      requires only content-management staff matched to the service. The exit path (Art.19)
+      and minors' mode (Art.14 para.2) are controls for end users, credited under MC-D6-05 and
+      MC-D3-04, as CN-GENAI and US-CO-CHATBOT treat user-facing interaction rules.
     reviewer: "PENDING REVIEW"

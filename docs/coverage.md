@@ -19,7 +19,7 @@ How each framework covers the 28 Master Controls. **Strong** = `full` + `superse
 | Colorado ADMT Act | 1 | 0 | 11 | 0 | 17 | 0 | 4% |
 | China GenAI Measures | 1 | 0 | 18 | 0 | 9 | 0 | 4% |
 | Colorado Chatbot Safety Act | 0 | 0 | 10 | 0 | 18 | 0 | 0% |
-| China Anthropomorphic AI Measures | 1 | 0 | 20 | 0 | 7 | 0 | 4% |
+| China Anthropomorphic AI Measures | 1 | 0 | 18 | 0 | 9 | 0 | 4% |
 
 ## Coverage by domain × framework
 

@@ -83,7 +83,8 @@ without disturbing the anchor mappings, each across all 28 controls:
   emotional-companion AI services. Strong on AI-interaction disclosure and content labelling
   (`MC-D4-04`), partial across governance, risk and security assessment, training data,
   interaction-data privacy, crisis intervention, minors' protection and incident handling, and
-  `none` on literacy, documentation, accuracy, management review, suppliers and model governance.
+  `none` on literacy, documentation, operator competence, accuracy, testing, management review,
+  suppliers and model governance.
 
 Their coverage shape (see [`docs/coverage.md`](docs/coverage.md): anchors 61–64% strong vs.
 the others 0–32%) is itself the analytical point — a security/governance/privacy framework

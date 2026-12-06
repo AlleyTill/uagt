@@ -44,7 +44,7 @@ Source baseline (manifest `0.7.0`, updated 2026-12-06): ISO/IEC 42001 2023, NIST
 | Master Control | ISO/IEC 42001 | NIST AI RMF | EU AI Act | ISO/IEC 27001 | SOC 2 (TSC) | COBIT 2019 | ISO/IEC 27701 | Korea AI Basic Act | Colorado ADMT Act | China GenAI Measures | Colorado Chatbot Safety Act | China Anthropomorphic AI Measures |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **MC-D5-01** Human oversight of AI systems | `A.9.2` (partial) | `GOVERN-3.2` (partial) | `Art.14` (full) | `—` (none) | `—` (none) | `—` (none) | `7.3.9` (partial) | `Art.34(1)(4)` (full) | `C.R.S. 6-1-1705(1)(a)(II)` (partial) | `—` (none) | `—` (none) | `Art.24` (partial) |
-| **MC-D5-02** Operator competence and human-AI configuration | `A.9.4` (partial) | `MAP-3.5` (full) | `Art.26` (full) | `7.2` (partial) | `CC1.4` (partial) | `APO07` (partial) | `—` (none) | `—` (none) | `C.R.S. 6-1-1701(15)` (partial) | `—` (none) | `—` (none) | `Art.19` (partial) |
+| **MC-D5-02** Operator competence and human-AI configuration | `A.9.4` (partial) | `MAP-3.5` (full) | `Art.26` (full) | `7.2` (partial) | `CC1.4` (partial) | `APO07` (partial) | `—` (none) | `—` (none) | `C.R.S. 6-1-1701(15)` (partial) | `—` (none) | `—` (none) | `—` (none) |
 
 ## D6 — Robustness, accuracy & security
 
@@ -53,8 +53,8 @@ Source baseline (manifest `0.7.0`, updated 2026-12-06): ISO/IEC 42001 2023, NIST
 | **MC-D6-01** Accuracy and reliability | `A.6.2.4` (partial) | `MEASURE-2.5` (full) | `Art.15` (full) | `—` (none) | `PI1.5` (partial) | `APO11` (partial) | `—` (none) | `—` (none) | `—` (none) | `GenAI Art.4(5)` (partial) | `—` (none) | `—` (none) |
 | **MC-D6-02** Robustness and safety | `A.6.2.6` (partial) | `MEASURE-2.6` (full) | `Art.15` (full) | `—` (none) | `—` (none) | `BAI04` (partial) | `—` (none) | `Art.32(1)` (partial) | `—` (none) | `GenAI Art.13` (partial) | `C.R.S. 6-1-1710(2)(c)-(f), (4)` (partial) | `Art.13 para.2` (partial) |
 | **MC-D6-03** Security, cybersecurity and resilience | `—` (none) | `MEASURE-2.7` (full) | `Art.15` (full) | `A.8` (superset) | `CC6.1` (superset) | `APO13` (superset) | `—` (none) | `—` (none) | `—` (none) | `GenAI Art.13` (partial) | `—` (none) | `Art.11(2), (6)` (partial) |
-| **MC-D6-04** Verification, validation and testing (TEVV) | `A.6.2.4` (full) | `MEASURE-2.1` (full) | `Art.15` (partial) | `A.8.29` (partial) | `CC8.1` (partial) | `BAI07` (partial) | `—` (none) | `Art.30(3)` (partial) | `—` (none) | `—` (none) | `C.R.S. 6-1-1710(2)(c)-(d)` (partial) | `Art.22(1)` (partial) |
-| **MC-D6-05** Responsible design and development | `A.6.1.3` (full) | `MAP-1.1` (partial) | `Art.16` (partial)<br>`Art.5(1)(ba)-(bb)` (partial) | `A.8.25` (partial) | `CC8.1` (partial) | `BAI03` (partial) | `—` (none) | `Art.27` (partial) | `—` (none) | `GenAI Art.4(2)` (partial) | `C.R.S. 6-1-1710(2)(b), (2)(d), (5)` (partial) | `Art.8(5)-(6), Art.10 para.2, Art.19` (partial) |
+| **MC-D6-04** Verification, validation and testing (TEVV) | `A.6.2.4` (full) | `MEASURE-2.1` (full) | `Art.15` (partial) | `A.8.29` (partial) | `CC8.1` (partial) | `BAI07` (partial) | `—` (none) | `Art.30(3)` (partial) | `—` (none) | `—` (none) | `C.R.S. 6-1-1710(2)(c)-(d)` (partial) | `—` (none) |
+| **MC-D6-05** Responsible design and development | `A.6.1.3` (full) | `MAP-1.1` (partial) | `Art.16` (partial)<br>`Art.5(1)(ba)-(bb)` (partial) | `A.8.25` (partial) | `CC8.1` (partial) | `BAI03` (partial) | `—` (none) | `Art.27` (partial) | `—` (none) | `GenAI Art.4(2)` (partial) | `C.R.S. 6-1-1710(2)(b), (2)(d), (5)` (partial) | `Art.8(5)-(6), Art.14 para.1, Art.19` (partial) |
 
 ## D7 — Lifecycle monitoring & post-market surveillance
 

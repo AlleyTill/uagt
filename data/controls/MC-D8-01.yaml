@@ -125,10 +125,12 @@ mappings:
     relationship: none
     confidence: medium
     rationale: >
-      No supplier governance. An operator includes a person that offers consumers a
-      conversational AI service another party developed (6-1-1701(15.5)(a)(II)), so the duties
-      fall on the offering party, but the Act does not govern suppliers or components.
+      No supplier governance. An operator includes a person that offers a conversational AI
+      service to a consumer (6-1-1701(15.5)(a)(II)), which can include a service another party
+      developed, so the duties fall on the offering party, but the Act does not govern
+      suppliers or components.
     reviewer: "PENDING REVIEW"
+
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: null
