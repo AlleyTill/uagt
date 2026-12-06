@@ -119,3 +119,13 @@ mappings:
     rationale: >
       The Act does not govern data acquisition or provenance.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: "Art.11(1)"
+    label: "Lawful sources of training data"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      Art.11(1) requires training data to come from lawful sources and meet legal and value
+      requirements. Lawful sourcing, not a provenance trail across the lifecycle.
+    reviewer: "PENDING REVIEW"

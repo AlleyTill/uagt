@@ -131,3 +131,16 @@ mappings:
       12.3(A)(7), 12.4(A)(3), (5)). Limited to these harms; no general post-deployment
       monitoring plan. Judgement call: partial rather than none.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: "Art.13 para.1"
+    label: "Identifying user safety risks in operation"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      Art.13 para.1 requires providers, while protecting privacy, to promptly identify safety
+      risks users face during the service and take emergency measures; Art.10 para.1 requires
+      strengthened security monitoring and prompt correction of system deviations; Art.18
+      para.2 requires reacting to signs of over-dependence. Monitoring duties without a stated
+      monitoring plan.
+    reviewer: "PENDING REVIEW"

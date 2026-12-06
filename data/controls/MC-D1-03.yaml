@@ -126,3 +126,15 @@ mappings:
       from 1 Jul 2027 (6-1-1710(6)(a)) and state their size tier (Rule 14.3(A)(1)), but that
       is a safety report, not a register of systems (see MC-D7-02).
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: "Art.26"
+    label: "Algorithm filing"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      Art.26 requires filing, change and deregistration under the Algorithmic Recommendation
+      Provisions (not mapped), with annual verification by the cyberspace authorities, and
+      Art.22 requires security-assessment reports to the provincial cyberspace authority.
+      Registration with the authority, not an internal inventory, so partial.
+    reviewer: "PENDING REVIEW"

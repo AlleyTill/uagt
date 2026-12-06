@@ -141,3 +141,17 @@ mappings:
       does not allocate residual risk to customers generally. Judgement call: partial rather
       than none.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: "Art.12"
+    label: "Service agreement and user registration"
+    relationship: partial
+    confidence: low
+    rationale: >
+      Art.12 requires a service agreement with users, registration, and the user's age and
+      guardian or emergency contact; Art.14 para.2 requires guardian tools (risk alerts, usage
+      overviews, blocking characters, limiting payments); Art.25 makes app stores check
+      assessments and filings. Responsibilities set by agreement and given to guardians and
+      platforms, not a handoff of residual risk to customers. Judgement call: partial rather
+      than none.
+    reviewer: "PENDING REVIEW"

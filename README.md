@@ -7,8 +7,8 @@ An open, machine-readable, citable, and continuously versioned crosswalk anchore
 **EU AI Act (Regulation (EU) 2024/1689, as amended by the Digital Omnibus, Regulation (EU) 2026/1744)**,
 with optional cross-mappings to **ISO/IEC 27001**, **SOC 2 (Trust Services Criteria)**,
 **COBIT 2019**, **ISO/IEC 27701**, the **Korea AI Basic Act**, **Colorado's ADMT law
-(SB26-189)**, **China's generative-AI measures**, and **Colorado's Chatbot Safety Act
-(HB26-1263)** — eleven frameworks in all.
+(SB26-189)**, **China's generative-AI measures**, **Colorado's Chatbot Safety Act
+(HB26-1263)**, and **China's Anthropomorphic AI measures** — twelve frameworks in all.
 
 Organizations adopting AI rarely get to pick a single governance regime — they are
 pulled toward all three at once. UAGT publishes the reconciliation between them as a
@@ -49,7 +49,7 @@ the source frameworks. Every control carries the traceability spine: an upward `
 sideways framework `mappings`, and forward `evidence` artefacts.
 
 The three anchor frameworks (ISO/IEC 42001, NIST AI RMF, EU AI Act) are **required** on
-every control (FR1). Eight further frameworks attach *optionally* to the Master Control Set
+every control (FR1). Nine further frameworks attach *optionally* to the Master Control Set
 without disturbing the anchor mappings, each across all 28 controls:
 
 - **ISO/IEC 27001:2022**, **SOC 2 (Trust Services Criteria)**, and **COBIT 2019** — strong on
@@ -79,6 +79,11 @@ without disturbing the anchor mappings, each across all 28 controls:
   on safety safeguards for minors and the suicide and self-harm protocol, minors' privacy,
   disclosure that the service is AI, design prohibitions and annual reporting, and `none` on
   governance, data, documentation and model governance.
+- **China Anthropomorphic AI measures** (CAC Order No. 21, in force 15 Jul 2026) —
+  emotional-companion AI services. Strong on AI-interaction disclosure and content labelling
+  (`MC-D4-04`), partial across governance, risk and security assessment, training data,
+  interaction-data privacy, crisis intervention, minors' protection and incident handling, and
+  `none` on literacy, documentation, accuracy, management review, suppliers and model governance.
 
 Their coverage shape (see [`docs/coverage.md`](docs/coverage.md): anchors 61–64% strong vs.
 the others 0–32%) is itself the analytical point — a security/governance/privacy framework

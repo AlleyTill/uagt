@@ -117,3 +117,15 @@ mappings:
     rationale: >
       The Act does not govern the quality of training, validation or test data.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: "Art.11(2), (5)"
+    label: "Training-data cleaning, annotation and checks"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      Art.11(2) requires cleaning and annotation under national rules to improve the
+      transparency and reliability of training data, and Art.11(5) routine checks and regular
+      optimisation and updating of data. Art.11(4) requires a safety evaluation of synthetic
+      training data. Quality-related, but without stated quality criteria.
+    reviewer: "PENDING REVIEW"

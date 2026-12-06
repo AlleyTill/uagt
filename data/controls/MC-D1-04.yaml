@@ -122,3 +122,13 @@ mappings:
     rationale: >
       The Act sets no AI literacy or training duty for personnel.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      No training or literacy duty for personnel. Art.7 has the state promote public awareness
+      and AI literacy; Art.9 requires staff matched to the service but not their training.
+    reviewer: "PENDING REVIEW"

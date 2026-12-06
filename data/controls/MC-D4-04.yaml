@@ -134,3 +134,18 @@ mappings:
       Rule 11.2 sets the form. It discloses the interaction; it does not mark generated
       content, so partial.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: "Art.18"
+    label: "AI labelling and AI-interaction reminders"
+    relationship: full
+    confidence: medium
+    rationale: >
+      Art.18 para.1 requires providers to fulfil the labelling duties for AI-generated
+      synthetic content (the Labeling Measures, mapped under CN-GENAI) and to take effective
+      measures to tell users they are interacting with an AI service, not a natural person.
+      Art.18 para.2 adds dynamic pop-up reminders that content is AI-generated when a user
+      shows over-dependence or addiction, and a reminder after every two hours of continuous
+      use. Judgement call: full, since it covers both content labelling and interaction
+      disclosure.
+    reviewer: "PENDING REVIEW"

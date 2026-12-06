@@ -126,3 +126,15 @@ mappings:
       10.2(B)(2)). These are factors the Attorney General considers, not a stand-alone testing
       duty, and they cover only those safeguards. Judgement call: partial rather than none.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: "Art.22(1)"
+    label: "Security assessment at launch"
+    relationship: partial
+    confidence: low
+    rationale: >
+      Art.22(1) requires a security assessment before launch or when functions are added,
+      covering the safety measures in place (Art.23(1)). Art.28 encourages, but does not
+      require, security testing in an AI sandbox platform. An assessment, not defined testing
+      and validation against criteria. Judgement call: partial rather than none.
+    reviewer: "PENDING REVIEW"

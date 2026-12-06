@@ -125,3 +125,16 @@ mappings:
       may describe whether and when a situation is elevated to human review (Rule 14.3(A)(3)),
       but human review is not required.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: "Art.24"
+    label: "Restrict or stop the service on major risk"
+    relationship: partial
+    confidence: low
+    rationale: >
+      Art.24 requires providers that find a major safety risk to restrict functions or stop
+      providing the service and keep records, and Art.13 para.2 requires intervention,
+      including contacting a guardian or emergency contact, when a user faces threats to life
+      or health. Provider-level intervention and stop, not human oversight of individual
+      outputs. Judgement call: partial rather than none.
+    reviewer: "PENDING REVIEW"

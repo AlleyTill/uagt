@@ -120,3 +120,14 @@ mappings:
     rationale: >
       The Act sets no risk tolerance or acceptance criteria.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      No risk tolerance or acceptance criteria. Art.10 para.2 bars service goals such as
+      replacing social interaction, controlling users' psychology or inducing addiction; those
+      are prohibitions, not acceptance criteria (credited under MC-D6-05).
+    reviewer: "PENDING REVIEW"

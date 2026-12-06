@@ -118,3 +118,13 @@ mappings:
     rationale: >
       The Act sets no accuracy or reliability requirement for outputs.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      No accuracy or reliability requirement. Art.11(5) refers only to continuously improving
+      service performance through data updates.
+    reviewer: "PENDING REVIEW"

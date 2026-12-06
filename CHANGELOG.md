@@ -10,6 +10,22 @@ standard changes, MINOR for added controls/mappings, PATCH for corrections.
 
 ## [Unreleased]
 
+### Added — MINOR: China Anthropomorphic AI measures
+- **12th framework: China's Interim Measures for the Management of Anthropomorphic AI Interactive
+  Services** (`CN-ANTHRO`; CAC Order No. 21 with NDRC, MIIT, the Ministry of Public Security and
+  SAMR; published 10 Apr 2026, in force 15 Jul 2026), mapped across all 28 controls against the
+  official Chinese text on cac.gov.cn. Result: **1 full / 20 partial / 7 none** (4% strong; 7 of
+  the 20 partials low confidence). Strong on AI-interaction disclosure and content labelling
+  (`MC-D4-04`, Art.18). Partial on safety management systems and lifecycle risk assessment
+  (`MC-D1-01`, `MC-D2-01`), the security assessment (`MC-D2-02`), algorithm filing (`MC-D1-03`),
+  training data (`MC-D3-01` to `MC-D3-03`), interaction-data protection (`MC-D3-04`), log
+  retention (`MC-D4-03`), crisis intervention (`MC-D6-02`), data security (`MC-D6-03`), design
+  limits on dependence and manipulation (`MC-D6-05`), risk identification in operation (`MC-D7-01`)
+  and major-risk handling (`MC-D7-02`).
+- Proposed on #8 as a candidate for its own entry; the CN-GENAI notes and the `MC-D2-02` CN-GENAI
+  rationale now point to `CN-ANTHRO`. README: twelve frameworks.
+- All 28 mappings carry `reviewer: "PENDING REVIEW"`. Manifest 0.6.0 → 0.7.0.
+
 ### Added — MINOR: Colorado Chatbot Safety Act
 - **11th framework: Colorado HB26-1263** (`US-CO-CHATBOT`, Chatbot Safety Act; Sess. Laws 2026
   ch. 208, signed 29 May 2026; operator duties from 1 Jan 2027, annual reporting from 1 Jul 2027),
@@ -45,12 +61,12 @@ standard changes, MINOR for added controls/mappings, PATCH for corrections.
   Art.4(2) (`MC-D3-03`, `MC-D6-05`) and Art.13 (`MC-D6-02`, `MC-D6-03`).
 - **Not mapped:** the Deep Synthesis Provisions and the algorithm filing rules (agreed in issue
   #2), the security-assessment rules (same reasoning), the Interim Measures for the Management
-  of Anthropomorphic AI Interactive Services (a separate regime for companion services; a
-  candidate for its own entry) and the AI ethics review measures (R&D ethics review; named where
-  they bear on a gap). **Tracked:** the draft State Council Provisions on minors' healthy and
-  safe use of the internet, the draft revision of the Internet Information Services Measures,
-  the draft Digital Virtual Human Information Services Measures and comprehensive AI
-  legislation. No draft amendment to the three mapped instruments was found as of 17 Nov 2026.
+  of Anthropomorphic AI Interactive Services (a separate regime for companion services; now its
+  own entry, `CN-ANTHRO`) and the AI ethics review measures (R&D ethics review; named where they
+  bear on a gap). **Tracked:** the draft State Council Provisions on minors' healthy and safe
+  use of the internet, the draft revision of the Internet Information Services Measures, the
+  draft Digital Virtual Human Information Services Measures and comprehensive AI legislation. No
+  draft amendment to the three mapped instruments was found as of 17 Nov 2026.
 - GB/T 45654-2025 (recommended) is under `companions`, cited in rationales, not mapped. All 28
   China mappings carry `reviewer: "PENDING REVIEW"`.
 

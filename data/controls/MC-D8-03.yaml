@@ -138,3 +138,14 @@ mappings:
       primarily designed and marketed for developers or researchers is excluded
       (6-1-1701(3.5)(b)(I)).
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      The Measures regulate the emotional-interaction service, not general-purpose models. The
+      training-data rules apply to the provider's own pre-training and fine-tuning (Art.11;
+      credited under MC-D3).
+    reviewer: "PENDING REVIEW"

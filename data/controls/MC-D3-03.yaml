@@ -134,3 +134,15 @@ mappings:
     rationale: >
       The Act does not address dataset representativeness or bias.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: "Art.11(3)"
+    label: "Training-data diversity"
+    relationship: partial
+    confidence: low
+    rationale: >
+      Art.11(3) requires greater diversity of training data, using negative sampling and
+      adversarial training, to improve the safety of generated content. Diversity for safety,
+      not an examination of representativeness or bias. Judgement call: partial rather than
+      none.
+    reviewer: "PENDING REVIEW"

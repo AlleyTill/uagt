@@ -139,3 +139,18 @@ mappings:
       retained under Rules 9-14. Limited to minors; adults' privacy stays with the Colorado
       Privacy Act (outside this framework; not mapped).
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: "Art.16"
+    label: "Interaction-data protection"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      Art.16 requires encryption and access control for user interaction data, bars giving it
+      to third parties without legal basis or the right-holder's explicit consent, requires
+      options to copy and delete chat history, and bars training on interaction data that is
+      sensitive personal information without separate consent. Art.17 requires guardian
+      consent for processing personal information of children under 14 and compliance audits
+      of minors' data handling. Specific to interaction data; general privacy duties stay with
+      the Personal Information Protection Law (not mapped).
+    reviewer: "PENDING REVIEW"

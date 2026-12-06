@@ -123,3 +123,14 @@ mappings:
       report describes protocols (6-1-1710(6)(a)(II)-(III)), but neither requires
       documentation of how the system was developed.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      No technical-documentation duty. The security-assessment report (Art.22) and algorithm
+      filing (Art.26) go to regulators; neither is technical documentation of how the system
+      was developed.
+    reviewer: "PENDING REVIEW"

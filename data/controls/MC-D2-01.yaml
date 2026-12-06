@@ -139,3 +139,18 @@ mappings:
       treats named harms; it is not a general, documented risk-assessment process. Judgement
       call: partial rather than none.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: "Art.10 para.1"
+    label: "Lifecycle security and risk assessment"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      Art.10 para.1 requires providers to meet safety duties across the service lifecycle, set
+      security requirements for deployment, operation, upgrade and termination, deploy safety
+      measures together with functions, strengthen security monitoring and risk assessment,
+      and promptly correct system deviations and handle security incidents. Art.9 adds risk
+      plans, and Art.24 restriction or suspension on major risks. Close to a lifecycle risk
+      process but not specified as a documented, repeatable method. Judgement call: partial;
+      full is arguable.
+    reviewer: "PENDING REVIEW"

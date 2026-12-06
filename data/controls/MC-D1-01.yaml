@@ -129,3 +129,15 @@ mappings:
       safeguards and protocols for conversational AI services (6-1-1710(2), (4)), not an
       organisational policy.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: "Art.9"
+    label: "Safety management systems"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      Art.9 makes providers bear primary safety responsibility and set up management systems
+      for algorithm-mechanism review, science-and-technology ethics review, content
+      management, network and data security, and risk plans and emergency response. These are
+      safety management systems for the service, not an organisational AI policy, so partial.
+    reviewer: "PENDING REVIEW"

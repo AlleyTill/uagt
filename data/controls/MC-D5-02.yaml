@@ -127,3 +127,16 @@ mappings:
       how the service interacts with users (disclosure, engagement rewards, emotional
       dependence) are credited under MC-D4-04 and MC-D6-05.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: "Art.19"
+    label: "Exit path and interaction settings"
+    relationship: partial
+    confidence: low
+    rationale: >
+      Art.19 requires an easy exit, stopping promptly when a user asks to leave by window,
+      voice or keyword, and bars obstructing exit through continued interaction; Art.14 para.2
+      requires a minors' mode with reality reminders and time limits. This configures the
+      human-AI interaction; operator competence is addressed only by Art.9's staffing.
+      Judgement call: partial rather than none.
+    reviewer: "PENDING REVIEW"

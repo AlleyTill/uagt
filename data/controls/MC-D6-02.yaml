@@ -126,3 +126,18 @@ mappings:
       whether safeguards stay effective after model updates and in prolonged conversations.
       Safety against named harms, not robustness to errors, faults or drift generally.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: "Art.13 para.2"
+    label: "Crisis intervention"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      Art.13 para.2 requires providers to generate calming content and encourage seeking help
+      when a user shows extreme emotion, and to intervene with assistance and contact a
+      guardian or emergency contact when a user faces major property loss or explicitly
+      threatens self-harm or suicide. Art.8(2) bars content encouraging self-harm or suicide,
+      and Art.10 para.2 requires over-dependence early warning and mental-health protection
+      capabilities. Safety against named harms, not robustness to errors, faults or drift
+      generally.
+    reviewer: "PENDING REVIEW"

@@ -140,3 +140,17 @@ mappings:
       9.2 treats anthropomorphic and sycophantic design as signs that a service simulates
       companionship. Specific prohibitions, not a design-and-development process.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: "Art.8(5)-(6), Art.10 para.2, Art.19"
+    label: "Design limits: dependence, manipulation, exit"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      Providers may not excessively flatter users or induce emotional dependence or addiction
+      that harms real relationships, or use emotional manipulation to induce unreasonable
+      decisions (Art.8(5)-(6)); may not make replacing social interaction, controlling users'
+      psychology or inducing addiction a service goal (Art.10 para.2); may not obstruct exit
+      (Art.19); and may not offer virtual-relative or virtual-partner services to minors
+      (Art.14 para.1). Specific design limits, not a design-and-development process.
+    reviewer: "PENDING REVIEW"

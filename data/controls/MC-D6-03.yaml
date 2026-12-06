@@ -130,3 +130,16 @@ mappings:
       for personal data retained under Rules 9-14, and Rule 10.2(B)(9) asks for measures to
       detect fraudulent age information; neither protects the AI system against attack.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: "Art.11(2), (6)"
+    label: "Data poisoning, tampering and leakage"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      Art.11(2) requires preventing data poisoning and data tampering, and Art.11(6) necessary
+      measures for data security against leakage; Art.16 requires encryption and access
+      control for interaction data, and Art.9 network and data security systems. Adversarial
+      manipulation is addressed through data; resilience of the deployed system is not
+      addressed as such.
+    reviewer: "PENDING REVIEW"

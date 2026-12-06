@@ -118,3 +118,15 @@ mappings:
     rationale: >
       No management-system evaluation, audit or improvement duty.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      No management-system evaluation or improvement duty. Art.17 para.2 requires compliance
+      audits of minors' personal-information processing (credited under MC-D3-04), and Art.27
+      has provincial authorities review assessment reports each year; neither evaluates the
+      provider's AI management system.
+    reviewer: "PENDING REVIEW"

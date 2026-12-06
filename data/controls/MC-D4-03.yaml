@@ -125,3 +125,15 @@ mappings:
       (6-1-1710(6)(a)(I)), which implies some record of them, but the Act does not require
       event logs.
     reviewer: "PENDING REVIEW"
+  - framework: CN-ANTHRO
+    version: "CAC Order No. 21 (2026)"
+    ref: "Art.10 para.1"
+    label: "Network log retention"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      Art.10 para.1 requires providers to retain network logs as the law requires (the
+      Cybersecurity Law, not mapped), and Art.24 to keep records when handling major safety
+      risks. Log retention by reference to other law, not lifetime event logging of the AI
+      system.
+    reviewer: "PENDING REVIEW"
