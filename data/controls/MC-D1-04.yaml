@@ -113,3 +113,12 @@ mappings:
       annotators' awareness of and compliance with the law, not AI competence, and it
       covers one role only. Judgement call: none rather than partial.
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: null
+    label: null
+    relationship: none
+    confidence: high
+    rationale: >
+      The Act sets no AI literacy or training duty for personnel.
+    reviewer: "PENDING REVIEW"

@@ -10,6 +10,24 @@ standard changes, MINOR for added controls/mappings, PATCH for corrections.
 
 ## [Unreleased]
 
+### Added — MINOR: Colorado Chatbot Safety Act
+- **11th framework: Colorado HB26-1263** (`US-CO-CHATBOT`, Chatbot Safety Act; Sess. Laws 2026
+  ch. 208, signed 29 May 2026; operator duties from 1 Jan 2027, annual reporting from 1 Jul 2027),
+  with the Attorney General's Rules 9-14 (4 CCR 904-6, adopted 19 Nov 2026, pinned as adopted like
+  US-CO-ADMT). Optional (`required: false`), mapped across all 28 controls against the session law
+  and the adopted rules. Result: **0 full / 10 partial / 18 none** (0% strong; 6 of the 10 partials
+  low confidence). Partial on safety safeguards for minors and the suicide and self-harm protocol
+  (`MC-D6-02`), minors' privacy and data controls (`MC-D3-04`), disclosure that the service is AI
+  (`MC-D4-04`), design prohibitions (`MC-D6-05`), and at low confidence on harm-specific risk
+  treatment (`MC-D2-01`), the ban on claiming licensed-professional equivalence (`MC-D4-01`),
+  safeguard testing (`MC-D6-04`), crisis detection in operation (`MC-D7-01`), the annual report to
+  the Attorney General (`MC-D7-02`) and parental controls (`MC-D8-02`).
+- Refs cite the operator-duties section as C.R.S. 6-1-1710, as the adopted rules do; the session
+  law enacted it as 6-1-1708, a number SB26-189 also used. Whether the part 17 exclusive-enforcement
+  and cure provisions reach operators is unresolved (manifest notes).
+- README: eleven frameworks; the optional frameworks' strong-coverage range is now 0-32%.
+- All 28 mappings carry `reviewer: "PENDING REVIEW"`. Manifest 0.5.0 → 0.6.0.
+
 ### Added — MINOR: China generative-AI measures
 - **10th framework: China's generative-AI regime** (`CN-GENAI`), one entry for three binding
   instruments (issue #2): the Interim Measures for the Management of Generative AI Services (CAC

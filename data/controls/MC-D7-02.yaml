@@ -111,3 +111,19 @@ mappings:
       malfunctions or serious incidents generally. See also GenAI Art.14 para.2 (handling and
       reporting unlawful use by users).
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: "C.R.S. 6-1-1710(6)"
+    label: "Annual report to the Attorney General"
+    relationship: partial
+    confidence: low
+    rationale: >
+      From 1 Jul 2027 operators report annually to the Attorney General the number of
+      crisis-referral notifications, their protocols to detect, remove and respond to suicidal
+      ideation and self-harm and to prevent responses about it, and any further metrics the
+      Attorney General sets; the report carries no user identifiers, and the Attorney General
+      publishes the data (6-1-1710(6)(a)-(c); Rule 14). Rule 12.4(A)(4) looks at prompt
+      remediation of weaknesses found through testing, monitoring or real-world safety
+      incidents. Periodic aggregate reporting, not serious-incident reporting. Judgement call:
+      partial rather than none.
+    reviewer: "PENDING REVIEW"

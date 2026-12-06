@@ -118,3 +118,19 @@ mappings:
       surface the marks; partial is arguable because explicit labels are conditional and
       waivable on request (Labeling Art.9).
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: "C.R.S. 6-1-1710(2)(a), (3)"
+    label: "Disclosure that the service is AI"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      Operators must clearly and conspicuously disclose to users that the service is
+      artificial intelligence: at the start of the first interaction each day, at least every
+      three hours of continuous interaction or as a persistent disclosure, and in response to
+      prompts asking (6-1-1710(3)). For known minors the disclosure must be a persistent
+      visible disclaimer, an intermittent audio disclaimer, or given at the start of each
+      interaction and at least every three hours, and in response to prompts (6-1-1710(2)(a)).
+      Rule 11.2 sets the form. It discloses the interaction; it does not mark generated
+      content, so partial.
+    reviewer: "PENDING REVIEW"

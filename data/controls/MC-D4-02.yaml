@@ -111,3 +111,15 @@ mappings:
       and data support. A duty to explain on request, not standing technical documentation.
       Judgement call: partial rather than none.
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      No technical-documentation duty. Rule 12.3(A)(8) treats documentation that safeguards
+      were evaluated and tested as evidence of what was technically feasible, and the annual
+      report describes protocols (6-1-1710(6)(a)(II)-(III)), but neither requires
+      documentation of how the system was developed.
+    reviewer: "PENDING REVIEW"

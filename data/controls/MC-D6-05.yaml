@@ -125,3 +125,18 @@ mappings:
       risk only, not a documented design and development process. GenAI Art.4 binds both
       providers and users of the service. Judgement call: partial rather than none.
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: "C.R.S. 6-1-1710(2)(b), (2)(d), (5)"
+    label: "Design prohibitions"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      The Act constrains design: no points or similar rewards at unpredictable intervals to
+      drive a known minor's engagement (6-1-1710(2)(b); Rule 12.2 lists leaderboards, badges,
+      streaks and similar features), measures against responses that simulate emotional
+      dependence, including explicit claims to be human or sentient and romantic role-play
+      (6-1-1710(2)(d)), and no claims of licensed-professional equivalence (6-1-1710(5)). Rule
+      9.2 treats anthropomorphic and sycophantic design as signs that a service simulates
+      companionship. Specific prohibitions, not a design-and-development process.
+    reviewer: "PENDING REVIEW"

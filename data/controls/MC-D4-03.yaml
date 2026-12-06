@@ -114,3 +114,14 @@ mappings:
       network logs; outside this framework); Deep Synthesis Provisions Art.16 (not mapped;
       labels plus log retention under other law; Labeling Art.5 cites it for labels only).
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      No logging duty. The annual report counts crisis-referral notifications
+      (6-1-1710(6)(a)(I)), which implies some record of them, but the Act does not require
+      event logs.
+    reviewer: "PENDING REVIEW"

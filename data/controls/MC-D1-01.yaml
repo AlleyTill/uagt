@@ -118,3 +118,14 @@ mappings:
       committee or, where the unit has none or its committee is not competent, to a service
       centre the unit has entrusted (Art.12; centres are set up under Art.11).
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      The Act sets no AI policy or governance-framework duty. Its duties are specific
+      safeguards and protocols for conversational AI services (6-1-1710(2), (4)), not an
+      organisational policy.
+    reviewer: "PENDING REVIEW"

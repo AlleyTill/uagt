@@ -109,3 +109,12 @@ mappings:
       The three instruments set no performance-evaluation, audit or continual-improvement
       requirement for a management system.
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      No management-system evaluation, audit or improvement duty.
+    reviewer: "PENDING REVIEW"

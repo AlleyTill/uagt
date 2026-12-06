@@ -116,3 +116,14 @@ mappings:
       over-reliance on or addiction to the service, which concerns end users, not operators
       overseeing the system.
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      The Act does not address the competence of people overseeing the system. Its rules on
+      how the service interacts with users (disclosure, engagement rewards, emotional
+      dependence) are credited under MC-D4-04 and MC-D6-05.
+    reviewer: "PENDING REVIEW"

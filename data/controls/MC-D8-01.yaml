@@ -118,3 +118,14 @@ mappings:
       sources, which reaches third-party components. There is no wider
       supplier-governance duty. Judgement call: partial rather than none.
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      No supplier governance. An operator includes a person that offers consumers a
+      conversational AI service another party developed (6-1-1701(15.5)(a)(II)), so the duties
+      fall on the offering party, but the Act does not govern suppliers or components.
+    reviewer: "PENDING REVIEW"

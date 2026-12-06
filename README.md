@@ -7,7 +7,8 @@ An open, machine-readable, citable, and continuously versioned crosswalk anchore
 **EU AI Act (Regulation (EU) 2024/1689, as amended by the Digital Omnibus, Regulation (EU) 2026/1744)**,
 with optional cross-mappings to **ISO/IEC 27001**, **SOC 2 (Trust Services Criteria)**,
 **COBIT 2019**, **ISO/IEC 27701**, the **Korea AI Basic Act**, **Colorado's ADMT law
-(SB26-189)**, and **China's generative-AI measures** — ten frameworks in all.
+(SB26-189)**, **China's generative-AI measures**, and **Colorado's Chatbot Safety Act
+(HB26-1263)** — eleven frameworks in all.
 
 Organizations adopting AI rarely get to pick a single governance regime — they are
 pulled toward all three at once. UAGT publishes the reconciliation between them as a
@@ -48,7 +49,7 @@ the source frameworks. Every control carries the traceability spine: an upward `
 sideways framework `mappings`, and forward `evidence` artefacts.
 
 The three anchor frameworks (ISO/IEC 42001, NIST AI RMF, EU AI Act) are **required** on
-every control (FR1). Seven further frameworks attach *optionally* to the Master Control Set
+every control (FR1). Eight further frameworks attach *optionally* to the Master Control Set
 without disturbing the anchor mappings, each across all 28 controls:
 
 - **ISO/IEC 27001:2022**, **SOC 2 (Trust Services Criteria)**, and **COBIT 2019** — strong on
@@ -73,9 +74,14 @@ without disturbing the anchor mappings, each across all 28 controls:
   one entry for three binding instruments. It is strong on synthetic-content labelling, partial
   on training-data quality and sourcing, bias, personal information and handling unlawful
   content, and `none` on AI policy, human oversight, impact assessment and testing.
+- **Colorado Chatbot Safety Act** (HB26-1263, with the Attorney General's Rules 9-14; duties from
+  1 Jan 2027) — conversational AI services offered to the public. No `full` mapping: it is partial
+  on safety safeguards for minors and the suicide and self-harm protocol, minors' privacy,
+  disclosure that the service is AI, design prohibitions and annual reporting, and `none` on
+  governance, data, documentation and model governance.
 
 Their coverage shape (see [`docs/coverage.md`](docs/coverage.md): anchors 61–64% strong vs.
-the others 4–32%) is itself the analytical point — a security/governance/privacy framework
+the others 0–32%) is itself the analytical point — a security/governance/privacy framework
 is not an AI-governance framework. The same mechanism extends to further frameworks.
 
 Each mapping records the **nature** of correspondence — `full` / `partial` / `superset`

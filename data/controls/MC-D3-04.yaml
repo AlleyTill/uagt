@@ -123,3 +123,19 @@ mappings:
       outside this framework. See also GenAI Art.7(3) (training data); GenAI Art.11 para.2
       (individuals' requests).
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: "C.R.S. 6-1-1710(2)(g), (2)(h)(I)"
+    label: "Minors' privacy and data controls"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      For users it knows are minors, the operator must comply with the Colorado Privacy Act
+      (part 13) on minors' privacy and data (6-1-1710(2)(g)) and offer tools to manage privacy
+      and account settings, including whether the service retains information from prior
+      sessions to personalise later ones and whether the minor's personal data is used for
+      training (6-1-1710(2)(h)(I)). Rule 10.2(B)(1) limits the data collected for age
+      estimation, and Rule 12.5(E) requires reasonable data security for personal data
+      retained under Rules 9-14. Limited to minors; adults' privacy stays with the Colorado
+      Privacy Act (outside this framework; not mapped).
+    reviewer: "PENDING REVIEW"

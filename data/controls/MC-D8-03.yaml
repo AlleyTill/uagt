@@ -126,3 +126,15 @@ mappings:
       provider's training-data activity and set no documentation or copyright-policy duty. None
       of the three instruments sets a model-level regime.
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      The Act regulates conversational AI services offered to the public, not the models
+      behind them. A service built on a general-purpose model is covered as a service; a tool
+      primarily designed and marketed for developers or researchers is excluded
+      (6-1-1701(3.5)(b)(I)).
+    reviewer: "PENDING REVIEW"

@@ -128,3 +128,16 @@ mappings:
       user agreements; user duties for content without explicit labels); Labeling Art.10 para.1
       (users declare and label what they publish).
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: "C.R.S. 6-1-1710(2)(h)(II)"
+    label: "Parental controls"
+    relationship: partial
+    confidence: low
+    rationale: >
+      For known minors, operators must offer tools for a parent or guardian to manage the
+      minor's privacy and account settings (6-1-1710(2)(h)(II)); Rule 12.5(B) bars dark
+      patterns in those tools. This gives a responsible downstream party specific controls; it
+      does not allocate residual risk to customers generally. Judgement call: partial rather
+      than none.
+    reviewer: "PENDING REVIEW"

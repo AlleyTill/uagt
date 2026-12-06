@@ -112,3 +112,17 @@ mappings:
       national provisions (in practice the security-assessment rules, not mapped). See also the
       recommended GB/T 45654-2025 Annex B (companion, not mapped; test-based assessment).
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: "C.R.S. 6-1-1710(2)(c)-(d)"
+    label: "Testing of safeguards (Rules 12.3, 12.4)"
+    relationship: partial
+    confidence: low
+    rationale: >
+      The Act requires feasible and reasonable safeguards (6-1-1710(2)(c)-(d)), and the rules
+      judge them partly by testing: before and periodically after deployment with realistic
+      and adversarial scenarios (Rule 12.3(A)(6)), periodic testing of safeguards against
+      emotional dependence (Rule 12.4(A)(1)), and quantified testing of age estimation (Rule
+      10.2(B)(2)). These are factors the Attorney General considers, not a stand-alone testing
+      duty, and they cover only those safeguards. Judgement call: partial rather than none.
+    reviewer: "PENDING REVIEW"

@@ -124,3 +124,18 @@ mappings:
       content. Judgement call: partial rather than none. See also GB/T 45654-2025 Annex B
       (recommended companion, not mapped).
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: "C.R.S. 6-1-1710(2)(c)-(d)"
+    label: "Measures against named harms to minors"
+    relationship: partial
+    confidence: low
+    rationale: >
+      Where the operator knows a user is a minor, it must institute technically feasible
+      measures to prevent explicit sexual content and interactions (6-1-1710(2)(c)) and
+      reasonable measures to prevent responses that simulate emotional dependence or isolation
+      from real-world supports (6-1-1710(2)(d)). Rules 12.3 and 12.4 judge those measures by
+      testing, monitoring, remediation and documentation of the alternatives considered. This
+      treats named harms; it is not a general, documented risk-assessment process. Judgement
+      call: partial rather than none.
+    reviewer: "PENDING REVIEW"

@@ -119,3 +119,14 @@ mappings:
       (training-data security). See also GB/T 45654-2025 (recommended companion, not mapped).
       Judgement call: partial rather than none.
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      No cybersecurity duty for the service. Rule 12.5(E) requires reasonable data security
+      for personal data retained under Rules 9-14, and Rule 10.2(B)(9) asks for measures to
+      detect fraudulent age information; neither protects the AI system against attack.
+    reviewer: "PENDING REVIEW"

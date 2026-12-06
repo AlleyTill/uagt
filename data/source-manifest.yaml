@@ -4,8 +4,8 @@
 # here (enforced in CI by scripts/build_tables.py --check). Bumping a version here is
 # a deliberate, changelog-worthy event (see GOVERNANCE.md and section 8.6 of the design).
 
-manifest_version: "0.5.0"
-updated: "2026-12-05"
+manifest_version: "0.6.0"
+updated: "2026-12-06"
 
 frameworks:
   - id: ISO-IEC-42001
@@ -354,6 +354,58 @@ frameworks:
       ethics review measures govern ethics review of R&D rather than the service duties of the
       three instruments; rationales name them where they bear on a gap (MC-D1-01, MC-D2-02),
       as US-CO-ADMT does with the Colorado Privacy Act.
+  # Colorado Chatbot Safety Act - OPTIONAL attached framework (second US state statute). Partial on
+  # safety safeguards, minors' privacy, AI-interaction disclosure, design prohibitions and annual
+  # reporting; none on governance, data, documentation and model governance.
+  - id: US-CO-CHATBOT
+    name: "Colorado HB26-1263 - Conversational Artificial Intelligence Services (Chatbot Safety Act), with the Attorney General's rules (4 CCR 904-6 Rules 9-14)"
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    structure: "C.R.S. 6-1-1701 definitions added by HB26-1263 and the operator-duties section (6-1-1710 as cited in the rules): minors (2), consumer disclosure (3), suicide and self-harm protocol (4), false representation (5), annual reporting (6), limits (7); + 4 CCR 904-6 Rules 9-14 (exclusions, age estimation, disclosure, minors, false representation, annual report)"
+    issuer: "State of Colorado (General Assembly; enforced by the Attorney General)"
+    obtain_from: "https://leg.colorado.gov/bills/hb26-1263"
+    required: false
+    in_force: "2027-01-01"
+    verified: "2026-12-06 against Session Laws 2026 ch. 208 (leg.colorado.gov) and the adopted 4 CCR 904-6 Rules 9-14 (coag.gov/ai)"
+    amendments:
+      - name: "Attorney General rules for the ADMT and Chatbot Safety Acts (4 CCR 904-6 Rules 9-14, adopted and pinned; not yet effective)"
+        status: >
+          Adopted by the Department of Law on 19 Nov 2026 together with the ADMT rules (see
+          US-CO-ADMT); Attorney General opinion requested; not yet published in the Colorado
+          Register or in effect as of 6 Dec 2026. Rule 1.3 makes the rules effective on the
+          date the Secretary of State publishes.
+        tracked: true
+        notes: >
+          Pinned as adopted, as for US-CO-ADMT. Rationales cite them as "Rule n"; refs stay on
+          the statute. Only Rules 9-14 are used here; Rules 1-8 belong to US-CO-ADMT. If the
+          published text differs from the adopted text, re-check and record it in the
+          changelog. Source: https://coag.gov/ai/. Rule letters follow the adopted text as
+          read with tracked changes accepted; Rule 9.2 is cited without letters because the
+          adopted text cross-refers to it inconsistently.
+    notes: >
+      Referenced by C.R.S. section. HB26-1263 section 2 enacted the operator-duties section as
+      6-1-1708, a number SB26-189 also used; the Attorney General's adopted rules cite it as
+      6-1-1710, and refs here follow the rules. The final C.R.S. numbering was not checked.
+      HB26-1263 section 1 adds definitions to 6-1-1701 ((3.5), (10.5), (12.5), (15.3), (15.5),
+      (16.5), (18)). Signed 29 May 2026; the Act took effect 12 Aug 2026 (section 3), its
+      operator duties apply on and after 1 Jan 2027 (6-1-1710(2)-(5)) and annual reporting on
+      and after 1 Jul 2027 (6-1-1710(6)). Scope: a conversational AI service is an AI system
+      accessible to the general public that primarily simulates human conversation and
+      interaction (6-1-1701(3.5)(a)), with twelve exclusions, including developer and research
+      tools, commerce and customer-service assistants, business productivity tools, internal
+      business use, HIPAA covered entities, school tools and embedded features not designed to
+      simulate emotional companionship (6-1-1701(3.5)(b)); Rule 9.2 looks beyond an operator's
+      stated design intent. The duties to minors apply where the operator knows, including by
+      age estimation, that a user is a minor (6-1-1710(1)(c), (2); Rule 10). Enforcement: the
+      Attorney General enforces part 17 through the Colorado Consumer Protection Act and a
+      violation of part 17 is a deceptive trade practice (6-1-1706(1)(a), (2)(a), as enacted
+      by SB26-189); 6-1-1706(1)(b) (exclusive enforcement) and 6-1-1706(3) (notice and cure)
+      name only 6-1-1702 to 6-1-1705 and developers and deployers, so whether they reach
+      operators is unresolved. The X.AI v. Weiser stay (see US-CO-ADMT) covers SB24-205 and
+      legislation replacing or amending it; whether it reaches HB26-1263 is unresolved.
+      Nothing in the section requires disclosure of trade secrets or authorises content
+      moderation inconsistent with the US Constitution (6-1-1710(7)). A separate entry from
+      US-CO-ADMT, which leaves HB26-1263 out.
+
 
 # Companion sources referenced in rationale but not themselves mapped targets. They inform
 # specific domains (e.g. ISO/IEC 42005 for D2 impact assessment; the NIST Generative AI

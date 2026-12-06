@@ -108,3 +108,12 @@ mappings:
       does not address validation or test data. See also GenAI Art.8 (annotation rules,
       annotation quality assessment and sample checks).
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: null
+    label: null
+    relationship: none
+    confidence: high
+    rationale: >
+      The Act does not govern the quality of training, validation or test data.
+    reviewer: "PENDING REVIEW"

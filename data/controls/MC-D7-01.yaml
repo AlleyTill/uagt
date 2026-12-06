@@ -117,3 +117,17 @@ mappings:
       GenAI Art.14 para.1 (acting on unlawful content once discovered; no monitoring duty as
       such). Judgement call: partial rather than none.
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: "C.R.S. 6-1-1710(4)"
+    label: "Crisis detection and escalation in operation"
+    relationship: partial
+    confidence: low
+    rationale: >
+      The suicide and self-harm protocol operates in use, with escalation for repeated or
+      severe crisis indicators (6-1-1710(4)), and the annual report must measure suicidal
+      ideation and self-harm with evidence-based methods (6-1-1710(6)(d)). The rules look at
+      whether operators monitor for prohibited outputs and act on user reports (Rules
+      12.3(A)(7), 12.4(A)(3), (5)). Limited to these harms; no general post-deployment
+      monitoring plan. Judgement call: partial rather than none.
+    reviewer: "PENDING REVIEW"

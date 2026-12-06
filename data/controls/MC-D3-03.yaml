@@ -125,3 +125,12 @@ mappings:
       Art.4 binds both providers and users of the service. See also GenAI Art.7(4)
       (training-data diversity).
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: null
+    label: null
+    relationship: none
+    confidence: high
+    rationale: >
+      The Act does not address dataset representativeness or bias.
+    reviewer: "PENDING REVIEW"

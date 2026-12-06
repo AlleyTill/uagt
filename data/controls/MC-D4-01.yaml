@@ -128,3 +128,17 @@ mappings:
       minors' over-reliance. It does not require instructions for interpreting outputs. See also
       GenAI Art.4(5) (undefined measures to increase transparency).
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: "C.R.S. 6-1-1710(5)"
+    label: "No claim of licensed-professional equivalence"
+    relationship: partial
+    confidence: low
+    rationale: >
+      Operators may not use any term, letter or phrase in the advertising, interface or
+      outputs stating that output is provided by, endorsed by or equivalent to services of a
+      licensed health-care, legal or mental-health professional or a qualified dietitian
+      (6-1-1710(5)); Rule 13.2 looks at controls on profile names, outputs and advertising.
+      This keeps users from misreading outputs; it is not information enabling their
+      interpretation. Judgement call: partial rather than none.
+    reviewer: "PENDING REVIEW"

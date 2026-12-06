@@ -120,3 +120,15 @@ mappings:
       handler's where personal information is involved. It fixes where legal accountability for
       the service lies but assigns no internal roles. Judgement call: partial rather than none.
     reviewer: "PENDING REVIEW"
+  - framework: US-CO-CHATBOT
+    version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      The Act names the duty-holder, the operator: a person that develops and makes publicly
+      available, or offers to consumers, a conversational AI service (6-1-1701(15.5)(a)); an
+      app store or search engine is not an operator solely because it provides access
+      (6-1-1701(15.5)(b)). It does not require internal roles or lines of accountability.
+    reviewer: "PENDING REVIEW"
