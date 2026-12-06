@@ -148,14 +148,15 @@ mappings:
     version: "Final, 10 Jul 2025"
     ref: "S&S C8 (M8.1-M8.3)"
     label: "Systemic risk responsibility allocation"
-    relationship: full
+    relationship: partial
     confidence: medium
     rationale: >
       S&S M8.1 requires clearly defined responsibilities for managing systemic risk across all
       levels of the organisation (oversight, ownership, support and monitoring, assurance),
       allocated from the supervisory management body to operational teams and assurance
       providers; M8.2 requires matching resources and M8.3 a healthy risk culture. Copyright
-      M1.1 assigns responsibility for the copyright policy. Judgement call: full for the roles
-      it covers; partial is arguable because it is limited to systemic risk (Safety and
-      Security chapter: providers of models with systemic risk only).
+      M1.1 assigns responsibility for the copyright policy. Partial, as for MC-D1-01: the
+      roles cover managing systemic risk only (Safety and Security chapter: providers of
+      models with systemic risk only), allocated as suits the signatory's governance
+      structure, with assurance providers only if available.
     reviewer: "PENDING REVIEW"

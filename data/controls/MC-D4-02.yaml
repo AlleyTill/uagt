@@ -143,7 +143,8 @@ mappings:
     rationale: >
       Transparency M1.1 requires documentation of at least the Model Documentation Form
       contents (architecture, design specifications, training process and rationale, data,
-      compute and energy), kept up to date and retained for 10 years; S&S M10.1 adds detailed
+      compute and energy), kept up to date and retained for 10 years (not for qualifying
+      open-source models without systemic risk, AI Act Art.53(2)); S&S M10.1 adds detailed
       descriptions of architecture, integration, evaluations and safety mitigations for
       systemic-risk models.
     reviewer: "PENDING REVIEW"

@@ -158,13 +158,15 @@ mappings:
     version: "Final, 10 Jul 2025"
     ref: "Transparency M1.2"
     label: "Information to downstream providers"
-    relationship: full
+    relationship: partial
     confidence: medium
     rationale: >
       Signatories give downstream providers the Model Documentation intended for them
       (including intended uses, acceptable use policy and technical means for integration)
       and, on request, further information needed to understand the model's capabilities and
       limitations and meet their own AI Act obligations, within 14 days save in exceptional
-      circumstances (Transparency M1.2). Judgement call: full for deployers; partial is
-      arguable because end users are not addressed.
+      circumstances (Transparency M1.2) (not for qualifying open-source models without
+      systemic risk, AI Act Art.53(2)). Downstream providers are those integrating the model
+      into their AI systems; the information supports integration, not deployers' or end
+      users' interpretation of outputs, so partial.
     reviewer: "PENDING REVIEW"

@@ -140,14 +140,15 @@ mappings:
     reviewer: "PENDING REVIEW"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
-    ref: "S&S M1.4, M7.7"
-    label: "Notifications to the AI Office"
-    relationship: partial
-    confidence: low
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
     rationale: >
       Signatories give the AI Office their Framework within five business days of confirming
       it (S&S M1.4) and notify their Model Reports (S&S M7.7), and the Model Documentation
-      identifies the model and its versions (Transparency M1.1). Registration of the model
-      itself is an AI Act duty (notification under Art.52), not a Code measure. No internal
-      inventory. Judgement call: partial rather than none.
+      identifies the model and its versions (Transparency M1.1). These give the AI Office a
+      policy document and a report (Safety and Security chapter: providers of models with
+      systemic risk only); registration of the model is an AI Act duty (notification under
+      Art.52), not a Code measure, and there is no internal inventory.
     reviewer: "PENDING REVIEW"

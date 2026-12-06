@@ -167,5 +167,6 @@ mappings:
       AI Act obligations (Transparency M1.2); acceptable-use policies prohibit
       copyright-infringing uses (Copyright M1.4(1)(b)); and signatories help downstream actors
       report serious incidents (S&S M9.1(2)). Judgement call: full for the
-      provider-to-downstream handoff.
+      provider-to-downstream handoff; the documentation measures do not apply to qualifying
+      open-source models without systemic risk (AI Act Art.53(2)).
     reviewer: "PENDING REVIEW"

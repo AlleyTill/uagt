@@ -148,6 +148,7 @@ mappings:
       Loss of control, meaning humans losing the ability to reliably direct, modify or shut
       down a model, is a specified systemic risk to be identified and assessed (S&S Appendix
       1.4(2)); if risks are not acceptable, signatories do not release, restrict, withdraw or
-      recall the model (S&S M4.2). Model-level controls, not oversight of a system during use.
+      recall the model (S&S M4.2). Model-level controls (Safety and Security chapter:
+      providers of models with systemic risk only), not oversight of a system during use.
       Judgement call: partial rather than none.
     reviewer: "PENDING REVIEW"

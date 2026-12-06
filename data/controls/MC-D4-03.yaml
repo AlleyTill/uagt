@@ -147,6 +147,7 @@ mappings:
       Signatories retain serious-incident documentation for at least five years (S&S M9.4),
       documentation for 10 years and records of key risk-management decisions (S&S M10.1;
       Transparency M1.1 keeps previous documentation versions). Privacy-preserving logging of
-      inputs and outputs is only an example monitoring method (S&S M3.5). Record retention,
-      not automatic event logging. Judgement call: partial rather than none.
+      inputs and outputs is only an example monitoring method (S&S M3.5). Record retention
+      (Safety and Security chapter: providers of models with systemic risk only), not
+      automatic event logging. Judgement call: partial rather than none.
     reviewer: "PENDING REVIEW"

@@ -88,14 +88,14 @@ without disturbing the anchor mappings, each across all 28 controls:
   suppliers and model governance.
 - **EU General-Purpose AI Code of Practice** (final, 10 Jul 2025; voluntary, assessed as adequate
   to show compliance with AI Act Arts.53 and 55) — model-level governance for general-purpose AI
-  providers. The strongest optional framework on governance: `full` on roles, risk process and
-  acceptance criteria, documentation, evaluations, security, monitoring, incident reporting,
-  management review and the downstream handoff, mostly through the Safety and Security chapter,
-  which applies only to models with systemic risk; `none` on literacy, privacy, content marking,
-  operator competence, accuracy and suppliers.
+  providers. The strongest optional framework: `full` on the risk process and acceptance criteria,
+  documentation, evaluations, security, monitoring, incident reporting, management review and the
+  downstream handoff, mostly through the Safety and Security chapter, which applies only to models
+  with systemic risk; `none` on registration, content marking, operator competence, accuracy and
+  suppliers.
 
 Their coverage shape (see [`docs/coverage.md`](docs/coverage.md): anchors 61–64% strong vs.
-the others 0–43%) is itself the analytical point — a security/governance/privacy framework
+the others 0–36%) is itself the analytical point — a security/governance/privacy framework
 is not an AI-governance framework. The same mechanism extends to further frameworks.
 
 Each mapping records the **nature** of correspondence — `full` / `partial` / `superset`

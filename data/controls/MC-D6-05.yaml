@@ -166,8 +166,10 @@ mappings:
     rationale: >
       The Model Report must specify how the model is intended to operate, including its
       principles, how it prioritises instructions, topics it refuses and its system prompt
-      (S&S M7.1(4)); Copyright M1.4 requires technical safeguards against copyright-infringing
-      outputs and an acceptable-use prohibition; the Model Documentation records design
-      specifications and decision rationale (Transparency M1.1). Design documentation and
-      specific safeguards, not a design-and-development process.
+      (S&S M7.1(4); Safety and Security chapter: providers of models with systemic risk only);
+      Copyright M1.4 requires technical safeguards against copyright-infringing outputs and an
+      acceptable-use prohibition; the Model Documentation records design specifications and
+      decision rationale (Transparency M1.1) (not for qualifying open-source models without
+      systemic risk, AI Act Art.53(2)). Design documentation and specific safeguards, not a
+      design-and-development process.
     reviewer: "PENDING REVIEW"

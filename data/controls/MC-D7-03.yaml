@@ -138,8 +138,9 @@ mappings:
     confidence: medium
     rationale: >
       Signatories assess the adequacy of their Framework and their adherence to it at least
-      every 12 months or sooner on material change, with remediation plans and a versioned
-      changelog (S&S M1.3), and assign internal and, as appropriate, external assurance to the
+      every 12 months or sooner on material change, with remediation plans where non-adherence
+      risks are found and a versioned changelog (S&S M1.3), and assign a party (e.g. a Chief
+      Audit Executive) to provide internal and, as appropriate, external assurance to the
       supervisory management body (S&S M8.1). Judgement call: full for the systemic-risk
       framework; partial is arguable because it covers that framework only (Safety and
       Security chapter: providers of models with systemic risk only).

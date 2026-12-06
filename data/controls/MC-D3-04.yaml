@@ -158,13 +158,16 @@ mappings:
     reviewer: "PENDING REVIEW"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
-    ref: null
-    label: null
-    relationship: none
-    confidence: medium
+    ref: "Transparency M1.1"
+    label: "Unsuitable-data detection documented"
+    relationship: partial
+    confidence: low
     rationale: >
-      No privacy or data-protection measure as such. Privacy is one example risk for systemic
-      risk identification (S&S Appendix 1.1), and the Code points to privacy-preserving
-      logging as a monitoring method (S&S M3.5) and limits evaluators' handling of user data;
-      data protection stays with the GDPR, outside the Code.
+      The Model Documentation Form asks for any measures to detect unsuitable data sources,
+      including personal data leading to its unlawful processing (Transparency M1.1) (not for
+      qualifying open-source models without systemic risk, AI Act Art.53(2)), and privacy and
+      the protection of personal data are among the example risks for systemic risk
+      identification (S&S Appendix 1.1); privacy-preserving logging is an example monitoring
+      method (S&S M3.5). Parallel to MC-D3-03: disclosure and risk identification, not privacy
+      management, which stays with the GDPR. Judgement call: partial rather than none.
     reviewer: "PENDING REVIEW"

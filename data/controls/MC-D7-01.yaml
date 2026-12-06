@@ -153,9 +153,11 @@ mappings:
     rationale: >
       S&S M3.5 requires post-market monitoring of the model's capabilities, propensities,
       affordances and effects, using methods such as user feedback, reporting channels, bug
-      bounties and monitoring of use, including monitoring within the signatory's own AI
-      systems, and gives independent external evaluators free access to the most capable model
-      versions. Judgement call: full; partial is arguable because it serves systemic-risk
-      assessment only (Safety and Security chapter: providers of models with systemic risk
-      only).
+      bounties and monitoring of use, including monitoring within its own AI systems where the
+      signatory integrates its model, and gives an adequate number of independent external
+      evaluators free access to the most capable model versions unless the model is similarly
+      safe or safer. The Framework describes the monitoring process (S&S M1.1, M1.2(1)(b)),
+      standing in for a monitoring plan. Judgement call: full; partial is arguable because
+      there is no separate monitoring plan and it serves systemic-risk assessment only (Safety
+      and Security chapter: providers of models with systemic risk only).
     reviewer: "PENDING REVIEW"

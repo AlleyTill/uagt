@@ -138,10 +138,11 @@ mappings:
     relationship: full
     confidence: medium
     rationale: >
-      S&S M4.1 requires measurable systemic risk tiers or other acceptance criteria, a
-      justification of how they ensure each risk and the overall risk are acceptable, and a
-      safety margin; S&S M4.2 allows proceeding with development or market release only if the
-      risks are acceptable, otherwise restricting, withdrawing or mitigating. Judgement call:
-      full for systemic risk; partial is arguable for the same scope reason (Safety and
-      Security chapter: providers of models with systemic risk only).
+      S&S M4.1 requires measurable systemic risk tiers (or, where tiers are not suitable and
+      the risk is not a specified systemic risk, other acceptance criteria), a justification
+      of how they ensure each risk and the overall risk are acceptable, and a safety margin;
+      S&S M4.2 allows proceeding with development or market release only if the risks are
+      acceptable, otherwise restricting, withdrawing or mitigating. Judgement call: full for
+      systemic risk; partial is arguable for the same scope reason (Safety and Security
+      chapter: providers of models with systemic risk only).
     reviewer: "PENDING REVIEW"

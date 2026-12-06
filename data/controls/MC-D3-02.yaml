@@ -138,6 +138,7 @@ mappings:
     rationale: >
       The Model Documentation Form asks for data curation methodologies and any measures to
       detect unsuitable data sources (Transparency M1.1), and filtering and cleaning training
-      data is an example safety mitigation (S&S M5.1(1)). It documents what was done; it sets
-      no data-quality requirement. Judgement call: partial rather than none.
+      data is an example safety mitigation (S&S M5.1(1)). It documents what was done (not for
+      qualifying open-source models without systemic risk, AI Act Art.53(2)); it sets no
+      data-quality requirement. Judgement call: partial rather than none.
     reviewer: "PENDING REVIEW"

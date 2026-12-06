@@ -20,7 +20,7 @@ How each framework covers the 28 Master Controls. **Strong** = `full` + `superse
 | China GenAI Measures | 1 | 0 | 18 | 0 | 9 | 0 | 4% |
 | Colorado Chatbot Safety Act | 0 | 0 | 10 | 0 | 18 | 0 | 0% |
 | China Anthropomorphic AI Measures | 1 | 0 | 18 | 0 | 9 | 0 | 4% |
-| EU GPAI Code of Practice | 12 | 0 | 10 | 0 | 6 | 0 | 43% |
+| EU GPAI Code of Practice | 10 | 0 | 13 | 0 | 5 | 0 | 36% |
 
 ## Coverage by domain × framework
 
@@ -28,10 +28,10 @@ Each cell: **strong-coverage controls / total controls** in that domain (strong 
 
 | Domain | ISO/IEC 42001 | NIST AI RMF | EU AI Act | ISO/IEC 27001 | SOC 2 (TSC) | COBIT 2019 | ISO/IEC 27701 | Korea AI Basic Act | Colorado ADMT Act | China GenAI Measures | Colorado Chatbot Safety Act | China Anthropomorphic AI Measures | EU GPAI Code of Practice |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D1 — Accountability & organisational governance | 3/4 | 4/4 | 0/4 | 1/4 | 1/4 | 3/4 | 0/4 | 0/4 | 0/4 | 0/4 | 0/4 | 0/4 | 1/4 |
+| D1 — Accountability & organisational governance | 3/4 | 4/4 | 0/4 | 1/4 | 1/4 | 3/4 | 0/4 | 0/4 | 0/4 | 0/4 | 0/4 | 0/4 | 0/4 |
 | D2 — Risk & impact assessment | 2/3 | 2/3 | 2/3 | 0/3 | 0/3 | 1/3 | 0/3 | 1/3 | 0/3 | 0/3 | 0/3 | 0/3 | 2/3 |
 | D3 — Data governance & quality | 2/4 | 2/4 | 3/4 | 0/4 | 0/4 | 0/4 | 1/4 | 0/4 | 0/4 | 0/4 | 0/4 | 0/4 | 0/4 |
-| D4 — Transparency, documentation & records | 3/4 | 1/4 | 4/4 | 1/4 | 0/4 | 0/4 | 0/4 | 1/4 | 0/4 | 1/4 | 0/4 | 1/4 | 2/4 |
+| D4 — Transparency, documentation & records | 3/4 | 1/4 | 4/4 | 1/4 | 0/4 | 0/4 | 0/4 | 1/4 | 0/4 | 1/4 | 0/4 | 1/4 | 1/4 |
 | D5 — Human oversight & autonomy | 0/2 | 1/2 | 2/2 | 0/2 | 0/2 | 0/2 | 0/2 | 1/2 | 0/2 | 0/2 | 0/2 | 0/2 | 0/2 |
 | D6 — Robustness, accuracy & security | 2/5 | 4/5 | 3/5 | 1/5 | 1/5 | 1/5 | 0/5 | 0/5 | 0/5 | 0/5 | 0/5 | 0/5 | 2/5 |
 | D7 — Lifecycle monitoring & post-market surveillance | 3/3 | 2/3 | 2/3 | 2/3 | 2/3 | 3/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 3/3 |

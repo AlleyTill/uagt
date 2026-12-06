@@ -145,7 +145,7 @@ mappings:
     reviewer: "PENDING REVIEW"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
-    ref: "S&S C6 (M6.1-M6.2)"
+    ref: "S&S C6, M5.1"
     label: "Security mitigations"
     relationship: full
     confidence: medium
@@ -154,7 +154,11 @@ mappings:
       infrastructure across the lifecycle against unauthorised release, access and model
       theft: a Security Goal naming threat actors including insiders (M6.1) and the
       mitigations in Appendix 4, including protection of unreleased parameters, interface
-      hardening, insider-threat measures and security assurance (M6.2). Judgement call: full;
-      partial is arguable because models less capable than an openly released model are exempt
-      (Safety and Security chapter: providers of models with systemic risk only).
+      hardening, insider-threat measures and security assurance (M6.2), with alternatives
+      allowed where they meet the same objectives, until the parameters are published or
+      securely deleted; adversarial manipulation of model behaviour is covered by safety
+      mitigations robust to fine-tuning attacks and jailbreaking (S&S M5.1). Judgement call:
+      full; partial is arguable because models less capable than an openly released model are
+      exempt from C6 (Safety and Security chapter: providers of models with systemic risk
+      only).
     reviewer: "PENDING REVIEW"
