@@ -144,3 +144,18 @@ mappings:
       Art.29 lets regulators summon the legal representative or principal person in charge. No
       allocation of internal roles beyond that. Judgement call: partial rather than none.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "S&S C8 (M8.1-M8.3)"
+    label: "Systemic risk responsibility allocation"
+    relationship: full
+    confidence: medium
+    rationale: >
+      S&S M8.1 requires clearly defined responsibilities for managing systemic risk across all
+      levels of the organisation (oversight, ownership, support and monitoring, assurance),
+      allocated from the supervisory management body to operational teams and assurance
+      providers; M8.2 requires matching resources and M8.3 a healthy risk culture. Copyright
+      M1.1 assigns responsibility for the copyright policy. Judgement call: full for the roles
+      it covers; partial is arguable because it is limited to systemic risk (Safety and
+      Security chapter: providers of models with systemic risk only).
+    reviewer: "PENDING REVIEW"

@@ -155,3 +155,17 @@ mappings:
       platforms, not a handoff of residual risk to customers. Judgement call: partial rather
       than none.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "Transparency M1.2"
+    label: "Downstream provider information"
+    relationship: full
+    confidence: medium
+    rationale: >
+      Signatories proactively give downstream providers the documentation intended for them
+      and answer requests within 14 days so they can understand the model and meet their own
+      AI Act obligations (Transparency M1.2); acceptable-use policies prohibit
+      copyright-infringing uses (Copyright M1.4(1)(b)); and signatories help downstream actors
+      report serious incidents (S&S M9.1(2)). Judgement call: full for the
+      provider-to-downstream handoff.
+    reviewer: "PENDING REVIEW"

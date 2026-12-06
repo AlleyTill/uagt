@@ -141,3 +141,15 @@ mappings:
       No supplier governance. Art.25 puts review duties on app stores and other distribution
       platforms, which are downstream of the provider.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      No supplier-governance measure. The Model Documentation lists models a fine-tuned model
+      depends on (Transparency M1.1), and the copyright measures also apply to crawlers used
+      on a signatory's behalf (Copyright M1.2-M1.3), but suppliers and components are not
+      governed.
+    reviewer: "PENDING REVIEW"

@@ -146,3 +146,15 @@ mappings:
       not an examination of representativeness or bias. Judgement call: partial rather than
       none.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "Transparency M1.1"
+    label: "Bias-detection measures documented"
+    relationship: partial
+    confidence: low
+    rationale: >
+      The Model Documentation Form asks for any measures to detect identifiable biases in the
+      data (Transparency M1.1), and non-discrimination is among the example risks for systemic
+      risk identification (S&S Appendix 1.1). Disclosure of existing measures, not a duty to
+      examine or mitigate bias. Judgement call: partial rather than none.
+    reviewer: "PENDING REVIEW"

@@ -129,3 +129,17 @@ mappings:
       Art.11(1) requires training data to come from lawful sources and meet legal and value
       requirements. Lawful sourcing, not a provenance trail across the lifecycle.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "Transparency M1.1"
+    label: "Training-data provenance in model docs"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      The Model Documentation (Transparency M1.1, Model Documentation Form) records data
+      provenance and how training, testing and validation data were obtained and selected,
+      including how rights to third-party data were obtained. Copyright M1.2-M1.3 require web
+      crawlers to respect technological protection measures, exclude listed piracy sites and
+      follow robots.txt and other machine-readable rights reservations. Documentation and
+      crawling rules, not a provenance trail across the lifecycle.
+    reviewer: "PENDING REVIEW"

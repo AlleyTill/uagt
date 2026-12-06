@@ -154,3 +154,17 @@ mappings:
       termination. None of these gives information for interpreting outputs. Judgement call:
       partial rather than none.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "Transparency M1.2"
+    label: "Information to downstream providers"
+    relationship: full
+    confidence: medium
+    rationale: >
+      Signatories give downstream providers the Model Documentation intended for them
+      (including intended uses, acceptable use policy and technical means for integration)
+      and, on request, further information needed to understand the model's capabilities and
+      limitations and meet their own AI Act obligations, within 14 days save in exceptional
+      circumstances (Transparency M1.2). Judgement call: full for deployers; partial is
+      arguable because end users are not addressed.
+    reviewer: "PENDING REVIEW"

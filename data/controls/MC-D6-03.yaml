@@ -143,3 +143,18 @@ mappings:
       manipulation is addressed through data; resilience of the deployed system is not
       addressed as such.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "S&S C6 (M6.1-M6.2)"
+    label: "Security mitigations"
+    relationship: full
+    confidence: medium
+    rationale: >
+      S&S Commitment 6 requires cybersecurity protection for the model and physical
+      infrastructure across the lifecycle against unauthorised release, access and model
+      theft: a Security Goal naming threat actors including insiders (M6.1) and the
+      mitigations in Appendix 4, including protection of unreleased parameters, interface
+      hardening, insider-threat measures and security assurance (M6.2). Judgement call: full;
+      partial is arguable because models less capable than an openly released model are exempt
+      (Safety and Security chapter: providers of models with systemic risk only).
+    reviewer: "PENDING REVIEW"

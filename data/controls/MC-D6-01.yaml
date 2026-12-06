@@ -128,3 +128,14 @@ mappings:
       No accuracy or reliability requirement. Art.11(5) refers only to continuously improving
       service performance through data updates.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      No accuracy or reliability requirement. Model evaluations assess capabilities,
+      propensities and effects relevant to systemic risk (S&S M3.2), not accuracy for an
+      intended purpose.
+    reviewer: "PENDING REVIEW"

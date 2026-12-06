@@ -151,3 +151,14 @@ mappings:
       disclosure and, by reference to the Labeling Measures, content labelling; the labelling
       detail itself is mapped under CN-GENAI.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      No content-marking or disclosure measure. Watermarks and provenance techniques appear
+      only as an example post-market monitoring method (S&S M3.5(9)); marking of synthetic
+      content is an AI Act Art.50 duty outside the Code.
+    reviewer: "PENDING REVIEW"

@@ -145,3 +145,17 @@ mappings:
       content looks at effects on users and vulnerable groups, so it is credited here; it is
       still framed as a security assessment, not a fundamental-rights impact assessment.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "S&S M2.1, M3.1"
+    label: "Systemic risk identification incl. effects on people"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      Systemic risk identification covers risks to public health, safety, public security,
+      fundamental rights and society (S&S Appendix 1.1, used in M2.1), and risk analysis may
+      draw on participatory research into effects on natural persons, including vulnerable
+      groups (S&S M3.1(8)). A model-level systemic-risk assessment, not an impact assessment
+      of a deployed AI system (Safety and Security chapter: providers of models with systemic
+      risk only).
+    reviewer: "PENDING REVIEW"

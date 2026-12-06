@@ -141,3 +141,17 @@ mappings:
       management, network and data security, and risk plans and emergency response. These are
       safety management systems for the service, not an organisational AI policy, so partial.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "S&S C1"
+    label: "Safety and Security Framework"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      S&S Commitment 1 requires a state-of-the-art Safety and Security Framework describing
+      the systemic-risk management processes, implemented and updated, with a Framework
+      assessment at least every 12 months (S&S M1.1-M1.3); Copyright M1.1 requires a
+      documented copyright policy with assigned responsibilities. Both are policies for
+      specific risks, the Framework only for providers of models with systemic risk, not an
+      organisational AI policy, so partial.
+    reviewer: "PENDING REVIEW"

@@ -132,3 +132,14 @@ mappings:
       No training or literacy duty for personnel. Art.7 has the state promote public awareness
       and AI literacy; Art.9 requires staff matched to the service but not their training.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      No AI literacy or training measure. S&S M8.2 requires resources for those responsible
+      for systemic risk and M8.3 a healthy risk culture (e.g. communicating the Framework to
+      staff), but neither addresses competence or training.
+    reviewer: "PENDING REVIEW"

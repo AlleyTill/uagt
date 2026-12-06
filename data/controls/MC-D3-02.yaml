@@ -129,3 +129,15 @@ mappings:
       optimisation and updating of data. Art.11(4) requires a safety evaluation of synthetic
       training data. Quality-related, but without stated quality criteria.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "Transparency M1.1"
+    label: "Data curation documented"
+    relationship: partial
+    confidence: low
+    rationale: >
+      The Model Documentation Form asks for data curation methodologies and any measures to
+      detect unsuitable data sources (Transparency M1.1), and filtering and cleaning training
+      data is an example safety mitigation (S&S M5.1(1)). It documents what was done; it sets
+      no data-quality requirement. Judgement call: partial rather than none.
+    reviewer: "PENDING REVIEW"

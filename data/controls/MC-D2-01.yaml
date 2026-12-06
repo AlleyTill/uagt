@@ -154,3 +154,18 @@ mappings:
       process but not specified as a documented, repeatable method. Judgement call: partial;
       full is arguable.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "S&S C2-C5, M1.2"
+    label: "Systemic risk assessment and mitigation"
+    relationship: full
+    confidence: medium
+    rationale: >
+      Along the model lifecycle, signatories continuously assess systemic risks (lighter-touch
+      evaluations at trigger points, post-market monitoring, serious incidents) and run a full
+      process at least before placing the model on the market: identify systemic risks (C2),
+      analyse them (C3), determine acceptability (C4) and mitigate and reassess (C5, C6) (S&S
+      M1.2). Judgement call: full as a documented, repeatable risk process; partial is
+      arguable because it covers systemic risks only (Safety and Security chapter: providers
+      of models with systemic risk only).
+    reviewer: "PENDING REVIEW"

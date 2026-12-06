@@ -156,3 +156,15 @@ mappings:
       of minors' data handling. Specific to interaction data; general privacy duties stay with
       the Personal Information Protection Law (not mapped).
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      No privacy or data-protection measure as such. Privacy is one example risk for systemic
+      risk identification (S&S Appendix 1.1), and the Code points to privacy-preserving
+      logging as a monitoring method (S&S M3.5) and limits evaluators' handling of user data;
+      data protection stays with the GDPR, outside the Code.
+    reviewer: "PENDING REVIEW"

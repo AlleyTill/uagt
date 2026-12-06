@@ -141,3 +141,17 @@ mappings:
       handling of security incidents, and Art.23(7) puts rectification of major risks into the
       security assessment. There is no stand-alone duty to report incidents to the authority.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "S&S C9 (M9.1-M9.4)"
+    label: "Serious incident reporting"
+    relationship: full
+    confidence: high
+    rationale: >
+      S&S Commitment 9 requires tracking, documenting and reporting serious incidents and
+      possible corrective measures to the AI Office and, as applicable, national authorities:
+      initial reports within 2, 5, 10 or 15 days depending on the harm, updates at least every
+      four weeks, a final report within 60 days of resolution, root-cause analysis, and
+      five-year retention (Safety and Security chapter: providers of models with systemic risk
+      only).
+    reviewer: "PENDING REVIEW"

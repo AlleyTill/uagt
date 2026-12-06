@@ -131,3 +131,17 @@ mappings:
       replacing social interaction, controlling users' psychology or inducing addiction; those
       are prohibitions, not acceptance criteria (credited under MC-D6-05).
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "S&S C4 (M4.1-M4.2)"
+    label: "Systemic risk acceptance criteria"
+    relationship: full
+    confidence: medium
+    rationale: >
+      S&S M4.1 requires measurable systemic risk tiers or other acceptance criteria, a
+      justification of how they ensure each risk and the overall risk are acceptable, and a
+      safety margin; S&S M4.2 allows proceeding with development or market release only if the
+      risks are acceptable, otherwise restricting, withdrawing or mitigating. Judgement call:
+      full for systemic risk; partial is arguable for the same scope reason (Safety and
+      Security chapter: providers of models with systemic risk only).
+    reviewer: "PENDING REVIEW"

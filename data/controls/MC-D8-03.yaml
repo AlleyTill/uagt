@@ -149,3 +149,17 @@ mappings:
       training-data rules apply to the provider's own pre-training and fine-tuning (Art.11;
       credited under MC-D3).
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "Transparency; S&S C1-C10"
+    label: "Whole Code"
+    relationship: full
+    confidence: high
+    rationale: >
+      The Code is a compliance instrument for general-purpose AI model providers under AI Act
+      Arts.53 and 55: model documentation and information to the AI Office and downstream
+      providers (Transparency chapter), a copyright policy (Copyright chapter), and, for
+      models with systemic risk, the full systemic-risk framework, evaluation, mitigation,
+      security, reporting and incident duties (Safety and Security chapter). Voluntary;
+      adherence lets signatories demonstrate compliance.
+    reviewer: "PENDING REVIEW"

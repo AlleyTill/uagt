@@ -157,3 +157,17 @@ mappings:
       (Art.19); and may not offer virtual-relative or virtual-partner services to minors
       (Art.14 para.1). Specific design limits, not a design-and-development process.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "S&S M7.1(4), Copyright M1.4"
+    label: "Model specification; output safeguards"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      The Model Report must specify how the model is intended to operate, including its
+      principles, how it prioritises instructions, topics it refuses and its system prompt
+      (S&S M7.1(4)); Copyright M1.4 requires technical safeguards against copyright-infringing
+      outputs and an acceptable-use prohibition; the Model Documentation records design
+      specifications and decision rationale (Transparency M1.1). Design documentation and
+      specific safeguards, not a design-and-development process.
+    reviewer: "PENDING REVIEW"

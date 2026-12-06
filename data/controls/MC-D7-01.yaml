@@ -144,3 +144,18 @@ mappings:
       para.2 requires reacting to signs of over-dependence. Monitoring duties without a stated
       monitoring plan.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "S&S M3.5"
+    label: "Post-market monitoring"
+    relationship: full
+    confidence: medium
+    rationale: >
+      S&S M3.5 requires post-market monitoring of the model's capabilities, propensities,
+      affordances and effects, using methods such as user feedback, reporting channels, bug
+      bounties and monitoring of use, including monitoring within the signatory's own AI
+      systems, and gives independent external evaluators free access to the most capable model
+      versions. Judgement call: full; partial is arguable because it serves systemic-risk
+      assessment only (Safety and Security chapter: providers of models with systemic risk
+      only).
+    reviewer: "PENDING REVIEW"

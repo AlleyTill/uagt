@@ -134,3 +134,16 @@ mappings:
       filing (Art.26) go to regulators; neither is technical documentation of how the system
       was developed.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "Transparency M1.1"
+    label: "Model Documentation"
+    relationship: full
+    confidence: high
+    rationale: >
+      Transparency M1.1 requires documentation of at least the Model Documentation Form
+      contents (architecture, design specifications, training process and rationale, data,
+      compute and energy), kept up to date and retained for 10 years; S&S M10.1 adds detailed
+      descriptions of architecture, integration, evaluations and safety mitigations for
+      systemic-risk models.
+    reviewer: "PENDING REVIEW"

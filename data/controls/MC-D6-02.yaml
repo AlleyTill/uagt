@@ -141,3 +141,16 @@ mappings:
       capabilities. Safety against named harms, not robustness to errors, faults or drift
       generally.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "S&S C5 (M5.1)"
+    label: "Safety mitigations robust to attack"
+    relationship: partial
+    confidence: medium
+    rationale: >
+      S&S Commitment 5 requires appropriate safety mitigations along the model lifecycle,
+      sufficiently robust under adversarial pressure such as fine-tuning attacks or
+      jailbreaking (M5.1), with examples from data filtering to input and output filtering and
+      staged access. Aimed at systemic risks (Safety and Security chapter: providers of models
+      with systemic risk only), not robustness to errors, faults or drift generally.
+    reviewer: "PENDING REVIEW"

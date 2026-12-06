@@ -138,3 +138,16 @@ mappings:
       or health. Provider-level intervention and stop, not human oversight of individual
       outputs. Judgement call: partial rather than none.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "S&S Appendix 1.4(2), M4.2"
+    label: "Loss-of-control risk; halt or withdraw"
+    relationship: partial
+    confidence: low
+    rationale: >
+      Loss of control, meaning humans losing the ability to reliably direct, modify or shut
+      down a model, is a specified systemic risk to be identified and assessed (S&S Appendix
+      1.4(2)); if risks are not acceptable, signatories do not release, restrict, withdraw or
+      recall the model (S&S M4.2). Model-level controls, not oversight of a system during use.
+      Judgement call: partial rather than none.
+    reviewer: "PENDING REVIEW"

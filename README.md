@@ -8,7 +8,8 @@ An open, machine-readable, citable, and continuously versioned crosswalk anchore
 with optional cross-mappings to **ISO/IEC 27001**, **SOC 2 (Trust Services Criteria)**,
 **COBIT 2019**, **ISO/IEC 27701**, the **Korea AI Basic Act**, **Colorado's ADMT law
 (SB26-189)**, **China's generative-AI measures**, **Colorado's Chatbot Safety Act
-(HB26-1263)**, and **China's Anthropomorphic AI measures** — twelve frameworks in all.
+(HB26-1263)**, **China's Anthropomorphic AI measures**, and the **EU General-Purpose AI Code of
+Practice** — thirteen frameworks in all.
 
 Organizations adopting AI rarely get to pick a single governance regime — they are
 pulled toward all three at once. UAGT publishes the reconciliation between them as a
@@ -49,7 +50,7 @@ the source frameworks. Every control carries the traceability spine: an upward `
 sideways framework `mappings`, and forward `evidence` artefacts.
 
 The three anchor frameworks (ISO/IEC 42001, NIST AI RMF, EU AI Act) are **required** on
-every control (FR1). Nine further frameworks attach *optionally* to the Master Control Set
+every control (FR1). Ten further frameworks attach *optionally* to the Master Control Set
 without disturbing the anchor mappings, each across all 28 controls:
 
 - **ISO/IEC 27001:2022**, **SOC 2 (Trust Services Criteria)**, and **COBIT 2019** — strong on
@@ -85,9 +86,16 @@ without disturbing the anchor mappings, each across all 28 controls:
   interaction-data privacy, crisis intervention, minors' protection and incident handling, and
   `none` on literacy, documentation, operator competence, accuracy, testing, management review,
   suppliers and model governance.
+- **EU General-Purpose AI Code of Practice** (final, 10 Jul 2025; voluntary, assessed as adequate
+  to show compliance with AI Act Arts.53 and 55) — model-level governance for general-purpose AI
+  providers. The strongest optional framework on governance: `full` on roles, risk process and
+  acceptance criteria, documentation, evaluations, security, monitoring, incident reporting,
+  management review and the downstream handoff, mostly through the Safety and Security chapter,
+  which applies only to models with systemic risk; `none` on literacy, privacy, content marking,
+  operator competence, accuracy and suppliers.
 
 Their coverage shape (see [`docs/coverage.md`](docs/coverage.md): anchors 61–64% strong vs.
-the others 0–32%) is itself the analytical point — a security/governance/privacy framework
+the others 0–43%) is itself the analytical point — a security/governance/privacy framework
 is not an AI-governance framework. The same mechanism extends to further frameworks.
 
 Each mapping records the **nature** of correspondence — `full` / `partial` / `superset`

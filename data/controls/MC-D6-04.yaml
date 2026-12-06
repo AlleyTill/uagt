@@ -138,3 +138,18 @@ mappings:
       criteria (credited under MC-D2-02, as CN-GENAI treats its security assessment). Art.28
       only encourages security testing in an AI sandbox platform.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: "S&S M3.2, Appendix 3"
+    label: "Model evaluations"
+    relationship: full
+    confidence: medium
+    rationale: >
+      Signatories conduct at least state-of-the-art model evaluations, including open-ended
+      testing and red-teaming (S&S M3.2), meeting the rigour, elicitation and evaluation-team
+      requirements of Appendix 3 and involving qualified independent external evaluators
+      unless an exception applies (Appendix 3.5), with lighter-touch evaluations at trigger
+      points (M1.2). Judgement call: full; partial is arguable because evaluations target
+      systemic risk (Safety and Security chapter: providers of models with systemic risk
+      only).
+    reviewer: "PENDING REVIEW"

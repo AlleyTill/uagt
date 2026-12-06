@@ -139,3 +139,14 @@ mappings:
       and minors' mode (Art.14 para.2) are controls for end users, credited under MC-D6-05 and
       MC-D3-04, as CN-GENAI and US-CO-CHATBOT treat user-facing interaction rules.
     reviewer: "PENDING REVIEW"
+  - framework: EU-GPAI-COP
+    version: "Final, 10 Jul 2025"
+    ref: null
+    label: null
+    relationship: none
+    confidence: medium
+    rationale: >
+      The Code does not address the competence of people overseeing AI systems or the
+      configuration of human-AI interaction; the model specification in the Model Report (S&S
+      M7.1(4)) describes intended model behaviour, not operators.
+    reviewer: "PENDING REVIEW"
