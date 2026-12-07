@@ -82,3 +82,7 @@ tags:
     kind: role
     label: "Operators of AI above the training-compute threshold"
     description: "Korea AI Basic Act Art.32 safety duties, which apply above a training-compute threshold set in the Enforcement Decree (10^26 FLOPs, Decree Art.24)."
+  - id: content-dissemination-platform-cn
+    kind: role
+    label: "Content-dissemination platforms in China"
+    description: "Platforms that disseminate content, with duties under the Labeling Measures (Labeling Art.6)."

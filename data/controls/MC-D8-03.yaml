@@ -159,11 +159,13 @@ mappings:
     confidence: high
     applies_to: [gpai-model-provider, gpai-systemic-risk-provider]
     rationale: >
-      The Code is a compliance instrument for general-purpose AI model providers under AI Act
-      Arts.53 and 55: model documentation and information to the AI Office and downstream
-      providers (Transparency chapter), a copyright policy (Copyright chapter), and, for
-      models with systemic risk, the full systemic-risk framework, evaluation, mitigation,
-      security, reporting and incident commitments (Safety and Security chapter). Voluntary:
-      the Code imposes no obligations, and adherence helps signatories demonstrate compliance
-      but is not conclusive evidence of it.
+      The Code is a compliance instrument for general-purpose AI model providers under AI
+      Act Arts.53 and 55: model documentation and information to the AI Office and
+      downstream providers (Transparency chapter), a copyright policy (Copyright chapter),
+      and, for models with systemic risk, the full systemic-risk framework, evaluation,
+      mitigation, security, reporting and incident commitments (Safety and Security
+      chapter). Voluntary: signatories choose to adhere, and adherence helps them
+      demonstrate compliance but is not conclusive evidence of it. The Transparency measures
+      do not apply to qualifying open-source models without systemic risk (AI Act
+      Art.53(2)).
     reviewer: "PENDING REVIEW"

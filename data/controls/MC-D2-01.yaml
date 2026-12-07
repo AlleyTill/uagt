@@ -139,14 +139,16 @@ mappings:
     rationale: >
       Element covered: technically feasible and reasonable measures, for known minors,
       against explicit sexual content and responses that simulate emotional dependence,
-      judged through testing, monitoring and documentation.
-      Where the operator knows a user is a minor, it must institute technically feasible
-      measures to prevent explicit sexual content and interactions (6-1-1710(2)(c)) and
-      reasonable measures to prevent responses that simulate emotional dependence or isolation
-      from real-world supports (6-1-1710(2)(d)). Rules 12.3 and 12.4 judge those measures by
-      testing, monitoring, remediation and documentation of the alternatives considered. This
-      treats named harms; it is not a general, documented risk-assessment process. Judgement
-      call: partial rather than none.
+      judged through testing, monitoring and documentation. Where the operator knows a user
+      is a minor (an estimated age counts as knowledge), it must institute technically
+      feasible measures to prevent explicit sexual content and interactions (6-1-1710(2)(c))
+      and reasonable measures to prevent responses that simulate emotional dependence or
+      isolation from real-world supports (6-1-1710(2)(d)). Rule 12.3 judges feasibility by
+      factors including whether alternative safeguards were considered and whether the
+      measure's evaluation and testing are documented (12.3(A)(3), (8)); Rule 12.4 adds
+      periodic testing, monitoring and prompt remediation. This treats named harms; it is
+      not a general, documented risk-assessment process. Judgement call: partial rather than
+      none.
     reviewer: "PENDING REVIEW"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"

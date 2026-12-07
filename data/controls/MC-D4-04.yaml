@@ -105,7 +105,7 @@ mappings:
     label: "Explicit, implicit and platform labels on generated content"
     relationship: full
     confidence: medium
-    applies_to: [genai-service-provider-cn]
+    applies_to: [genai-service-provider-cn, content-dissemination-platform-cn]
     rationale: >
       Labeling Art.4 requires explicit labels that users can perceive, on the content or the
       interface and in exported files, where the service may confuse or mislead the public
@@ -119,7 +119,8 @@ mappings:
       GB 45438 cl.5 (explicit); GB 45438 cl.6.1 with Annex E (implicit). Judgement call:
       full because content that may mislead must carry visible labels and platforms must
       surface the marks; partial is arguable because explicit labels are conditional and
-      waivable on request (Labeling Art.9).
+      waivable on request (Labeling Art.9). The Labeling Measures have applied since 1 Sep
+      2025 (Labeling Art.14).
     reviewer: "PENDING REVIEW"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
