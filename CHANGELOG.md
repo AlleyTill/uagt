@@ -13,6 +13,7 @@ standard changes, MINOR for added controls/mappings, PATCH for corrections.
 ### Changed — fork working changes (2026-12-07)
 - Reviewer value `PENDING REVIEW` is now `UNREVIEWED` on 141 mappings (US-CO-ADMT, CN-GENAI,
   US-CO-CHATBOT, CN-ANTHRO, EU-GPAI-COP).
+- `release.yml` now warns instead of failing when mappings are `UNREVIEWED`.
 - Added an optional `applies_to` field on mappings (ids from `data/applies-to-tags.yaml`), with a
   per-framework default in the manifest for the six management standards.
 - Ratings: EU-GPAI-COP `MC-D6-03` full → partial; CN-ANTHRO `MC-D6-02` confidence medium → low.
