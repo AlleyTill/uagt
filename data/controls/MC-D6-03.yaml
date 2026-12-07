@@ -158,8 +158,10 @@ mappings:
     applies_to: [gpai-systemic-risk-provider]
     rationale: >
       Element covered: protection of the model and its infrastructure against unauthorised
-      release, access and model theft (C6), plus robustness to adversarial manipulation (M5.1).
-      Not covered: resilience to failures or availability, which the control also asks for.
+      release, access and model theft (C6), including security incident handling, response
+      and recovery for breaches (Appendix 4), plus robustness to adversarial manipulation
+      (M5.1). Not covered: resilience to failures that are not attacks, or availability of a
+      service, which the control also asks for.
       S&S Commitment 6 requires cybersecurity protection for the model and physical
       infrastructure across the lifecycle against unauthorised release, access and model
       theft: a Security Goal naming threat actors including insiders (M6.1) and the
