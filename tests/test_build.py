@@ -177,3 +177,19 @@ def test_validator_accepts_known_applies_to_tag_and_exports_it():
     rows = bt.build_rows([good])
     assert rows[0]["applies_to"] == "gpai-model-provider; high-risk-ai-provider"
     assert rows[1]["applies_to"] == ""
+
+
+def test_applies_to_tags_have_kind_and_valid_implies():
+    recs = bt.load_applies_to_records()
+    ids = {r["id"] for r in recs}
+    for r in recs:
+        assert r["kind"] in ("role", "scope"), f"{r['id']} needs kind role or scope"
+        for target in r.get("implies", []):
+            assert target in ids, f"{r['id']} implies unknown tag {target}"
+
+
+def test_validator_flags_all_organisations_combined_with_other_tags():
+    bad = _bad()
+    bad["mappings"][0]["applies_to"] = ["all-organisations", "gpai-model-provider"]
+    problems = bt.validate([bad], MANIFEST)
+    assert any("cannot be combined" in p for p in problems)

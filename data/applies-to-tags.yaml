@@ -1,49 +1,72 @@
 # Controlled vocabulary for the optional `applies_to` field on a mapping.
 #
 # A mapping's `applies_to` lists up to three of these ids to say who or what the cited
-# provision applies to, when that is narrower than the framework as a whole. Leave it out
-# when the provision applies generally. Ratings do not change with the tag: the tag records
-# reach, the relationship records how much of the control the provision covers.
+# provision applies to, when that is narrower than the framework as a whole. Ratings do not
+# change with the tag: the tag records reach, the relationship records how much of the control
+# the provision covers.
 #
-# This is the INITIAL vocabulary. Add or reword entries before populating the field, and
-# keep ids stable once mappings use them (ids are machine keys; labels are for display).
+# Rules:
+# - Empty or absent `applies_to` means "unspecified" (not "applies to everyone").
+# - `all-organisations` means "applies to whoever adopts the framework" and is exclusive:
+#   it cannot be combined with other tags (the build checks this).
+# - Tags mean "applies to", not "is": one organisation can hold several roles.
+# - `kind` is `role` (a party with duties) or `scope` (a class that covers everyone).
+# - `implies` lists tags that always hold when this one does, so counts can avoid double
+#   counting (a systemic-risk provider is also a general-purpose model provider).
+# - Ids are machine keys and are never reused. Retire an id by setting `deprecated: true`;
+#   do not delete or repurpose it. Labels are for display and may be reworded.
+# - Initial vocabulary, drawn from the seven regulatory frameworks. Extend before populating.
 tags:
   - id: all-organisations
+    kind: scope
     label: "Any organisation"
     description: "Voluntary management standards and general duties that apply to whoever adopts them."
   - id: high-risk-ai-provider
+    kind: role
     label: "Providers of high-risk AI systems"
     description: "EU AI Act Chapter III provider duties."
   - id: high-risk-ai-deployer
+    kind: role
     label: "Deployers of high-risk AI systems"
     description: "EU AI Act deployer duties, including the fundamental rights impact assessment."
   - id: gpai-model-provider
+    kind: role
     label: "Providers of general-purpose AI models"
     description: "EU AI Act Chapter V obligations and the Transparency and Copyright chapters of the GPAI Code of Practice."
   - id: gpai-systemic-risk-provider
+    kind: role
+    implies: [gpai-model-provider]
     label: "Providers of general-purpose AI models with systemic risk"
     description: "EU AI Act Art.55 and the Safety and Security chapter of the GPAI Code of Practice."
   - id: synthetic-content-actor
+    kind: role
     label: "Providers and deployers of AI that generates or manipulates content"
     description: "EU AI Act Art.50 transparency duties for certain AI systems."
   - id: ai-business-operator
+    kind: role
     label: "AI business operators"
     description: "Korea AI Basic Act duties on operators generally."
   - id: high-impact-ai-operator
+    kind: role
     label: "Operators of high-impact AI"
     description: "Korea AI Basic Act duties for high-impact AI."
   - id: admt-developer
+    kind: role
     label: "Developers of covered automated decision-making technology"
     description: "Colorado ADMT Act developer duties."
   - id: admt-deployer
+    kind: role
     label: "Deployers of covered automated decision-making technology"
     description: "Colorado ADMT Act deployer duties."
   - id: chatbot-operator
+    kind: role
     label: "Operators of conversational AI services"
     description: "Colorado Chatbot Safety Act duties; many apply only where the user is known to be a minor."
   - id: genai-service-provider-cn
+    kind: role
     label: "Providers of generative AI services to the public in China"
     description: "China Interim Measures for generative AI services and the Labeling Measures."
   - id: anthropomorphic-service-provider-cn
+    kind: role
     label: "Providers of anthropomorphic AI interaction services in China"
     description: "China Anthropomorphic AI Interaction Services Measures (CAC Order No. 21)."

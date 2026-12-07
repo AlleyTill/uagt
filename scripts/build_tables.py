@@ -90,9 +90,18 @@ def load_controls() -> list[dict]:
     return controls
 
 
+def load_applies_to_records() -> list[dict]:
+    """Return the tag records from data/applies-to-tags.yaml."""
+    return load_yaml(APPLIES_TO_PATH)["tags"]
+
+
 def load_applies_to_tags() -> dict[str, str]:
     """Return {tag id: label} from data/applies-to-tags.yaml."""
-    return {t["id"]: t["label"] for t in load_yaml(APPLIES_TO_PATH)["tags"]}
+    return {t["id"]: t["label"] for t in load_applies_to_records()}
+
+
+# Tag that means "any organisation"; it may not be combined with other tags.
+APPLIES_TO_ANY = "all-organisations"
 
 
 def validate(controls: list[dict], manifest: dict) -> list[str]:
@@ -134,7 +143,12 @@ def validate(controls: list[dict], manifest: dict) -> list[str]:
         for m in ctrl.get("mappings", []):
             fw = m.get("framework")
             frameworks_present.add(fw)
-            for tag in m.get("applies_to") or []:
+            tags_used = m.get("applies_to") or []
+            if APPLIES_TO_ANY in tags_used and len(tags_used) > 1:
+                problems.append(
+                    f"{where}: {fw} applies_to '{APPLIES_TO_ANY}' cannot be combined with other tags"
+                )
+            for tag in tags_used:
                 if tag not in applies_to_tags:
                     problems.append(
                         f"{where}: {fw} applies_to '{tag}' is not in data/applies-to-tags.yaml"
