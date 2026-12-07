@@ -119,6 +119,7 @@ mappings:
     label: "Anti-discrimination across design stages"
     relationship: partial
     confidence: low
+    applies_to: [genai-service-provider-cn]
     rationale: >
       Element covered: measures against discrimination across algorithm design,
       training-data selection, model generation and service provision.
@@ -133,6 +134,7 @@ mappings:
     label: "Design prohibitions"
     relationship: partial
     confidence: medium
+    applies_to: [chatbot-operator]
     rationale: >
       The Act constrains design: no points or similar rewards at unpredictable intervals to
       drive a known minor's engagement (6-1-1710(2)(b); Rule 12.2 lists leaderboards, badges,
@@ -151,6 +153,7 @@ mappings:
     label: "Design limits: dependence, manipulation, exit"
     relationship: partial
     confidence: medium
+    applies_to: [anthropomorphic-service-provider-cn]
     rationale: >
       Providers may not excessively flatter users or induce emotional dependence or addiction
       that harms real relationships, or use emotional manipulation to induce unreasonable

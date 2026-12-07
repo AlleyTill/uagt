@@ -98,6 +98,7 @@ mappings:
     label: "Request and correction of personal data used in a decision"
     relationship: partial
     confidence: medium
+    applies_to: [admt-deployer]
     rationale: >
       After an adverse outcome the deployer must, on request, give instructions for
       requesting the personal data used and correcting factually incorrect or materially
@@ -116,6 +117,7 @@ mappings:
     label: "Protecting user inputs and usage records"
     relationship: partial
     confidence: medium
+    applies_to: [genai-service-provider-cn]
     rationale: >
       GenAI Art.11 para.1 requires providers to protect users' inputs and usage records, collect
       no unnecessary personal information, and not unlawfully share them or retain identifying
@@ -130,6 +132,7 @@ mappings:
     label: "Minors' privacy and data controls"
     relationship: partial
     confidence: medium
+    applies_to: [chatbot-operator]
     rationale: >
       For users it knows are minors, the operator must comply with the Colorado Privacy Act
       (part 13) on minors' privacy and data (6-1-1710(2)(g)) and offer tools to manage privacy
@@ -148,6 +151,7 @@ mappings:
     label: "Interaction-data protection"
     relationship: partial
     confidence: medium
+    applies_to: [anthropomorphic-service-provider-cn]
     rationale: >
       Art.16 requires encryption and access control for user interaction data, bars giving it
       to third parties without legal basis or the right-holder's explicit consent, requires

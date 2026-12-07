@@ -102,6 +102,7 @@ mappings:
     label: "Improving training-data quality"
     relationship: partial
     confidence: medium
+    applies_to: [genai-service-provider-cn]
     rationale: >
       GenAI Art.7(4) requires effective measures to improve training-data quality, naming
       truthfulness, accuracy, objectivity and diversity. It sets no quality criteria and
@@ -123,6 +124,7 @@ mappings:
     label: "Training-data cleaning, annotation and checks"
     relationship: partial
     confidence: medium
+    applies_to: [anthropomorphic-service-provider-cn]
     rationale: >
       Art.11(2) requires cleaning and annotation under national rules to improve the
       transparency and reliability of training data, and Art.11(5) routine checks and regular

@@ -118,6 +118,7 @@ mappings:
     label: "Testing of safeguards (Rules 12.3, 12.4)"
     relationship: partial
     confidence: low
+    applies_to: [chatbot-operator]
     rationale: >
       Element covered: testing of safeguards, which the rules treat as a factor (before and
       periodically after deployment, Rule 12.3(A)(6); periodic testing, Rule 12.4(A)(1)).

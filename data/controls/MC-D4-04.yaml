@@ -103,6 +103,7 @@ mappings:
     label: "Explicit, implicit and platform labels on generated content"
     relationship: full
     confidence: medium
+    applies_to: [genai-service-provider-cn]
     rationale: >
       Labeling Art.4 requires explicit labels that users can perceive, on the content or the
       interface and in exported files, where the service may confuse or mislead the public
@@ -124,6 +125,7 @@ mappings:
     label: "Disclosure that the service is AI"
     relationship: partial
     confidence: medium
+    applies_to: [chatbot-operator]
     rationale: >
       Operators must clearly and conspicuously disclose to users that the service is
       artificial intelligence: at the start of the first interaction each day, at least every
@@ -141,6 +143,7 @@ mappings:
     label: "AI labelling and AI-interaction reminders"
     relationship: full
     confidence: medium
+    applies_to: [anthropomorphic-service-provider-cn]
     rationale: >
       Art.18 para.1 requires providers to fulfil the labelling duties for AI-generated
       synthetic content (the Labeling Measures, mapped under CN-GENAI) and to take effective

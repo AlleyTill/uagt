@@ -90,6 +90,7 @@ mappings:
     label: "Developer disclosure of training-data categories"
     relationship: partial
     confidence: low
+    applies_to: [admt-developer]
     rationale: >
       6-1-1702(1)(b) requires developers to tell deployers the categories of data, including
       personal data, used to train the covered ADMT, to the extent known; Rule 5.2.E
@@ -104,6 +105,7 @@ mappings:
     label: "Lawful sources of training data and models"
     relationship: partial
     confidence: medium
+    applies_to: [genai-service-provider-cn]
     rationale: >
       GenAI Art.7(1) requires training data and foundation models to come from lawful sources.
       It governs acquisition but sets no duty to record or track provenance; the recommended
@@ -125,6 +127,7 @@ mappings:
     label: "Lawful sources of training data"
     relationship: partial
     confidence: medium
+    applies_to: [anthropomorphic-service-provider-cn]
     rationale: >
       Art.11(1) requires training data to come from lawful sources and meet legal and value
       requirements. Lawful sourcing, not a provenance trail across the lifecycle.

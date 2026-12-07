@@ -97,6 +97,7 @@ mappings:
     label: "Meaningful human review by a designated reviewer"
     relationship: partial
     confidence: low
+    applies_to: [admt-deployer]
     rationale: >
       Element covered: a deployer-designated reviewer with authority to approve, modify or
       override a decision (meaningful human review).
@@ -116,6 +117,7 @@ mappings:
     label: "Provider bears content-producer and handler responsibility"
     relationship: partial
     confidence: low
+    applies_to: [genai-service-provider-cn]
     rationale: >
       Element covered: legal accountability placed on the provider as content producer and
       handler.
@@ -142,6 +144,7 @@ mappings:
     label: "Primary safety responsibility and staffing"
     relationship: partial
     confidence: low
+    applies_to: [anthropomorphic-service-provider-cn]
     rationale: >
       Element covered: primary safety responsibility placed on the provider, with
       content-management staff matched to the service.

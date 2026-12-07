@@ -66,8 +66,8 @@ tags:
     description: "Colorado Chatbot Safety Act duties; many apply only where the user is known to be a minor."
   - id: genai-service-provider-cn
     kind: role
-    label: "Providers of generative AI services to the public in China"
-    description: "China Interim Measures for generative AI services and the Labeling Measures."
+    label: "Providers of generative AI and other AI-generated content services in China"
+    description: "China Interim Measures for generative AI services, and the Labeling Measures, which also reach providers under the Algorithmic Recommendation and Deep Synthesis Provisions (Labeling Art.2)."
   - id: anthropomorphic-service-provider-cn
     kind: role
     label: "Providers of anthropomorphic AI interaction services in China"

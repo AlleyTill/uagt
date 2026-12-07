@@ -115,6 +115,7 @@ mappings:
     label: "Security assessment for public-opinion services"
     relationship: partial
     confidence: low
+    applies_to: [genai-service-provider-cn]
     rationale: >
       Element covered: a security assessment for services with public-opinion attributes or
       social-mobilisation capacity.
@@ -132,6 +133,7 @@ mappings:
     label: "Measures against named harms to minors"
     relationship: partial
     confidence: low
+    applies_to: [chatbot-operator]
     rationale: >
       Element covered: technically feasible and reasonable measures, for known minors,
       against explicit sexual content and responses that simulate emotional dependence,
@@ -150,6 +152,7 @@ mappings:
     label: "Lifecycle security and risk assessment"
     relationship: partial
     confidence: medium
+    applies_to: [anthropomorphic-service-provider-cn]
     rationale: >
       Art.10 para.1 requires providers to meet safety duties across the service lifecycle, set
       security requirements for deployment, operation, upgrade and termination, deploy safety

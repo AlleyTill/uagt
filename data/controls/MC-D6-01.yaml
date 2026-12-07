@@ -103,6 +103,7 @@ mappings:
     label: "Accuracy and reliability of generated content"
     relationship: partial
     confidence: medium
+    applies_to: [genai-service-provider-cn]
     rationale: >
       GenAI Art.4(5) requires effective measures, suited to the service type, to improve the
       accuracy and reliability of generated content. Accuracy and reliability are undefined and

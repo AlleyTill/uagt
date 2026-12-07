@@ -93,6 +93,7 @@ mappings:
     label: "Qualifications for meaningful human review"
     relationship: partial
     confidence: medium
+    applies_to: [admt-deployer]
     rationale: >
       Meaningful human review requires a trained reviewer who considers relevant, available
       primary evidence, does not default to the system output, and has enough information to

@@ -92,6 +92,7 @@ mappings:
     label: "Developer records demonstrating compliance"
     relationship: partial
     confidence: medium
+    applies_to: [admt-developer]
     rationale: >
       Developers must keep, for at least 3 years, records reasonably necessary to show
       compliance, including version identifiers, changelogs and the update notices sent to
@@ -105,6 +106,7 @@ mappings:
     label: "Explanations to regulators on inspection"
     relationship: partial
     confidence: low
+    applies_to: [genai-service-provider-cn]
     rationale: >
       Element covered: a duty to explain training-data sources, annotation rules and
       algorithm mechanisms to regulators on inspection.

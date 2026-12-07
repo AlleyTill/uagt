@@ -93,6 +93,7 @@ mappings:
     label: "Notice of material updates to deployers"
     relationship: partial
     confidence: low
+    applies_to: [admt-developer]
     rationale: >
       Element covered: developer notice to deployers of material updates and of changes to
       intended use, limitations or risk mitigation.
@@ -113,6 +114,7 @@ mappings:
     label: "Complaint and reporting channel"
     relationship: partial
     confidence: low
+    applies_to: [genai-service-provider-cn]
     rationale: >
       Element covered: a published complaint and reporting channel that surfaces issues in
       operation.
@@ -127,6 +129,7 @@ mappings:
     label: "Crisis detection and escalation in operation"
     relationship: partial
     confidence: low
+    applies_to: [chatbot-operator]
     rationale: >
       Element covered: a suicide and self-harm protocol that operates in use, with
       escalation for repeated or severe crisis indicators.
@@ -143,6 +146,7 @@ mappings:
     label: "Identifying user safety risks in operation"
     relationship: partial
     confidence: medium
+    applies_to: [anthropomorphic-service-provider-cn]
     rationale: >
       Art.13 para.1 requires providers, while protecting privacy, to promptly identify safety
       risks users face during the service and take emergency measures; Art.10 para.1 requires

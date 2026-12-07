@@ -94,6 +94,7 @@ mappings:
     label: "Deployer record retention"
     relationship: partial
     confidence: medium
+    applies_to: [admt-deployer]
     rationale: >
       Deployers must keep records reasonably necessary to show compliance for at least 3
       years after each consequential decision, which may include version identifiers and
@@ -106,6 +107,7 @@ mappings:
     label: "Logs of output supplied without explicit labels (6 months)"
     relationship: partial
     confidence: low
+    applies_to: [genai-service-provider-cn]
     rationale: >
       Labeling Art.9 lets a provider supply content without explicit labels at a user's request,
       once the user agreement sets the user's labelling duty, provided it keeps logs, including
@@ -132,6 +134,7 @@ mappings:
     label: "Network log retention"
     relationship: partial
     confidence: medium
+    applies_to: [anthropomorphic-service-provider-cn]
     rationale: >
       Art.10 para.1 requires providers to retain network logs as the law requires (the
       Cybersecurity Law, not mapped), and Art.24 to keep records when handling major safety

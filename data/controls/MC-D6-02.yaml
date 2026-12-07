@@ -104,6 +104,7 @@ mappings:
     label: "Secure, stable and continuous service"
     relationship: partial
     confidence: low
+    applies_to: [genai-service-provider-cn]
     rationale: >
       Element covered: a stable and continuous service (the "stable and continuous" part of
       "secure, stable and continuous").
@@ -118,6 +119,7 @@ mappings:
     label: "Safety safeguards: minors and crisis protocol"
     relationship: partial
     confidence: medium
+    applies_to: [chatbot-operator]
     rationale: >
       Operators must implement a protocol to respond to prompts about suicidal ideation or
       self-harm, including referral to a crisis service provider (not a law enforcement
@@ -134,6 +136,7 @@ mappings:
     label: "Crisis intervention"
     relationship: partial
     confidence: medium
+    applies_to: [anthropomorphic-service-provider-cn]
     rationale: >
       Art.13 para.2 requires providers to generate calming content and encourage seeking help
       when a user shows extreme emotion, and to intervene with assistance and contact a

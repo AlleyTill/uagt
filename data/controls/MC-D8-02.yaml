@@ -93,6 +93,7 @@ mappings:
     label: "Developer handoff of uses, limits and updates"
     relationship: full
     confidence: medium
+    applies_to: [admt-developer]
     rationale: >
       Developers must give deployers the intended uses and known harmful or inappropriate
       uses, known limitations and risks, circumstances where the ADMT should not be used,
@@ -122,6 +123,7 @@ mappings:
     label: "Service agreement with users"
     relationship: partial
     confidence: medium
+    applies_to: [genai-service-provider-cn]
     rationale: >
       GenAI Art.9 para.2 requires a service agreement with registered users setting out both
       sides' rights and obligations. It allocates responsibilities by contract but does not say
@@ -135,6 +137,7 @@ mappings:
     label: "Parental controls"
     relationship: partial
     confidence: low
+    applies_to: [chatbot-operator]
     rationale: >
       Element covered: tools for a parent or guardian to manage a known minor's privacy and
       account settings.
@@ -150,6 +153,7 @@ mappings:
     label: "Service agreement and user registration"
     relationship: partial
     confidence: low
+    applies_to: [anthropomorphic-service-provider-cn]
     rationale: >
       Element covered: responsibilities set by service agreement and registration, and tools
       given to guardians (Art.14 para.2).

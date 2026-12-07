@@ -91,6 +91,7 @@ mappings:
     label: "Meaningful human review and reconsideration"
     relationship: partial
     confidence: medium
+    applies_to: [admt-deployer]
     rationale: >
       After an adverse outcome a consumer may request, and the deployer must provide, an
       opportunity for meaningful human review and reconsideration of the decision, to the
@@ -131,6 +132,7 @@ mappings:
     label: "Restrict or stop the service on major risk"
     relationship: partial
     confidence: low
+    applies_to: [anthropomorphic-service-provider-cn]
     rationale: >
       Element covered: the provider's duty to restrict functions or stop the service on a
       major safety risk, and to intervene when a user's life or health is threatened (Art.13

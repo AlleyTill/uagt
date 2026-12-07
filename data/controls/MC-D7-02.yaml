@@ -105,6 +105,7 @@ mappings:
     label: "Unlawful content: stop, rectify and report"
     relationship: partial
     confidence: medium
+    applies_to: [genai-service-provider-cn]
     rationale: >
       GenAI Art.14 para.1 requires providers that find unlawful content to stop and remove it,
       rectify the model and report to the authorities. Limited to unlawful content, not
@@ -117,6 +118,7 @@ mappings:
     label: "Annual report to the Attorney General"
     relationship: partial
     confidence: low
+    applies_to: [chatbot-operator]
     rationale: >
       Element covered: an annual report to the Attorney General of crisis-referral numbers
       and protocols (from 1 Jul 2027).
@@ -135,6 +137,7 @@ mappings:
     label: "Handling major safety risks"
     relationship: partial
     confidence: medium
+    applies_to: [anthropomorphic-service-provider-cn]
     rationale: >
       Art.24 requires restricting functions or stopping the service when a major safety risk
       is found, and keeping records; Art.29 requires rectification when regulators summon the

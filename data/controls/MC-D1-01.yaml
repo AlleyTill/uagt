@@ -135,6 +135,7 @@ mappings:
     label: "Safety management systems"
     relationship: partial
     confidence: medium
+    applies_to: [anthropomorphic-service-provider-cn]
     rationale: >
       Art.9 makes providers bear primary safety responsibility and set up management systems
       for algorithm-mechanism review, science-and-technology ethics review, content

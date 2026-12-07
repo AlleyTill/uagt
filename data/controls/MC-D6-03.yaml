@@ -110,6 +110,7 @@ mappings:
     label: "Secure, stable and continuous service"
     relationship: partial
     confidence: low
+    applies_to: [genai-service-provider-cn]
     rationale: >
       Element covered: a secure service and resilience to failures that interrupt it (the
       "secure" part; no threats or security measures are named).
@@ -139,6 +140,7 @@ mappings:
     label: "Data poisoning, tampering and leakage"
     relationship: partial
     confidence: medium
+    applies_to: [anthropomorphic-service-provider-cn]
     rationale: >
       Art.11(2) requires preventing data poisoning and data tampering, and Art.11(6) necessary
       measures for data security against leakage; Art.16 requires encryption and access

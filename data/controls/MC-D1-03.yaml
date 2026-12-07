@@ -107,6 +107,7 @@ mappings:
     label: "Security assessment and algorithm filing"
     relationship: partial
     confidence: low
+    applies_to: [genai-service-provider-cn]
     rationale: >
       GenAI Art.17 requires providers of services with public-opinion attributes or
       social-mobilisation capacity to carry out a security assessment under relevant national
@@ -132,6 +133,7 @@ mappings:
     label: "Algorithm filing"
     relationship: partial
     confidence: medium
+    applies_to: [anthropomorphic-service-provider-cn]
     rationale: >
       Art.26 requires filing, change and deregistration under the Algorithmic Recommendation
       Provisions (not mapped), with annual verification by the cyberspace authorities, and

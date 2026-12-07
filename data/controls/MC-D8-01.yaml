@@ -94,6 +94,7 @@ mappings:
     label: "Developer-deployer fault allocation; indemnities void"
     relationship: partial
     confidence: low
+    applies_to: [admt-developer, admt-deployer]
     rationale: >
       In an action alleging unlawful discrimination under state anti-discrimination laws
       (6-1-1707(1)), 6-1-1707 allocates fault between developers and deployers by relative
@@ -113,6 +114,7 @@ mappings:
     label: "Lawful-source foundation models and data"
     relationship: partial
     confidence: low
+    applies_to: [genai-service-provider-cn]
     rationale: >
       Element covered: use of foundation models and data from lawful sources, which reaches
       third-party components.

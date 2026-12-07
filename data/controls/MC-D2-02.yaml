@@ -135,6 +135,7 @@ mappings:
     label: "Security assessment"
     relationship: partial
     confidence: medium
+    applies_to: [anthropomorphic-service-provider-cn]
     rationale: >
       Art.22 requires a security assessment, reported to the provincial cyberspace authority,
       at launch or when functions are added, on major technical change, at 1 million
