@@ -136,8 +136,9 @@ mappings:
     rationale: >
       The Measures do not address the competence of people overseeing the system; Art.9
       requires only content-management staff matched to the service. The exit path (Art.19)
-      and minors' mode (Art.14 para.2) are controls for end users, credited under MC-D6-05 and
-      MC-D3-04, as CN-GENAI and US-CO-CHATBOT treat user-facing interaction rules.
+      is a control for end users, credited under MC-D6-05, and the minors' mode and guardian
+      tools (Art.14 para.2) under MC-D8-02, as CN-GENAI and US-CO-CHATBOT treat user-facing
+      interaction rules.
     reviewer: "PENDING REVIEW"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"

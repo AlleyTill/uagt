@@ -145,7 +145,7 @@ mappings:
 
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
-    ref: "Art.8(5)-(6), Art.14 para.1, Art.19"
+    ref: "Arts.8(5)-(6), 10 para.2, 14 para.1, 19"
     label: "Design limits: dependence, manipulation, exit"
     relationship: partial
     confidence: medium

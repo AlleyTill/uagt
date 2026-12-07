@@ -144,7 +144,7 @@ mappings:
 
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
-    ref: "Art.16"
+    ref: "Arts.16-17"
     label: "Interaction-data protection"
     relationship: partial
     confidence: medium
