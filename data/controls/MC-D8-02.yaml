@@ -91,7 +91,7 @@ mappings:
     version: "SB26-189 (Sess. Laws 2026, ch. 131) + 4 CCR 904-6 (adopted 19 Nov 2026)"
     ref: "C.R.S. 6-1-1702(1)-(2)"
     label: "Developer handoff of uses, limits and updates"
-    relationship: partial
+    relationship: full
     confidence: medium
     rationale: >
       Developers must give deployers the intended uses and known harmful or inappropriate
@@ -105,17 +105,16 @@ mappings:
       content (5.2.C intended and harmful uses; 5.2.D use, monitoring and review
       instructions). In an action alleging unlawful discrimination, developer liability is
       limited to uses intended, documented, marketed, advertised, configured, or contracted
-      for by the developer (6-1-1707(5)(a)(I)). Judgement call: partial, because the Act
-      covers only the developer's information handoff, not the wider management of residual
-      risk passed to customers and downstream users; it is the core of the developer's
-      duties, but it is an information duty only, runs to deployers rather than other
-      downstream users, applies only where
-      the ADMT was marketed, advertised, configured, contracted, sold, or licensed to be
-      used to materially influence a consequential decision (6-1-1702(3); see also
-      6-1-1702(5)), lets trade secrets and legally protected information be withheld, with
-      notice to the deployer (6-1-1702(1), (1)(e)), deems some insurers compliant, and does
-      not apply to HIPAA covered entities (except for employment decisions) or FDA-overseen
-      medical devices (6-1-1708).
+      for by the developer (6-1-1707(5)(a)(I)). Judgement call: full for the
+      developer-to-deployer handoff and the allocation of responsibility between developer and deployer;
+      partial is arguable because it is an information duty and runs to deployers rather
+      than other downstream users. Reach limits, which belong in applies_to and not in the
+      rating: it applies only where the ADMT was marketed, advertised, configured,
+      contracted, sold, or licensed to be used to materially influence a consequential
+      decision (6-1-1702(3); see also 6-1-1702(5)), lets trade secrets and legally protected
+      information be withheld, with notice to the deployer (6-1-1702(1), (1)(e)), deems some
+      insurers compliant, and does not apply to HIPAA covered entities (except for
+      employment decisions) or FDA-overseen medical devices (6-1-1708).
     reviewer: "PENDING REVIEW"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
