@@ -77,6 +77,7 @@ PAGE = """<!doctype html>
   .rationale {{ color: var(--muted); max-width: 38rem; }}
   .rationale details {{ margin-top: .35rem; }}
   .rationale summary {{ cursor: pointer; }}
+  .unreviewed {{ display: inline-block; border: 1px dashed currentColor; padding: 0 .35em; font-size: .75rem; margin-left: .3rem; }}
   .empty {{ padding: 2rem 0; color: var(--muted); }}
   footer {{ padding: 1.5rem clamp(1rem, 4vw, 3rem); border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }}
   a {{ color: var(--accent); }}
@@ -132,6 +133,7 @@ PAGE = """<!doctype html>
   Generated from canonical YAML by <code>scripts/build_site.py</code> — do not edit by hand.
   Data &amp; docs licensed CC BY 4.0; references identifiers only, never source text.
   Mappings are not legal advice or certification.
+  Rows marked Unreviewed have not been reviewed by a maintainer.
 </footer>
 
 <script type="application/json" id="data">{data_json}</script>
@@ -150,7 +152,7 @@ PAGE = """<!doctype html>
       ROWS.push({{
         control_id: c.id, control_title: c.title, domain: c.domain,
         framework: m.framework, ref: m.ref || "", label: m.label || "",
-        relationship: m.relationship, confidence: m.confidence,
+        relationship: m.relationship, confidence: m.confidence, reviewer: m.reviewer || "",
         rationale: (m.rationale || "").replace(/\\s+/g, " ").trim(),
       }});
     }}
@@ -218,7 +220,7 @@ PAGE = """<!doctype html>
         <td>${{esc(FW_LABELS[r.framework] || r.framework)}}</td>
         <td>${{r.ref ? `<code>${{esc(r.ref)}}</code>` : "—"}}</td>
         <td><span class="rel rel-${{esc(r.relationship)}}">${{esc(r.relationship)}}</span></td>
-        <td>${{esc(r.confidence)}}</td>
+        <td>${{esc(r.confidence)}}${{r.reviewer === "UNREVIEWED" ? ' <span class="unreviewed">Unreviewed</span>' : ""}}</td>
         <td class="rationale">${{esc(summary(r.rationale))}}${{summary(r.rationale) !== r.rationale
           ? `<details><summary>${{/Judgement call/.test(r.rationale) ? "Full reasoning (includes a judgement call)" : "Full reasoning"}}</summary><p>${{esc(r.rationale)}}</p></details>` : ""}}</td>
       </tr>`).join("");
