@@ -10,6 +10,16 @@ standard changes, MINOR for added controls/mappings, PATCH for corrections.
 
 ## [Unreleased]
 
+### Changed — fork working changes (2026-12-07)
+- Reviewer value `PENDING REVIEW` is now `UNREVIEWED` on 141 mappings (US-CO-ADMT, CN-GENAI,
+  US-CO-CHATBOT, CN-ANTHRO, EU-GPAI-COP).
+- Added an optional `applies_to` field on mappings (ids from `data/applies-to-tags.yaml`), with a
+  per-framework default in the manifest for the six management standards.
+- Ratings: EU-GPAI-COP `MC-D6-03` full → partial; CN-ANTHRO `MC-D6-02` confidence medium → low.
+  Reference fixes in seven mappings. 29 rationales start with "Element covered:".
+- `docs/omnibus-tracking.md`: Chapter V applies from 2 Aug 2025, Art.101 from 2 Aug 2026, Art.50
+  from 2 Aug 2026.
+
 ### Added — MINOR: EU General-Purpose AI Code of Practice
 - **13th framework: the General-Purpose AI Code of Practice** (`EU-GPAI-COP`; final version of
   10 Jul 2025; Transparency, Copyright, and Safety and Security chapters), voluntary, assessed as
