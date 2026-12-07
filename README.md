@@ -95,7 +95,7 @@ without disturbing the anchor mappings, each across all 28 controls:
   suppliers.
 
 Their coverage shape (see [`docs/coverage.md`](docs/coverage.md): anchors 61–64% strong vs.
-the others 0–36%) is itself the analytical point — a security/governance/privacy framework
+the others 0–32%) is itself the analytical point — a security/governance/privacy framework
 is not an AI-governance framework. The same mechanism extends to further frameworks.
 
 Each mapping records the **nature** of correspondence — `full` / `partial` / `superset`

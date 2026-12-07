@@ -25,15 +25,15 @@ standard changes, MINOR for added controls/mappings, PATCH for corrections.
   10 Jul 2025; Transparency, Copyright, and Safety and Security chapters), voluntary, assessed as
   adequate by the Commission and the AI Board (1 Aug 2025). Mapped across all 28 controls against
   the chapter PDFs and the Model Documentation Form from the Commission's source page. Result:
-  **10 full / 13 partial / 5 none** (36% strong, the highest of the optional frameworks; 6 of the
-  13 partials low confidence). Full on the risk process and acceptance criteria (`MC-D2-01`,
-  `MC-D2-03`), model documentation (`MC-D4-02`), security (`MC-D6-03`), evaluations (`MC-D6-04`),
+  **9 full / 14 partial / 5 none** (32% strong, level with COBIT 2019 as the highest of the optional frameworks; 6 of the
+  14 partials low confidence). Full on the risk process and acceptance criteria (`MC-D2-01`,
+  `MC-D2-03`), model documentation (`MC-D4-02`), evaluations (`MC-D6-04`),
   post-market monitoring (`MC-D7-01`), serious-incident reporting (`MC-D7-02`), Framework
   assessment (`MC-D7-03`), the downstream handoff (`MC-D8-02`) and GPAI model governance
   (`MC-D8-03`). Most full mappings rest on the Safety and Security chapter, which applies only to
   models with systemic risk, and the documentation measures exclude qualifying open-source models
   without systemic risk; rationales say so.
-- README: thirteen frameworks; the optional frameworks' strong-coverage range is now 0-36%.
+- README: thirteen frameworks; the optional frameworks' strong-coverage range is now 0-32%.
 - All 28 mappings carry `reviewer: "PENDING REVIEW"`. Manifest 0.7.0 → 0.8.0.
 
 ### Added — MINOR: China Anthropomorphic AI measures
