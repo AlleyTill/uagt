@@ -108,7 +108,7 @@ frameworks:
     superseded_by:
       name: "ISO/IEC 27701:2025 (standalone PIMS; own clauses 4-10 + Annex A controller/processor/shared tables)"
       published: "2025-10"
-      status: "Tracked, not yet remapped. The 2019 clause-7 refs remain pinned until they are remapped via the Annex F 2019-to-2025 correspondence."
+      status: "The 2019 edition was withdrawn on 2025-10-14. Tracked, not yet remapped. The 2019 clause-7 refs remain pinned until they are remapped via the Annex F 2019-to-2025 correspondence."
     notes: "Referenced by clause id only; text not reproduced."
 
   # Korea AI Basic Act - OPTIONAL attached framework (first non-EU/US statute). Maps strongly
