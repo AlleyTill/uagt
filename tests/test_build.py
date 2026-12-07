@@ -193,3 +193,28 @@ def test_validator_flags_all_organisations_combined_with_other_tags():
     bad["mappings"][0]["applies_to"] = ["all-organisations", "gpai-model-provider"]
     problems = bt.validate([bad], MANIFEST)
     assert any("cannot be combined" in p for p in problems)
+
+
+def test_framework_default_applies_to_fills_rows_with_a_ref_only():
+    defaults = {"ISO-IEC-42001": ["all-organisations"]}
+    cited = {"framework": "ISO-IEC-42001", "ref": "A.2.2"}
+    uncited = {"framework": "ISO-IEC-42001", "ref": None}
+    own = {"framework": "ISO-IEC-42001", "ref": "A.2.2", "applies_to": ["gpai-model-provider"]}
+    assert bt.effective_applies_to(cited, defaults) == ["all-organisations"]
+    assert bt.effective_applies_to(uncited, defaults) == []
+    assert bt.effective_applies_to(own, defaults) == ["gpai-model-provider"]
+
+
+def test_validator_flags_unknown_framework_default_tag():
+    manifest = {**MANIFEST, "frameworks": [dict(fw) for fw in MANIFEST["frameworks"]]}
+    manifest["frameworks"][0]["applies_to_default"] = ["not-a-real-tag"]
+    problems = bt.validate([_bad()], manifest)
+    assert any("applies_to_default" in p for p in problems)
+
+
+def test_json_and_csv_carry_the_framework_default():
+    out = bt.build_json(CONTROLS, MANIFEST)
+    iso = [m for c in out["controls"] for m in c["mappings"] if m["framework"] == "ISO-IEC-42001" and m["ref"]]
+    assert iso and all(m["applies_to"] == ["all-organisations"] for m in iso)
+    rows = bt.build_rows(CONTROLS, MANIFEST)
+    assert all(r["applies_to"] == "all-organisations" for r in rows if r["framework"] == "ISO-IEC-42001" and r["ref"])

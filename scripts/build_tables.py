@@ -104,6 +104,23 @@ def load_applies_to_tags() -> dict[str, str]:
 APPLIES_TO_ANY = "all-organisations"
 
 
+def framework_applies_to_defaults(manifest: dict | None) -> dict[str, list[str]]:
+    """Return {framework id: default applies_to tags} from the manifest (optional per framework)."""
+    if not manifest:
+        return {}
+    return {fw["id"]: list(fw.get("applies_to_default") or []) for fw in manifest["frameworks"]}
+
+
+def effective_applies_to(mapping: dict, defaults: dict[str, list[str]]) -> list[str]:
+    """A mapping's own tags; else its framework's default when it cites a provision; else none."""
+    own = mapping.get("applies_to")
+    if own:
+        return list(own)
+    if mapping.get("ref"):
+        return list(defaults.get(mapping["framework"], []))
+    return []
+
+
 def validate(controls: list[dict], manifest: dict) -> list[str]:
     """Return a list of human-readable problems. Empty list == valid."""
     problems: list[str] = []
@@ -114,6 +131,12 @@ def validate(controls: list[dict], manifest: dict) -> list[str]:
     # Allowed (framework, version) pairs from the pinned manifest.
     allowed_versions = {fw["id"]: fw["version"] for fw in manifest["frameworks"]}
     applies_to_tags = load_applies_to_tags()
+    for fw in manifest["frameworks"]:
+        for tag in fw.get("applies_to_default") or []:
+            if tag not in applies_to_tags:
+                problems.append(
+                    f"source-manifest.yaml: {fw['id']} applies_to_default '{tag}' is not in data/applies-to-tags.yaml"
+                )
 
     seen_ids: dict[str, str] = {}
     for ctrl in controls:
@@ -344,19 +367,32 @@ def render_coverage_md(controls: list[dict], manifest: dict) -> str:
     return "\n".join(out)
 
 
+def _json_control(ctrl: dict, defaults: dict[str, list[str]]) -> dict:
+    """Control for JSON output, with each mapping's effective applies_to filled in when there is one."""
+    out = {k: v for k, v in ctrl.items() if not k.startswith("_")}
+    mappings = []
+    for m in ctrl.get("mappings", []):
+        m = dict(m)
+        tags = effective_applies_to(m, defaults)
+        if tags:
+            m["applies_to"] = tags
+        mappings.append(m)
+    out["mappings"] = mappings
+    return out
+
+
 def build_json(controls: list[dict], manifest: dict) -> dict:
+    defaults = framework_applies_to_defaults(manifest)
     return {
         "manifest_version": manifest["manifest_version"],
         "updated": manifest["updated"],
         "frameworks": manifest["frameworks"],
-        "controls": [
-            {k: v for k, v in ctrl.items() if not k.startswith("_")}
-            for ctrl in sorted(controls, key=lambda c: c["id"])
-        ],
+        "controls": [_json_control(ctrl, defaults) for ctrl in sorted(controls, key=lambda c: c["id"])],
     }
 
 
-def build_rows(controls: list[dict]) -> list[dict]:
+def build_rows(controls: list[dict], manifest: dict | None = None) -> list[dict]:
+    defaults = framework_applies_to_defaults(manifest)
     rows = []
     for ctrl in sorted(controls, key=lambda c: c["id"]):
         for m in ctrl.get("mappings", []):
@@ -375,7 +411,7 @@ def build_rows(controls: list[dict]) -> list[dict]:
                     "confidence": m["confidence"],
                     "rationale": " ".join((m.get("rationale") or "").split()),
                     "reviewer": m["reviewer"],
-                    "applies_to": "; ".join(m.get("applies_to") or []),  # tag ids, last so column positions do not shift
+                    "applies_to": "; ".join(effective_applies_to(m, defaults)),  # tag ids, last so column positions do not shift
                 }
             )
     return rows
@@ -451,7 +487,7 @@ def main() -> int:
         json.dumps(build_json(controls, manifest), indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
-    rows = build_rows(controls)
+    rows = build_rows(controls, manifest)
     write_csv(rows, BUILD_DIR / "crosswalk.csv")
     xlsx_ok = write_xlsx(rows, BUILD_DIR / "crosswalk.xlsx")
 
