@@ -98,6 +98,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: a deployer-designated reviewer with authority to approve, modify or
+      override a decision (meaningful human review).
       6-1-1701(15) defines meaningful human review as review by an individual designated by
       the deployer with authority to approve, modify or override the decision, which the
       deployer must offer on request after an adverse outcome, to the extent commercially
@@ -115,6 +117,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: legal accountability placed on the provider as content producer and
+      handler.
       GenAI Art.9 para.1 makes the provider bear, under law, a content producer's
       responsibilities and network information security obligations, and a personal-information
       handler's where personal information is involved. It fixes where legal accountability for
@@ -139,6 +143,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: primary safety responsibility placed on the provider, with content-
+      management staff matched to the service.
       Art.9 places primary safety responsibility on the provider and requires
       content-management measures and staff matched to the service's type, scale and users.
       Art.29 lets regulators summon the legal representative or principal person in charge. No

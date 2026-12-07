@@ -136,6 +136,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: documentation of data curation methods and of measures to detect
+      unsuitable data sources.
       The Model Documentation Form asks for data curation methodologies and any measures to
       detect unsuitable data sources (Transparency M1.1), and filtering and cleaning training
       data is an example safety mitigation (S&S M5.1(1)). It documents what was done (not for

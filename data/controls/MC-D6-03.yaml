@@ -111,6 +111,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: a secure service and resilience to failures that interrupt it (the
+      "secure" part; no threats or security measures are named).
       GenAI Art.13 requires a secure, stable and continuous service: it reaches resilience to
       failures that interrupt the service, but names no threats or security measures. GenAI
       Art.9 para.1's network information security concerns content and personal information

@@ -141,6 +141,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: greater diversity of training data, using negative sampling and
+      adversarial training, to improve safety.
       Art.11(3) requires greater diversity of training data, using negative sampling and
       adversarial training, to improve the safety of generated content. Diversity for safety,
       not an examination of representativeness or bias. Judgement call: partial rather than
@@ -153,6 +155,7 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: documentation of measures to detect identifiable biases in the data.
       The Model Documentation Form asks for any measures to detect identifiable biases in the
       data (Transparency M1.1), and non-discrimination is among the example risks for systemic
       risk identification (S&S Appendix 1.1). Disclosure of existing measures (not for

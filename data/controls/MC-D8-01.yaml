@@ -114,6 +114,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: use of foundation models and data from lawful sources, which reaches
+      third-party components.
       GenAI Art.7(1) requires providers to use data and foundation models with lawful
       sources, which reaches third-party components. There is no wider
       supplier-governance duty. Judgement call: partial rather than none.

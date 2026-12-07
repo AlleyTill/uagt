@@ -106,6 +106,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: a duty to explain training-data sources, annotation rules and
+      algorithm mechanisms to regulators on inspection.
       GenAI Art.19 para.1 requires providers, on inspection, to explain the sources, scale
       and types of training data, annotation rules and algorithm mechanisms, with technical
       and data support. A duty to explain on request, not standing technical documentation.

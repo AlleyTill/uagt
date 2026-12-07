@@ -145,6 +145,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: retention of incident documentation for at least five years, and of
+      documentation and key risk-management decisions for 10 years.
       Signatories retain serious-incident documentation for at least five years (S&S M9.4),
       documentation for 10 years and records of key risk-management decisions (S&S M10.1;
       Transparency M1.1 keeps previous documentation versions). Privacy-preserving logging of

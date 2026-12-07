@@ -116,6 +116,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: a security assessment for services with public-opinion attributes or
+      social-mobilisation capacity.
       GenAI Art.17 requires a security assessment, under relevant national provisions (in
       practice the security-assessment rules, not mapped), for services with public-opinion
       attributes or social-mobilisation capacity. A form of risk assessment, not a
@@ -131,6 +133,9 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: technically feasible and reasonable measures, for known minors,
+      against explicit sexual content and responses that simulate emotional dependence,
+      judged through testing, monitoring and documentation.
       Where the operator knows a user is a minor, it must institute technically feasible
       measures to prevent explicit sexual content and interactions (6-1-1710(2)(c)) and
       reasonable measures to prevent responses that simulate emotional dependence or isolation

@@ -105,6 +105,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: a stable and continuous service (the "stable and continuous" part of
+      "secure, stable and continuous").
       GenAI Art.13 requires providers to keep their service secure, stable and continuous so
       that users can use it normally. An operating duty: it reaches faults that interrupt the
       service, but not errors in outputs, drift or adversarial conditions, and it sets no

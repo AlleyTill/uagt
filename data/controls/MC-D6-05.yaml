@@ -120,6 +120,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: measures against discrimination across algorithm design, training-
+      data selection, model generation and service provision.
       GenAI Art.4(2) requires effective measures against discrimination across algorithm design,
       training-data selection, model generation and optimisation, and service provision. One
       risk only, not a documented design and development process. GenAI Art.4 binds both

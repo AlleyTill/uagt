@@ -135,6 +135,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: a ban on stating that output is provided by or equivalent to a
+      licensed professional, with Rule 13.2 looking at controls designed to prevent it.
       Operators may not use any term, letter or phrase in the advertising, interface or
       outputs stating that output is provided by, endorsed by or equivalent to services of a
       licensed health-care, legal or mental-health professional or a qualified dietitian
@@ -149,6 +151,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: guidance on healthy use and prominent safety-risk warnings for
+      elderly users.
       Art.15 requires providers serving elderly users to guide healthy use and prominently
       warn of safety risks. Art.12 requires a service agreement and Art.20 advance notice of
       termination. None of these gives information for interpreting outputs. Judgement call:

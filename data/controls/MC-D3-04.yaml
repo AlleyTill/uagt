@@ -164,6 +164,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: documentation of measures to detect unsuitable data sources,
+      including personal data that would lead to unlawful processing.
       The Model Documentation Form asks for any measures to detect unsuitable data sources,
       including personal data leading to its unlawful processing (Transparency M1.1) (not for
       qualifying open-source models without systemic risk, AI Act Art.53(2)), and privacy and

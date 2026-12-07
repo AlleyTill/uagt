@@ -137,6 +137,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: tools for a parent or guardian to manage a known minor's privacy and
+      account settings.
       For known minors, operators must offer tools for a parent or guardian to manage the
       minor's privacy and account settings (6-1-1710(2)(h)(II)); Rule 12.5(B) bars dark
       patterns in those tools. This gives a responsible downstream party specific controls; it
@@ -150,6 +152,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: responsibilities set by service agreement and registration, and tools
+      given to guardians (Art.14 para.2).
       Art.12 requires a service agreement with users, registration, and the user's age and
       guardian or emergency contact; Art.14 para.2 requires guardian tools (risk alerts, usage
       overviews, blocking characters, limiting payments); Art.25 makes app stores check

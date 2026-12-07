@@ -132,6 +132,9 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: the provider's duty to restrict functions or stop the service on a
+      major safety risk, and to intervene when a user's life or health is threatened (Art.13
+      para.2).
       Art.24 requires providers that find a major safety risk to restrict functions or stop
       providing the service and keep records, and Art.13 para.2 requires intervention,
       including contacting a guardian or emergency contact, when a user faces threats to life
@@ -145,6 +148,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: assessment of loss-of-control risk, and the duty not to release, or
+      to restrict, withdraw or recall, the model if risks are not acceptable.
       Loss of control, meaning humans losing the ability to reliably direct, modify or shut
       down a model, is a specified systemic risk to be identified and assessed (S&S Appendix
       1.4(2)); if risks are not acceptable, signatories do not release, restrict, withdraw or

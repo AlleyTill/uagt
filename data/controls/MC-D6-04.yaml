@@ -119,6 +119,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: testing of safeguards, which the rules treat as a factor (before and
+      periodically after deployment, Rule 12.3(A)(6); periodic testing, Rule 12.4(A)(1)).
       The Act requires feasible and reasonable safeguards (6-1-1710(2)(c)-(d)), and the rules
       judge them partly by testing: before and periodically after deployment with realistic
       and adversarial scenarios (Rule 12.3(A)(6)), periodic testing of safeguards against

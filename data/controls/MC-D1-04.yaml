@@ -139,6 +139,8 @@ mappings:
     relationship: partial
     confidence: low
     rationale: >
+      Element covered: required competence of model evaluation teams (technical and domain
+      expertise).
       Model evaluation teams must combine technical expertise with relevant domain knowledge
       of the systemic risk, with indicative qualifications such as a PhD or publications, or
       three years of relevant work experience (S&S Appendix 3.4), and security measures
