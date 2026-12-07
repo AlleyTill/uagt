@@ -16,7 +16,7 @@ How each framework covers the 28 Master Controls. **Strong** = `full` + `superse
 | COBIT 2019 | 8 | 1 | 14 | 0 | 5 | 0 | 32% |
 | ISO/IEC 27701 | 0 | 1 | 7 | 0 | 20 | 0 | 4% |
 | Korea AI Basic Act | 3 | 0 | 16 | 0 | 9 | 0 | 11% |
-| Colorado ADMT Act | 1 | 0 | 11 | 0 | 17 | 0 | 4% |
+| Colorado ADMT Act | 0 | 0 | 12 | 0 | 17 | 0 | 0% |
 | China GenAI Measures | 1 | 0 | 18 | 0 | 9 | 0 | 4% |
 | Colorado Chatbot Safety Act | 0 | 0 | 10 | 0 | 18 | 0 | 0% |
 | China Anthropomorphic AI Measures | 1 | 0 | 18 | 0 | 9 | 0 | 4% |
@@ -35,7 +35,7 @@ Each cell: **strong-coverage controls / total controls** in that domain (strong 
 | D5 — Human oversight & autonomy | 0/2 | 1/2 | 2/2 | 0/2 | 0/2 | 0/2 | 0/2 | 1/2 | 0/2 | 0/2 | 0/2 | 0/2 | 0/2 |
 | D6 — Robustness, accuracy & security | 2/5 | 4/5 | 3/5 | 1/5 | 1/5 | 1/5 | 0/5 | 0/5 | 0/5 | 0/5 | 0/5 | 0/5 | 2/5 |
 | D7 — Lifecycle monitoring & post-market surveillance | 3/3 | 2/3 | 2/3 | 2/3 | 2/3 | 3/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 3/3 |
-| D8 — Value-chain, third-party & GPAI governance | 2/3 | 2/3 | 2/3 | 1/3 | 1/3 | 1/3 | 0/3 | 0/3 | 1/3 | 0/3 | 0/3 | 0/3 | 2/3 |
+| D8 — Value-chain, third-party & GPAI governance | 2/3 | 2/3 | 2/3 | 1/3 | 1/3 | 1/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 2/3 |
 
 ## Hard gaps (an anchor framework has no equivalent)
 
