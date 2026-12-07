@@ -20,7 +20,9 @@ Regulation (EU) 2026/1744**. Details are in
 | Provision | Applies from |
 | --- | --- |
 | Penalties, Arts. 102–110 | 27 Jul 2026 |
-| Art.50 transparency; GPAI obligations and enforcement | 2 Aug 2026 (unchanged) |
+| General-purpose AI model obligations, Chapter V (Arts. 51–56) | 2 Aug 2025 (unchanged; Art.113(b)) |
+| Commission fines on GPAI providers, Art.101 | 2 Aug 2026 (unchanged; excepted from Art.113(b), so the general date applies) |
+| Art.50 transparency | 2 Aug 2026 (unchanged) |
 | New Art.5(1)(ba)–(bb) prohibitions + Art.5(1a), (1b) | **2 Dec 2026** |
 | Art.50(2) marking, for systems placed on the market before 2 Aug 2026 (Art.111(4)) | **2 Dec 2026** |
 | High-risk, Chapter III s.1–3: Art.6(2) / Annex III | **2 Dec 2027** |
