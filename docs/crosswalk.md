@@ -43,7 +43,7 @@ Source baseline (manifest `0.8.0`, updated 2026-12-06): ISO/IEC 42001 2023, NIST
 
 | Master Control | ISO/IEC 42001 | NIST AI RMF | EU AI Act | ISO/IEC 27001 | SOC 2 (TSC) | COBIT 2019 | ISO/IEC 27701 | Korea AI Basic Act | Colorado ADMT Act | China GenAI Measures | Colorado Chatbot Safety Act | China Anthropomorphic AI Measures | EU GPAI Code of Practice |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **MC-D5-01** Human oversight of AI systems | `A.9.2` (partial) | `GOVERN-3.2` (partial) | `Art.14` (full) | `—` (none) | `—` (none) | `—` (none) | `7.3.9` (partial) | `Art.34(1)(4)` (full) | `C.R.S. 6-1-1705(1)(a)(II)` (partial) | `—` (none) | `—` (none) | `Art.24` (partial) | `S&S Appendix 1.4(2), M4.2` (partial) |
+| **MC-D5-01** Human oversight of AI systems | `A.9.2` (partial) | `GOVERN-3.2` (partial) | `Art.14` (full) | `—` (none) | `—` (none) | `—` (none) | `7.3.10` (partial) | `Art.34(1)(4)` (full) | `C.R.S. 6-1-1705(1)(a)(II)` (partial) | `—` (none) | `—` (none) | `Art.24` (partial) | `S&S Appendix 1.4(2), M4.2` (partial) |
 | **MC-D5-02** Operator competence and human-AI configuration | `A.9.4` (partial) | `MAP-3.5` (full) | `Art.26` (full) | `7.2` (partial) | `CC1.4` (partial) | `APO07` (partial) | `—` (none) | `—` (none) | `C.R.S. 6-1-1701(15)` (partial) | `—` (none) | `—` (none) | `—` (none) | `—` (none) |
 
 ## D6 — Robustness, accuracy & security

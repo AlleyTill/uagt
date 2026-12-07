@@ -69,14 +69,14 @@ mappings:
     reviewer: "Vinod Dhiman"
   - framework: ISO-IEC-27701
     version: "2019"
-    ref: "7.3.9"
+    ref: "7.3.10"
     label: "Automated decision making"
     relationship: partial
     confidence: low
     rationale: >
-      Clause 7.3.9 addresses PII principals' rights regarding automated decision-making;
+      Clause 7.3.10 addresses PII principals' rights regarding automated decision-making;
       relevant to oversight only for personal-data decisions.
-    reviewer: "Vinod Dhiman"
+    reviewer: "UNREVIEWED"
   - framework: KR-AI-BASIC-ACT
     version: "Act No. 20676 am. 21311"
     ref: "Art.34(1)(4)"
