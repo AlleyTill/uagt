@@ -151,6 +151,7 @@ mappings:
     label: "Systemic risk identification incl. effects on people"
     relationship: partial
     confidence: medium
+    applies_to: [gpai-systemic-risk-provider]
     rationale: >
       Systemic risk identification covers risks to public health, safety, public security,
       fundamental rights and society (S&S Appendix 1.1, used in M2.1), and risk analysis may

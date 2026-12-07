@@ -136,6 +136,7 @@ mappings:
     label: "Framework assessment and assurance"
     relationship: full
     confidence: medium
+    applies_to: [gpai-systemic-risk-provider]
     rationale: >
       Signatories assess the adequacy of their Framework and their adherence to it at least
       every 12 months or sooner on material change, with remediation plans where non-adherence

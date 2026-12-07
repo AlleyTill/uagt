@@ -146,6 +146,7 @@ mappings:
     label: "Model evaluations"
     relationship: full
     confidence: medium
+    applies_to: [gpai-systemic-risk-provider]
     rationale: >
       Signatories conduct at least state-of-the-art model evaluations, including open-ended
       testing, with red-teaming among the example methods (S&S M3.2), meeting the rigour,

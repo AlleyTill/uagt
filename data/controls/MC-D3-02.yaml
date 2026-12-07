@@ -135,6 +135,7 @@ mappings:
     label: "Data curation documented"
     relationship: partial
     confidence: low
+    applies_to: [gpai-model-provider]
     rationale: >
       Element covered: documentation of data curation methods and of measures to detect
       unsuitable data sources.

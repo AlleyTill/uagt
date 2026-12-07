@@ -138,6 +138,7 @@ mappings:
     label: "Qualified evaluation teams"
     relationship: partial
     confidence: low
+    applies_to: [gpai-systemic-risk-provider]
     rationale: >
       Element covered: required competence of model evaluation teams (technical and domain
       expertise).

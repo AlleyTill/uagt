@@ -149,6 +149,7 @@ mappings:
     label: "Serious incident reporting"
     relationship: full
     confidence: high
+    applies_to: [gpai-systemic-risk-provider]
     rationale: >
       S&S Commitment 9 requires tracking, documenting and reporting serious incidents and
       possible corrective measures to the AI Office and, as applicable, national authorities:

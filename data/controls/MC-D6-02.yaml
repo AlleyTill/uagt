@@ -149,6 +149,7 @@ mappings:
     label: "Safety mitigations robust to attack"
     relationship: partial
     confidence: medium
+    applies_to: [gpai-systemic-risk-provider]
     rationale: >
       S&S Commitment 5 requires appropriate safety mitigations along the model lifecycle,
       sufficiently robust under adversarial pressure such as fine-tuning attacks or

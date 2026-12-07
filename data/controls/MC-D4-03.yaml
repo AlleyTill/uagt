@@ -144,6 +144,7 @@ mappings:
     label: "Retention of records"
     relationship: partial
     confidence: low
+    applies_to: [gpai-systemic-risk-provider]
     rationale: >
       Element covered: retention of incident documentation for at least five years, and of
       documentation and key risk-management decisions for 10 years.

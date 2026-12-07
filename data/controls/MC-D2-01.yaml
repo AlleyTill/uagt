@@ -165,6 +165,7 @@ mappings:
     label: "Systemic risk assessment and mitigation"
     relationship: full
     confidence: medium
+    applies_to: [gpai-systemic-risk-provider]
     rationale: >
       Along the model lifecycle, signatories continuously assess systemic risks (lighter-touch
       evaluations at trigger points, post-market monitoring, serious incidents) and run a full

@@ -166,6 +166,7 @@ mappings:
     label: "Downstream provider information"
     relationship: full
     confidence: medium
+    applies_to: [gpai-model-provider]
     rationale: >
       Signatories publish a contact point, give downstream providers the documentation
       intended for them and answer requests for further information within 14 days so they can understand the model and meet their own

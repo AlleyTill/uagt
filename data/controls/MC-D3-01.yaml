@@ -135,6 +135,7 @@ mappings:
     label: "Training-data provenance in model docs"
     relationship: partial
     confidence: medium
+    applies_to: [gpai-model-provider]
     rationale: >
       The Model Documentation (Transparency M1.1, Model Documentation Form) records data
       provenance and how training, testing and validation data were obtained and selected,

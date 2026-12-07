@@ -137,6 +137,7 @@ mappings:
     label: "Systemic risk acceptance criteria"
     relationship: full
     confidence: medium
+    applies_to: [gpai-systemic-risk-provider]
     rationale: >
       S&S M4.1 requires measurable systemic risk tiers (or, where tiers are not suitable and
       the risk is not a specified systemic risk, other acceptance criteria), a justification

@@ -147,6 +147,7 @@ mappings:
     label: "Loss-of-control risk; halt or withdraw"
     relationship: partial
     confidence: low
+    applies_to: [gpai-systemic-risk-provider]
     rationale: >
       Element covered: assessment of loss-of-control risk, and the duty not to release, or
       to restrict, withdraw or recall, the model if risks are not acceptable.

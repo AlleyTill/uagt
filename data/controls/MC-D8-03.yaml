@@ -155,6 +155,7 @@ mappings:
     label: "Whole Code"
     relationship: full
     confidence: high
+    applies_to: [gpai-model-provider, gpai-systemic-risk-provider]
     rationale: >
       The Code is a compliance instrument for general-purpose AI model providers under AI Act
       Arts.53 and 55: model documentation and information to the AI Office and downstream

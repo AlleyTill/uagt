@@ -164,6 +164,7 @@ mappings:
     label: "Information to downstream providers"
     relationship: partial
     confidence: medium
+    applies_to: [gpai-model-provider]
     rationale: >
       Signatories give downstream providers the Model Documentation intended for them
       (including intended uses, acceptable use policy and technical means for integration)

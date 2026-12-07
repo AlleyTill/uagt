@@ -147,6 +147,7 @@ mappings:
     label: "Safety and Security Framework"
     relationship: partial
     confidence: medium
+    applies_to: [gpai-model-provider, gpai-systemic-risk-provider]
     rationale: >
       S&S Commitment 1 requires a state-of-the-art Safety and Security Framework describing
       the systemic-risk management processes, implemented and updated, with a Framework

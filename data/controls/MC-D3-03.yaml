@@ -154,6 +154,7 @@ mappings:
     label: "Bias-detection measures documented"
     relationship: partial
     confidence: low
+    applies_to: [gpai-model-provider]
     rationale: >
       Element covered: documentation of measures to detect identifiable biases in the data.
       The Model Documentation Form asks for any measures to detect identifiable biases in the

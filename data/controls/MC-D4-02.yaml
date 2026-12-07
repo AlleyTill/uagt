@@ -142,6 +142,7 @@ mappings:
     label: "Model Documentation"
     relationship: full
     confidence: high
+    applies_to: [gpai-model-provider]
     rationale: >
       Transparency M1.1 requires documentation of at least the Model Documentation Form
       contents (architecture, design specifications, training process and rationale, data,

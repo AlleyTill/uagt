@@ -152,6 +152,7 @@ mappings:
     label: "Security mitigations"
     relationship: partial
     confidence: medium
+    applies_to: [gpai-systemic-risk-provider]
     rationale: >
       Element covered: protection of the model and its infrastructure against unauthorised
       release, access and model theft (C6), plus robustness to adversarial manipulation (M5.1).

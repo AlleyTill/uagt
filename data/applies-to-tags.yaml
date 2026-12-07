@@ -10,6 +10,8 @@
 # - `all-organisations` means "applies to whoever adopts the framework" and is exclusive:
 #   it cannot be combined with other tags (the build checks this).
 # - Tags mean "applies to", not "is": one organisation can hold several roles.
+# - Tags follow the provisions cited in `ref`, not related provisions named only in the rationale.
+#   A ref that cites provisions with different reach carries every tag that any of them needs.
 # - `kind` is `role` (a party with duties) or `scope` (a class that covers everyone).
 # - `implies` lists tags that always hold when this one does, so counts can avoid double
 #   counting (a systemic-risk provider is also a general-purpose model provider).

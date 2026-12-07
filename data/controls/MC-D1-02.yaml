@@ -156,6 +156,7 @@ mappings:
     label: "Systemic risk responsibility allocation"
     relationship: partial
     confidence: medium
+    applies_to: [gpai-model-provider, gpai-systemic-risk-provider]
     rationale: >
       S&S M8.1 requires clearly defined responsibilities for managing systemic risk across all
       levels of the organisation (oversight, ownership, support and monitoring, assurance),

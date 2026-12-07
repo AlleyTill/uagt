@@ -156,6 +156,7 @@ mappings:
     label: "Post-market monitoring"
     relationship: full
     confidence: medium
+    applies_to: [gpai-systemic-risk-provider]
     rationale: >
       S&S M3.5 requires post-market monitoring of the model's capabilities, propensities,
       affordances and effects, using methods such as user feedback, reporting channels, bug

@@ -163,6 +163,7 @@ mappings:
     label: "Unsuitable-data detection documented"
     relationship: partial
     confidence: low
+    applies_to: [gpai-model-provider]
     rationale: >
       Element covered: documentation of measures to detect unsuitable data sources,
       including personal data that would lead to unlawful processing.

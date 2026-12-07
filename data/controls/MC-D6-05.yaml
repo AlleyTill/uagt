@@ -165,6 +165,7 @@ mappings:
     label: "Model specification; output safeguards"
     relationship: partial
     confidence: medium
+    applies_to: [gpai-model-provider, gpai-systemic-risk-provider]
     rationale: >
       The Model Report must specify how the model is intended to operate, including its
       principles, how it prioritises instructions, topics it refuses and its system prompt
