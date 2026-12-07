@@ -131,7 +131,7 @@ mappings:
     reviewer: "PENDING REVIEW"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
-    ref: "Transparency M1.1"
+    ref: "Transparency M1.1; Copyright M1.2-M1.3"
     label: "Training-data provenance in model docs"
     relationship: partial
     confidence: medium

@@ -143,7 +143,7 @@ mappings:
     reviewer: "PENDING REVIEW"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
-    ref: "S&S C1"
+    ref: "S&S C1; Copyright M1.1"
     label: "Safety and Security Framework"
     relationship: partial
     confidence: medium
