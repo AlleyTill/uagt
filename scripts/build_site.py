@@ -75,6 +75,8 @@ PAGE = """<!doctype html>
   .rel-none {{ color: var(--none); }} .rel-superset {{ color: var(--superset); }}
   .rel-subset {{ color: var(--subset); }}
   .rationale {{ color: var(--muted); max-width: 38rem; }}
+  .rationale details {{ margin-top: .35rem; }}
+  .rationale summary {{ cursor: pointer; }}
   .empty {{ padding: 2rem 0; color: var(--muted); }}
   footer {{ padding: 1.5rem clamp(1rem, 4vw, 3rem); border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }}
   a {{ color: var(--accent); }}
@@ -174,6 +176,13 @@ PAGE = """<!doctype html>
 
   function esc(s) {{ const d = document.createElement("div"); d.textContent = s; return d.innerHTML; }}
 
+  // One-sentence summary shown in the table; the full text sits in an expandable section.
+  function summary(t) {{
+    const m = t.match(/^(.*?\\.)\\s+(?=[A-Z(])/);
+    const first = m ? m[1] : t;
+    return first.length <= 220 ? first : first.slice(0, 220).replace(/\\s+\\S*$/, "") + "…";
+  }}
+
   function render() {{
     const q = sel("q").value.trim().toLowerCase();
     const dom = sel("domain").value, fw = sel("framework").value, rel = sel("relationship").value;
@@ -210,7 +219,8 @@ PAGE = """<!doctype html>
         <td>${{r.ref ? `<code>${{esc(r.ref)}}</code>` : "—"}}</td>
         <td><span class="rel rel-${{esc(r.relationship)}}">${{esc(r.relationship)}}</span></td>
         <td>${{esc(r.confidence)}}</td>
-        <td class="rationale">${{esc(r.rationale)}}</td>
+        <td class="rationale">${{esc(summary(r.rationale))}}${{summary(r.rationale) !== r.rationale
+          ? `<details><summary>${{/Judgement call/.test(r.rationale) ? "Full reasoning (includes a judgement call)" : "Full reasoning"}}</summary><p>${{esc(r.rationale)}}</p></details>` : ""}}</td>
       </tr>`).join("");
 
     sel("empty").hidden = rows.length > 0;
