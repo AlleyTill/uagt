@@ -151,3 +151,29 @@ def test_oscal_catalog_shape():
     assert n_controls == len(CONTROLS)
     ids = {ctrl["id"] for g in cat["groups"] for ctrl in g["controls"]}
     assert ids == {c["id"].lower() for c in CONTROLS}
+
+
+# --- applies_to tags (optional field on a mapping) --------------------------
+
+def test_applies_to_tag_file_is_well_formed():
+    tags = bt.load_yaml(bt.APPLIES_TO_PATH)["tags"]
+    ids = [t["id"] for t in tags]
+    assert len(ids) == len(set(ids)), "duplicate applies_to tag ids"
+    for t in tags:
+        assert t["label"] and t["description"], f"{t['id']} needs a label and description"
+
+
+def test_validator_flags_unknown_applies_to_tag():
+    bad = _bad()
+    bad["mappings"][0]["applies_to"] = ["not-a-real-tag"]
+    problems = bt.validate([bad], MANIFEST)
+    assert any("applies_to" in p for p in problems)
+
+
+def test_validator_accepts_known_applies_to_tag_and_exports_it():
+    good = _bad()
+    good["mappings"][0]["applies_to"] = ["gpai-model-provider", "high-risk-ai-provider"]
+    assert bt.validate([good], MANIFEST) == []
+    rows = bt.build_rows([good])
+    assert rows[0]["applies_to"] == "gpai-model-provider; high-risk-ai-provider"
+    assert rows[1]["applies_to"] == ""

@@ -5,7 +5,15 @@
   "description": "A single normalized Master Control and its mappings out to the source frameworks. One file per control under data/controls/.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "title", "domain", "objective", "principle", "evidence", "mappings"],
+  "required": [
+    "id",
+    "title",
+    "domain",
+    "objective",
+    "principle",
+    "evidence",
+    "mappings"
+  ],
   "properties": {
     "id": {
       "type": "string",
@@ -46,52 +54,100 @@
       "type": "array",
       "description": "Traceability spine, forward link: evidence/assurance artefacts that demonstrate this control (evidence-&-assurance layer).",
       "minItems": 1,
-      "items": { "type": "string", "minLength": 2, "maxLength": 120 }
+      "items": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 120
+      }
     },
     "mappings": {
       "type": "array",
       "description": "One mapping per source-framework reference. FR1 requires all three frameworks represented.",
       "minItems": 1,
-      "items": { "$ref": "#/$defs/mapping" }
+      "items": {
+        "$ref": "#/$defs/mapping"
+      }
     }
   },
   "$defs": {
     "mapping": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["framework", "version", "relationship", "confidence", "rationale", "reviewer"],
+      "required": [
+        "framework",
+        "version",
+        "relationship",
+        "confidence",
+        "rationale",
+        "reviewer"
+      ],
       "properties": {
         "framework": {
           "type": "string",
-          "enum": ["ISO-IEC-42001", "NIST-AI-RMF", "EU-AI-ACT", "ISO-IEC-27001", "SOC-2", "COBIT-2019", "ISO-IEC-27701", "KR-AI-BASIC-ACT", "US-CO-ADMT", "CN-GENAI", "US-CO-CHATBOT", "CN-ANTHRO", "EU-GPAI-COP"]
+          "enum": [
+            "ISO-IEC-42001",
+            "NIST-AI-RMF",
+            "EU-AI-ACT",
+            "ISO-IEC-27001",
+            "SOC-2",
+            "COBIT-2019",
+            "ISO-IEC-27701",
+            "KR-AI-BASIC-ACT",
+            "US-CO-ADMT",
+            "CN-GENAI",
+            "US-CO-CHATBOT",
+            "CN-ANTHRO",
+            "EU-GPAI-COP"
+          ]
         },
         "version": {
           "type": "string",
           "description": "Must match the pinned version in data/source-manifest.yaml (checked in CI)."
         },
         "ref": {
-          "type": ["string", "null"],
+          "type": [
+            "string",
+            "null"
+          ],
           "description": "Clause / Annex control / Article identifier. Null only when relationship is 'none'.",
           "maxLength": 40
         },
         "label": {
-          "type": ["string", "null"],
+          "type": [
+            "string",
+            "null"
+          ],
           "description": "Short label for the referenced item. Never the verbatim standard text.",
           "maxLength": 160
         },
         "relationship": {
           "type": "string",
           "description": "Nature of correspondence between the Master Control and this reference.",
-          "enum": ["full", "partial", "superset", "subset", "none"]
+          "enum": [
+            "full",
+            "partial",
+            "superset",
+            "subset",
+            "none"
+          ]
         },
         "confidence": {
           "type": "string",
-          "enum": ["high", "medium", "low"]
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ]
         },
         "applies_to": {
-          "type": ["string", "null"],
-          "maxLength": 120,
-          "description": "Optional. Who or what the cited provision applies to (for example a role, a model class or a sector), when narrower than the framework as a whole. Omit or leave null when it applies generally."
+          "type": "array",
+          "maxItems": 3,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Optional. Ids from data/applies-to-tags.yaml saying who or what the cited provision applies to, when narrower than the framework as a whole. Omit when it applies generally. Checked against the tag list by the build."
         },
         "rationale": {
           "type": "string",
@@ -105,13 +161,26 @@
       "allOf": [
         {
           "if": {
-            "properties": { "relationship": { "const": "none" } }
+            "properties": {
+              "relationship": {
+                "const": "none"
+              }
+            }
           },
           "else": {
-            "required": ["ref", "label"],
+            "required": [
+              "ref",
+              "label"
+            ],
             "properties": {
-              "ref": { "type": "string", "minLength": 1 },
-              "label": { "type": "string", "minLength": 1 }
+              "ref": {
+                "type": "string",
+                "minLength": 1
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              }
             }
           }
         }

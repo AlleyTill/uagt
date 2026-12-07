@@ -33,6 +33,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTROLS_DIR = ROOT / "data" / "controls"
 MANIFEST_PATH = ROOT / "data" / "source-manifest.yaml"
 SCHEMA_PATH = ROOT / "schema" / "control.schema.json"
+APPLIES_TO_PATH = ROOT / "data" / "applies-to-tags.yaml"
 DOCS_DIR = ROOT / "docs"
 BUILD_DIR = ROOT / "build"
 
@@ -89,6 +90,11 @@ def load_controls() -> list[dict]:
     return controls
 
 
+def load_applies_to_tags() -> dict[str, str]:
+    """Return {tag id: label} from data/applies-to-tags.yaml."""
+    return {t["id"]: t["label"] for t in load_yaml(APPLIES_TO_PATH)["tags"]}
+
+
 def validate(controls: list[dict], manifest: dict) -> list[str]:
     """Return a list of human-readable problems. Empty list == valid."""
     problems: list[str] = []
@@ -98,6 +104,7 @@ def validate(controls: list[dict], manifest: dict) -> list[str]:
 
     # Allowed (framework, version) pairs from the pinned manifest.
     allowed_versions = {fw["id"]: fw["version"] for fw in manifest["frameworks"]}
+    applies_to_tags = load_applies_to_tags()
 
     seen_ids: dict[str, str] = {}
     for ctrl in controls:
@@ -127,6 +134,11 @@ def validate(controls: list[dict], manifest: dict) -> list[str]:
         for m in ctrl.get("mappings", []):
             fw = m.get("framework")
             frameworks_present.add(fw)
+            for tag in m.get("applies_to") or []:
+                if tag not in applies_to_tags:
+                    problems.append(
+                        f"{where}: {fw} applies_to '{tag}' is not in data/applies-to-tags.yaml"
+                    )
             if fw in allowed_versions and m.get("version") != allowed_versions[fw]:
                 problems.append(
                     f"{where}: {fw} version '{m.get('version')}' "
@@ -349,7 +361,7 @@ def build_rows(controls: list[dict]) -> list[dict]:
                     "confidence": m["confidence"],
                     "rationale": " ".join((m.get("rationale") or "").split()),
                     "reviewer": m["reviewer"],
-                    "applies_to": m.get("applies_to") or "",  # last, so column positions do not shift
+                    "applies_to": "; ".join(m.get("applies_to") or []),  # tag ids, last so column positions do not shift
                 }
             )
     return rows
