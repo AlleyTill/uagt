@@ -20,7 +20,7 @@ How each framework covers the 28 Master Controls. **Strong** = `full` + `superse
 | China GenAI Measures | 1 | 0 | 18 | 0 | 9 | 0 | 4% |
 | Colorado Chatbot Safety Act | 0 | 0 | 10 | 0 | 18 | 0 | 0% |
 | China Anthropomorphic AI Measures | 1 | 0 | 18 | 0 | 9 | 0 | 4% |
-| EU GPAI Code of Practice | 10 | 0 | 13 | 0 | 5 | 0 | 36% |
+| EU GPAI Code of Practice | 9 | 0 | 14 | 0 | 5 | 0 | 32% |
 
 ## Coverage by domain × framework
 
@@ -33,7 +33,7 @@ Each cell: **strong-coverage controls / total controls** in that domain (strong 
 | D3 — Data governance & quality | 2/4 | 2/4 | 3/4 | 0/4 | 0/4 | 0/4 | 1/4 | 0/4 | 0/4 | 0/4 | 0/4 | 0/4 | 0/4 |
 | D4 — Transparency, documentation & records | 3/4 | 1/4 | 4/4 | 1/4 | 0/4 | 0/4 | 0/4 | 1/4 | 0/4 | 1/4 | 0/4 | 1/4 | 1/4 |
 | D5 — Human oversight & autonomy | 0/2 | 1/2 | 2/2 | 0/2 | 0/2 | 0/2 | 0/2 | 1/2 | 0/2 | 0/2 | 0/2 | 0/2 | 0/2 |
-| D6 — Robustness, accuracy & security | 2/5 | 4/5 | 3/5 | 1/5 | 1/5 | 1/5 | 0/5 | 0/5 | 0/5 | 0/5 | 0/5 | 0/5 | 2/5 |
+| D6 — Robustness, accuracy & security | 2/5 | 4/5 | 3/5 | 1/5 | 1/5 | 1/5 | 0/5 | 0/5 | 0/5 | 0/5 | 0/5 | 0/5 | 1/5 |
 | D7 — Lifecycle monitoring & post-market surveillance | 3/3 | 2/3 | 2/3 | 2/3 | 2/3 | 3/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 3/3 |
 | D8 — Value-chain, third-party & GPAI governance | 2/3 | 2/3 | 2/3 | 1/3 | 1/3 | 1/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 2/3 |
 
