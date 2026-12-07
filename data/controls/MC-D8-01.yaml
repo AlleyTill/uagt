@@ -34,6 +34,7 @@ mappings:
     label: "Responsibilities along the AI value chain"
     relationship: full
     confidence: medium
+    applies_to: [high-risk-ai-provider, high-risk-ai-deployer]
     rationale: >
       Art.25 allocates responsibilities along the AI value chain.
     reviewer: "Vinod Dhiman"
@@ -83,6 +84,7 @@ mappings:
     label: "Deployer information requests to developers"
     relationship: partial
     confidence: low
+    applies_to: [ai-business-operator]
     rationale: >
       Enforcement Decree Art.27 lets a deployer that does not substantially modify a system
       rely on the developer's Art.34(1)(1)-(3) compliance and request information from it.

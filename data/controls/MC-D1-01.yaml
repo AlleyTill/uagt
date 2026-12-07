@@ -35,6 +35,7 @@ mappings:
     label: "Quality management system"
     relationship: partial
     confidence: medium
+    applies_to: [high-risk-ai-provider]
     rationale: >
       Art.17 requires a QMS including a compliance strategy and written policies; broader
       than a single AI policy.
@@ -85,6 +86,7 @@ mappings:
     label: "Private autonomous AI ethics committees"
     relationship: partial
     confidence: low
+    applies_to: [ai-business-operator]
     rationale: >
       Art.28 lets operators set up an AI ethics committee overseeing compliance, safety,
       human-rights research and staff ethics training. It is optional ("may") and the Act

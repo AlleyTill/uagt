@@ -34,6 +34,7 @@ mappings:
     label: "Post-market monitoring by providers"
     relationship: full
     confidence: high
+    applies_to: [high-risk-ai-provider]
     rationale: >
       Art.72 requires a documented post-market monitoring system and plan.
     reviewer: "Vinod Dhiman"
@@ -83,6 +84,7 @@ mappings:
     label: "Risk-management system monitoring safety incidents"
     relationship: partial
     confidence: medium
+    applies_to: [high-compute-ai-operator]
     rationale: >
       Art.32(1)(2) requires a risk-management system that monitors and responds to AI safety
       incidents. It applies only to high-compute systems.

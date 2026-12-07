@@ -35,6 +35,7 @@ mappings:
     label: "Record-keeping"
     relationship: full
     confidence: high
+    applies_to: [high-risk-ai-provider, high-risk-ai-deployer]
     rationale: >
       Art.12 with Art.19 and Art.26(6) requires automatic logging and retention.
     reviewer: "Vinod Dhiman"
@@ -84,6 +85,7 @@ mappings:
     label: "Preparation and retention of documents"
     relationship: partial
     confidence: low
+    applies_to: [high-impact-ai-operator]
     rationale: >
       Art.34(1)(5), with Enforcement Decree Art.27, requires documents to be kept for 5 years.
       There is no automatic event-logging requirement.

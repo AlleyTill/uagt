@@ -34,6 +34,7 @@ mappings:
     label: "Processing of special categories of personal data for bias detection and correction"
     relationship: partial
     confidence: medium
+    applies_to: [ai-system-provider-or-deployer]
     rationale: >
       Art.4a (inserted by Reg. (EU) 2026/1744, replacing deleted Art.10(5)) conditions
       special-category processing for bias detection with safeguards: pseudonymisation, access

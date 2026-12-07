@@ -34,6 +34,7 @@ mappings:
     label: "Risk management system"
     relationship: full
     confidence: high
+    applies_to: [high-risk-ai-provider]
     rationale: >
       Art.9 mandates a continuous, iterative risk-management system for high-risk systems.
     reviewer: "Vinod Dhiman"
@@ -84,6 +85,7 @@ mappings:
     label: "High-impact AI: risk management plan"
     relationship: full
     confidence: medium
+    applies_to: [high-impact-ai-operator]
     rationale: >
       Art.34(1)(1) requires high-impact AI operators to establish and operate a risk
       management plan, with details set by the Enforcement Decree and an MSIT notice. High-

@@ -33,6 +33,7 @@ mappings:
     label: "Data and data governance"
     relationship: full
     confidence: high
+    applies_to: [high-risk-ai-provider]
     rationale: >
       Art.10 requires relevant, sufficiently representative datasets governed for quality.
     reviewer: "Vinod Dhiman"

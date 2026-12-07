@@ -35,6 +35,7 @@ mappings:
     label: "Obligations of providers of high-risk AI systems"
     relationship: partial
     confidence: low
+    applies_to: [high-risk-ai-provider]
     rationale: >
       Art.16 obliges providers to design systems to meet requirements; there is no single
       lifecycle article.
@@ -45,6 +46,7 @@ mappings:
     label: "Prohibited practices: non-consensual intimate material and CSAM"
     relationship: partial
     confidence: medium
+    applies_to: [ai-system-provider-or-deployer]
     rationale: >
       New prohibitions (Reg. (EU) 2026/1744, applicable 2 Dec 2026). Under Art.5(1a)(a)(ii),
       a system for which such generation is a reasonably foreseeable, reproducible outcome is

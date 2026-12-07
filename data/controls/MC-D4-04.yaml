@@ -34,6 +34,7 @@ mappings:
     label: "Transparency obligations for certain AI systems"
     relationship: full
     confidence: high
+    applies_to: [synthetic-content-actor]
     rationale: >
       Art.50 imposes marking/disclosure duties for synthetic media and certain interactions.
     reviewer: "Vinod Dhiman"
@@ -81,6 +82,7 @@ mappings:
     label: "Labelling of generative AI outputs and deepfakes"
     relationship: full
     confidence: high
+    applies_to: [ai-business-operator]
     rationale: >
       Art.31(2) requires generative-AI outputs to be labelled as generated. Art.31(3) requires
       clear notice or labelling of realistic synthetic audio, images or video (with lighter

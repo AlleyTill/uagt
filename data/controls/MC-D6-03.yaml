@@ -35,6 +35,7 @@ mappings:
     label: "Accuracy, robustness and cybersecurity"
     relationship: full
     confidence: high
+    applies_to: [high-risk-ai-provider]
     rationale: >
       Art.15 binds cybersecurity, including resilience to adversarial manipulation.
     reviewer: "Vinod Dhiman"

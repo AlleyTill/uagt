@@ -35,6 +35,7 @@ mappings:
     label: "Risk management system"
     relationship: partial
     confidence: medium
+    applies_to: [high-risk-ai-provider]
     rationale: >
       Art.9 requires judging acceptable residual risk; partial to a standalone tolerance
       control.

@@ -34,6 +34,7 @@ mappings:
     label: "Obligations of deployers of high-risk AI systems"
     relationship: full
     confidence: medium
+    applies_to: [high-risk-ai-deployer]
     rationale: >
       Art.26 requires deployers to assign competent human oversight and use per
       instructions.

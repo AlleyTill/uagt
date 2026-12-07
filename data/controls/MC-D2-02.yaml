@@ -34,6 +34,7 @@ mappings:
     label: "Fundamental rights impact assessment for high-risk AI systems"
     relationship: full
     confidence: high
+    applies_to: [high-risk-ai-deployer]
     rationale: >
       Art.27 mandates a fundamental-rights impact assessment for certain deployers.
     reviewer: "Vinod Dhiman"
@@ -82,6 +83,7 @@ mappings:
     label: "High-impact AI impact assessment"
     relationship: partial
     confidence: high
+    applies_to: [high-impact-ai-operator]
     rationale: >
       Art.35(1) asks operators to endeavour (a best-efforts duty) to assess impacts on
       fundamental rights in advance, reflecting vulnerable groups (amended 2026). Its contents

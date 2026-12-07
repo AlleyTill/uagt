@@ -34,6 +34,7 @@ mappings:
     label: "Human oversight"
     relationship: full
     confidence: high
+    applies_to: [high-risk-ai-provider]
     rationale: >
       Art.14 requires high-risk systems designed for effective human oversight,
       intervention, and stop.
@@ -82,6 +83,7 @@ mappings:
     label: "Human management and supervision of high-impact AI"
     relationship: full
     confidence: medium
+    applies_to: [high-impact-ai-operator]
     rationale: >
       Art.34(1)(4) directly requires human management and supervision of high-impact AI.
     reviewer: "Vinod Dhiman"

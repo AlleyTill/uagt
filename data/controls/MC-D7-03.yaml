@@ -36,6 +36,7 @@ mappings:
     label: "Post-market monitoring by providers"
     relationship: partial
     confidence: medium
+    applies_to: [high-risk-ai-provider]
     rationale: >
       Art.72's monitoring feeds improvement; there is no standalone continual-improvement
       article.

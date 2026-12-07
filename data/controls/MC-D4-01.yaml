@@ -34,6 +34,7 @@ mappings:
     label: "Transparency and provision of information to deployers"
     relationship: full
     confidence: high
+    applies_to: [high-risk-ai-provider]
     rationale: >
       Art.13 requires transparency and instructions for use for deployers.
     reviewer: "Vinod Dhiman"
@@ -83,6 +84,7 @@ mappings:
     label: "Explanation plan for outputs and key criteria"
     relationship: partial
     confidence: medium
+    applies_to: [high-impact-ai-operator]
     rationale: >
       Art.34(1)(2) requires a plan to explain final outputs, their key criteria and the
       training data, where technically feasible. Art.31(1) adds advance notice that a service

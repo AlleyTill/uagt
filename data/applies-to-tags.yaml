@@ -25,10 +25,12 @@ tags:
     description: "Voluntary management standards and general duties that apply to whoever adopts them."
   - id: high-risk-ai-provider
     kind: role
+    implies: [ai-system-provider-or-deployer]
     label: "Providers of high-risk AI systems"
     description: "EU AI Act Chapter III provider duties."
   - id: high-risk-ai-deployer
     kind: role
+    implies: [ai-system-provider-or-deployer]
     label: "Deployers of high-risk AI systems"
     description: "EU AI Act deployer duties, including the fundamental rights impact assessment."
   - id: gpai-model-provider
@@ -72,3 +74,11 @@ tags:
     kind: role
     label: "Providers of anthropomorphic AI interaction services in China"
     description: "China Anthropomorphic AI Interaction Services Measures (CAC Order No. 21)."
+  - id: ai-system-provider-or-deployer
+    kind: role
+    label: "Providers and deployers of AI systems, at any risk level"
+    description: "EU AI Act duties that are not limited to high-risk systems, such as Art.4 (AI literacy), Art.4a and the Art.5 prohibitions."
+  - id: high-compute-ai-operator
+    kind: role
+    label: "Operators of AI above the training-compute threshold"
+    description: "Korea AI Basic Act Art.32 safety duties, which apply above a training-compute threshold set in the Enforcement Decree (10^26 FLOPs, Decree Art.24)."

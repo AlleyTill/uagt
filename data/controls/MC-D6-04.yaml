@@ -34,6 +34,7 @@ mappings:
     label: "Accuracy, robustness and cybersecurity"
     relationship: partial
     confidence: medium
+    applies_to: [high-risk-ai-provider]
     rationale: >
       Art.15 implies testing of accuracy/robustness; formal conformity testing sits in
       Art.43.
@@ -84,6 +85,7 @@ mappings:
     label: "Verification and certification of high-impact AI"
     relationship: partial
     confidence: low
+    applies_to: [high-impact-ai-operator]
     rationale: >
       Art.30(3) asks operators to strive to obtain verification or certification before
       providing high-impact AI. This is best-efforts and third-party oriented, not an internal

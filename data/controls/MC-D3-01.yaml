@@ -32,6 +32,7 @@ mappings:
     label: "Data and data governance"
     relationship: full
     confidence: high
+    applies_to: [high-risk-ai-provider]
     rationale: >
       Art.10 requires governance practices covering data collection and origin.
     reviewer: "Vinod Dhiman"
@@ -80,6 +81,7 @@ mappings:
     label: "Explanation plan incl. overview of training data"
     relationship: partial
     confidence: low
+    applies_to: [high-impact-ai-operator]
     rationale: >
       Art.34(1)(2) requires explaining an overview of the training data used, which is
       disclosure of data sources. It imposes no data acquisition or provenance controls.

@@ -34,6 +34,7 @@ mappings:
     label: "AI literacy"
     relationship: partial
     confidence: high
+    applies_to: [ai-system-provider-or-deployer]
     rationale: >
       Art.4 (as replaced by Reg. (EU) 2026/1744) obliges providers and deployers to take
       measures to support the development of staff AI literacy, and expressly does not require

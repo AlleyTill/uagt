@@ -36,6 +36,7 @@ mappings:
     label: "Obligations for providers of general-purpose AI models"
     relationship: full
     confidence: high
+    applies_to: [gpai-model-provider]
     rationale: >
       Art.53 with Art.55 sets binding obligations for GPAI models, including those with
       systemic risk.
@@ -83,6 +84,7 @@ mappings:
     label: "Safety obligations for high-compute AI"
     relationship: partial
     confidence: medium
+    applies_to: [high-compute-ai-operator]
     rationale: >
       Art.32 applies safety duties above a training-compute threshold (Enforcement Decree
       Art.24: 10^26 FLOPs). This is analogous to EU systemic-risk GPAI duties, but with no

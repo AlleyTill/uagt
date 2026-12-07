@@ -34,6 +34,7 @@ mappings:
     label: "Data and data governance"
     relationship: full
     confidence: high
+    applies_to: [high-risk-ai-provider]
     rationale: >
       Art.10 requires examination of datasets in view of possible biases.
     reviewer: "Vinod Dhiman"
@@ -43,6 +44,7 @@ mappings:
     label: "Processing of special categories of personal data for bias detection and correction"
     relationship: partial
     confidence: medium
+    applies_to: [ai-system-provider-or-deployer]
     rationale: >
       Art.4a (inserted by Reg. (EU) 2026/1744) provides the legal basis to process
       special-category data where strictly necessary for bias detection and correction: for

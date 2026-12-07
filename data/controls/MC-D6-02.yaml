@@ -34,6 +34,7 @@ mappings:
     label: "Accuracy, robustness and cybersecurity"
     relationship: full
     confidence: high
+    applies_to: [high-risk-ai-provider]
     rationale: >
       Art.15 binds robustness, including to errors and adversarial conditions.
     reviewer: "Vinod Dhiman"
@@ -83,6 +84,7 @@ mappings:
     label: "Safety obligations for high-compute AI"
     relationship: partial
     confidence: medium
+    applies_to: [high-compute-ai-operator]
     rationale: >
       Art.32(1) requires lifecycle risk identification, assessment and mitigation, plus a
       safety-incident risk system, but only for systems above the compute threshold in

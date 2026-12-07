@@ -34,6 +34,7 @@ mappings:
     label: "Reporting of serious incidents"
     relationship: full
     confidence: high
+    applies_to: [high-risk-ai-provider]
     rationale: >
       Art.73 requires providers to report serious incidents to authorities.
     reviewer: "Vinod Dhiman"
@@ -83,6 +84,7 @@ mappings:
     label: "Submission of safety implementation results"
     relationship: partial
     confidence: low
+    applies_to: [high-compute-ai-operator]
     rationale: >
       Art.32(2) requires submitting implementation results to MSIT, and Art.40(3) lets MSIT
       order suspension or correction. There is no general serious-incident reporting duty.
