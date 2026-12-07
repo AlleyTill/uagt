@@ -137,9 +137,11 @@ mappings:
     ref: "Art.13 para.2"
     label: "Crisis intervention"
     relationship: partial
-    confidence: medium
+    confidence: low
     applies_to: [anthropomorphic-service-provider-cn]
     rationale: >
+      Element covered: crisis intervention when a user shows extreme emotion or threatens
+      self-harm, including contacting a guardian or emergency contact (Art.13 para.2).
       Art.13 para.2 requires providers to generate calming content and encourage seeking help
       when a user shows extreme emotion, and to intervene with assistance and contact a
       guardian or emergency contact when a user faces major property loss or explicitly
