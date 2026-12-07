@@ -102,7 +102,7 @@ mappings:
       There is no registration, filing or inventory duty. Deployer records under 6-1-1703
       may include ADMT version identifiers, but that is compliance record-keeping, not an
       inventory of AI systems.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: "GenAI Art.17"
@@ -117,7 +117,7 @@ mappings:
       algorithm filing under the Algorithmic Recommendation Provisions (not mapped). An
       external filing for a subset of services, not an internal inventory. See also Labeling
       Art.12 (labelling materials at filing and assessment).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: null
@@ -128,7 +128,7 @@ mappings:
       No inventory or registration duty. Operators report annually to the Attorney General
       from 1 Jul 2027 (6-1-1710(6)(a)) and state their size tier (Rule 14.3(A)(1)), but that
       is a safety report, not a register of systems (see MC-D7-02).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: "Art.26"
@@ -141,7 +141,7 @@ mappings:
       Provisions (not mapped), with annual verification by the cyberspace authorities, and
       Art.22 requires security-assessment reports to the provincial cyberspace authority.
       Registration with the authority, not an internal inventory, so partial.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: null
@@ -155,4 +155,4 @@ mappings:
       policy document and a report (Safety and Security chapter: providers of models with
       systemic risk only); registration of the model is an AI Act duty (notification under
       Art.52), not a Code measure, and there is no internal inventory.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

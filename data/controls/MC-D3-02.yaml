@@ -96,7 +96,7 @@ mappings:
       The Act sets no quality duty for training, validation or test data. Correction of a
       consumer's inaccurate personal data after an adverse outcome (6-1-1705(1)(a)(I))
       concerns individual input records and is mapped under MC-D3-04.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: "GenAI Art.7(4)"
@@ -109,7 +109,7 @@ mappings:
       truthfulness, accuracy, objectivity and diversity. It sets no quality criteria and
       does not address validation or test data. See also GenAI Art.8 (annotation rules,
       annotation quality assessment and sample checks).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: null
@@ -118,7 +118,7 @@ mappings:
     confidence: high
     rationale: >
       The Act does not govern the quality of training, validation or test data.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: "Art.11(2), (5)"
@@ -131,7 +131,7 @@ mappings:
       transparency and reliability of training data, and Art.11(5) routine checks and regular
       optimisation and updating of data. Art.11(4) requires a safety evaluation of synthetic
       training data. Quality-related, but without stated quality criteria.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "Transparency M1.1"
@@ -147,4 +147,4 @@ mappings:
       data is an example safety mitigation (S&S M5.1(1)). It documents what was done (not for
       qualifying open-source models without systemic risk, AI Act Art.53(2)); it sets no
       data-quality requirement. Judgement call: partial rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

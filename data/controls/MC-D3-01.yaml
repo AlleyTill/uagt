@@ -100,7 +100,7 @@ mappings:
       including whether it is sensitive or biometric data under the Colorado Privacy Act.
       This is disclosure of data sources, not control over how data is acquired or a
       provenance trail.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: "GenAI Art.7(1)"
@@ -113,7 +113,7 @@ mappings:
       It governs acquisition but sets no duty to record or track provenance; the recommended
       GB/T 45654-2025 cl.4.1.3 (companion, not mapped) covers source traceability. See also
       GenAI Art.19 para.1 (explaining training-data sources on inspection).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: null
@@ -122,7 +122,7 @@ mappings:
     confidence: high
     rationale: >
       The Act does not govern data acquisition or provenance.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: "Art.11(1)"
@@ -133,7 +133,7 @@ mappings:
     rationale: >
       Art.11(1) requires training data to come from lawful sources and meet legal and value
       requirements. Lawful sourcing, not a provenance trail across the lifecycle.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "Transparency M1.1; Copyright M1.2-M1.3"
@@ -149,4 +149,4 @@ mappings:
       follow robots.txt and other machine-readable rights reservations. Documentation and
       crawling rules, not a provenance trail across the lifecycle; the documentation measures
       do not apply to qualifying open-source models without systemic risk (AI Act Art.53(2)).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

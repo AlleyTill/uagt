@@ -98,7 +98,7 @@ mappings:
       The Act has no labelling or disclosure duty for AI-generated or synthetic content. Its
       notices disclose that ADMT was used in a decision, not that content is artificial.
       Chatbots are regulated separately by HB26-1263, which is not part of this framework.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: "Labeling Arts.4-6"
@@ -121,7 +121,7 @@ mappings:
       surface the marks; partial is arguable because explicit labels are conditional and
       waivable on request (Labeling Art.9). The Labeling Measures have applied since 1 Sep
       2025 (Labeling Art.14).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: "C.R.S. 6-1-1710(2)(a), (3)"
@@ -138,7 +138,7 @@ mappings:
       product without one, or given at the start of each interaction and at least every three
       hours, and in response to prompts (6-1-1710(2)(a)). Rule 11.2 sets the form. It
       discloses the interaction; it does not mark generated content, so partial.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
 
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
@@ -156,7 +156,7 @@ mappings:
       hours of continuous use. Judgement call: full, since it covers both interaction
       disclosure and, by reference to the Labeling Measures, content labelling; the labelling
       detail itself is mapped under CN-GENAI.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: null
@@ -167,4 +167,4 @@ mappings:
       No content-marking or disclosure measure. Watermarks and provenance techniques appear
       only as an example post-market monitoring method (S&S M3.5(9)); marking of synthetic
       content is an AI Act Art.50 duty outside the Code.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

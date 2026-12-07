@@ -104,7 +104,7 @@ mappings:
       human review (where applicable), and information the deployer needs to comply with
       6-1-1704. This is documentation for deployers only; consumer-facing transparency is
       the separate entry below. Scope is limited to covered ADMT in consequential decisions.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-ADMT
     version: "SB26-189 (Sess. Laws 2026, ch. 131) + 4 CCR 904-6 (adopted 19 Nov 2026)"
     ref: "C.R.S. 6-1-1704(1), (3)"
@@ -119,7 +119,7 @@ mappings:
       and content of the adverse-outcome disclosure, with sector examples (Rules 7.2 to
       7.5). This explains the decision, not the system's general operation. Scope is limited
       to covered ADMT in consequential decisions.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: "GenAI Art.10"
@@ -132,7 +132,7 @@ mappings:
       suits, to guide users' understanding and lawful use of the technology, and to prevent
       minors' over-reliance. It does not require instructions for interpreting outputs. See also
       GenAI Art.4(5) (undefined measures to increase transparency).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: "C.R.S. 6-1-1710(5)"
@@ -149,7 +149,7 @@ mappings:
       (6-1-1710(5)); Rule 13.2 looks at controls on profile names, outputs and advertising.
       This keeps users from misreading outputs; it is not information enabling their
       interpretation. Judgement call: partial rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: "Art.15"
@@ -164,7 +164,7 @@ mappings:
       warn of safety risks. Art.12 requires a service agreement and Art.20 advance notice of
       termination. None of these gives information for interpreting outputs. Judgement call:
       partial rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "Transparency M1.2"
@@ -181,4 +181,4 @@ mappings:
       systemic risk, AI Act Art.53(2)). Downstream providers are those integrating the model
       into their AI systems; the information supports integration, not deployers' or end
       users' interpretation of outputs, so partial.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

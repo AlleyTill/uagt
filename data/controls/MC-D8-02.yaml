@@ -118,7 +118,7 @@ mappings:
       notice to the deployer (6-1-1702(1), (1)(e)), deems some insurers compliant, and does
       not apply to HIPAA covered entities (except for employment decisions) or FDA-overseen
       medical devices (6-1-1708).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: "GenAI Art.9 para.2"
@@ -132,7 +132,7 @@ mappings:
       which residual risks must be passed on. See also Labeling Arts.8-9 (labelling terms in
       user agreements; user duties for content without explicit labels); Labeling Art.10 para.1
       (users declare and label what they publish).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: "C.R.S. 6-1-1710(2)(h)(II)"
@@ -148,7 +148,7 @@ mappings:
       patterns in those tools. This gives a responsible downstream party specific controls; it
       does not allocate residual risk to customers generally. Judgement call: partial rather
       than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: "Art.12"
@@ -165,7 +165,7 @@ mappings:
       assessments and filings. Responsibilities set by agreement and given to guardians and
       platforms, not a handoff of residual risk to customers. Judgement call: partial rather
       than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "Transparency M1.2; Copyright M1.4"
@@ -181,4 +181,4 @@ mappings:
       report serious incidents (S&S M9.1(2)). Judgement call: full for the
       provider-to-downstream handoff; the documentation measures do not apply to qualifying
       open-source models without systemic risk (AI Act Art.53(2)).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

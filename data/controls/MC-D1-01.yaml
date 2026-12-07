@@ -104,7 +104,7 @@ mappings:
       to 6-1-1705). SB24-205, which this law repealed and replaced, required deployers to
       implement a risk management policy and program (former 6-1-1703(2)). That duty was not
       carried over.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: null
@@ -119,7 +119,7 @@ mappings:
       2023 S&T Ethics Review Measures Art.4). In-scope activities must go to the unit's
       committee or, where the unit has none or its committee is not competent, to a service
       centre the unit has entrusted (Art.12; centres are set up under Art.11).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: null
@@ -130,7 +130,7 @@ mappings:
       The Act sets no AI policy or governance-framework duty. Its duties are specific
       safeguards and protocols for conversational AI services (6-1-1710(2), (4)), not an
       organisational policy.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: "Art.9"
@@ -143,7 +143,7 @@ mappings:
       for algorithm-mechanism review, science-and-technology ethics review, content
       management, network and data security, and risk plans and emergency response. These are
       safety management systems for the service, not an organisational AI policy, so partial.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "S&S C1; Copyright M1.1"
@@ -158,4 +158,4 @@ mappings:
       documented copyright policy with assigned responsibilities. Both are policies for
       specific risks, the Framework only for providers of models with systemic risk, not an
       organisational AI policy, so partial.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

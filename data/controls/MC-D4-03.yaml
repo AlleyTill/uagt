@@ -102,7 +102,7 @@ mappings:
       years after each consequential decision, which may include version identifiers and
       changelogs (6-1-1703; developers likewise under 6-1-1702(4)). There is no automatic
       event-logging requirement.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: "Labeling Art.9"
@@ -118,7 +118,7 @@ mappings:
       network logs; article number as renumbered by the 2025 amendment, in force 1 Jan 2026;
       outside this framework); Deep Synthesis Provisions Art.16 (not mapped;
       labels plus log retention under other law; Labeling Art.5 cites it for labels only).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: null
@@ -129,7 +129,7 @@ mappings:
       No logging duty. The annual report counts crisis-referral notifications
       (6-1-1710(6)(a)(I)), which implies some record of them, but the Act does not require
       event logs.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: "Art.10 para.1"
@@ -142,7 +142,7 @@ mappings:
       Cybersecurity Law, not mapped), and Art.24 to keep records when handling major safety
       risks. Log retention by reference to other law, not lifetime event logging of the AI
       system.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "S&S M9.4, M10.1"
@@ -159,4 +159,4 @@ mappings:
       inputs and outputs is only an example monitoring method (S&S M3.5). Record retention
       (Safety and Security chapter: providers of models with systemic risk only), not
       automatic event logging. Judgement call: partial rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

@@ -105,7 +105,7 @@ mappings:
       developer instructions, to the extent possible, on the reasoning and primary factors
       behind an output. It covers only review of adverse decisions on request, not operators
       generally.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: null
@@ -117,7 +117,7 @@ mappings:
       interface. GenAI Art.10 requires providers to guide users and to prevent minors'
       over-reliance on or addiction to the service, which concerns end users, not operators
       overseeing the system.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: null
@@ -128,7 +128,7 @@ mappings:
       The Act does not address the competence of people overseeing the system. Its rules on
       how the service interacts with users (disclosure, engagement rewards, emotional
       dependence) are credited under MC-D4-04 and MC-D6-05.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: null
@@ -141,7 +141,7 @@ mappings:
       is a control for end users, credited under MC-D6-05, and the minors' mode and guardian
       tools (Art.14 para.2) under MC-D8-02, as CN-GENAI and US-CO-CHATBOT treat user-facing
       interaction rules.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: null
@@ -152,4 +152,4 @@ mappings:
       The Code does not address the competence of people overseeing AI systems or the
       configuration of human-AI interaction; the model specification in the Model Report (S&S
       M7.1(4)) describes intended model behaviour, not operators.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

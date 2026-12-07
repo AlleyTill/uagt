@@ -110,7 +110,7 @@ mappings:
       (6-1-1309), and gives consumers a right to opt out of profiling in furtherance of
       decisions with legal or similarly significant effects (6-1-1306(1)(a)(I)(C)) (outside
       part 17; not mapped).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: "GenAI Art.17"
@@ -128,7 +128,7 @@ mappings:
       or when functions are added, and on listed changes, incidents or official notice) and
       content. Judgement call: partial rather than none. See also GB/T 45654-2025 Annex B
       (recommended companion, not mapped).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: "C.R.S. 6-1-1710(2)(c)-(d)"
@@ -149,7 +149,7 @@ mappings:
       periodic testing, monitoring and prompt remediation. This treats named harms; it is
       not a general, documented risk-assessment process. Judgement call: partial rather than
       none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: "Art.10 para.1"
@@ -165,7 +165,7 @@ mappings:
       plans, and Art.24 restriction or suspension on major risks. Close to a lifecycle risk
       process but not specified as a documented, repeatable method. Judgement call: partial;
       full is arguable.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "S&S C2-C6, M1.2, M4.2"
@@ -181,4 +181,4 @@ mappings:
       (M4.2) (S&S M1.2). Judgement call: full as a documented, repeatable risk process; partial is
       arguable because it covers systemic risks only (Safety and Security chapter: providers
       of models with systemic risk only).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

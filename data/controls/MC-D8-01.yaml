@@ -109,7 +109,7 @@ mappings:
       third parties that run covered ADMT for them (Rule 4.3(B)). With the
       developer-to-deployer information duties in 6-1-1702 this is a value-chain allocation,
       not a supplier-governance process.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: "GenAI Art.7(1)"
@@ -123,7 +123,7 @@ mappings:
       GenAI Art.7(1) requires providers to use data and foundation models with lawful
       sources, which reaches third-party components. There is no wider
       supplier-governance duty. Judgement call: partial rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: null
@@ -135,7 +135,7 @@ mappings:
       service to a consumer (6-1-1701(15.5)(a)(II)), which can include a service another party
       developed, so the duties fall on the offering party, but the Act does not govern
       suppliers or components.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
 
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
@@ -146,7 +146,7 @@ mappings:
     rationale: >
       No supplier governance. Art.25 puts review duties on app stores and other distribution
       platforms, which are downstream of the provider.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: null
@@ -158,4 +158,4 @@ mappings:
       depends on (Transparency M1.1), and the copyright measures also apply to crawlers used
       on a signatory's behalf (Copyright M1.2-M1.3), but suppliers and components are not
       governed.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

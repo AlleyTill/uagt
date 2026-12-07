@@ -101,7 +101,7 @@ mappings:
       deployers (6-1-1702(4)). With the 6-1-1702(1) documentation this covers
       deployer-facing information, not full technical documentation of how the system was
       built and tested.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: "GenAI Art.19 para.1"
@@ -116,7 +116,7 @@ mappings:
       and types of training data, annotation rules and algorithm mechanisms, with technical
       and data support. A duty to explain on request, not standing technical documentation.
       Judgement call: partial rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: null
@@ -128,7 +128,7 @@ mappings:
       were evaluated and tested as evidence of what was technically feasible, and the annual
       report describes protocols (6-1-1710(6)(a)(II)-(III)), but neither requires
       documentation of how the system was developed.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: null
@@ -139,7 +139,7 @@ mappings:
       No technical-documentation duty. The security-assessment report (Art.22) and algorithm
       filing (Art.26) go to regulators; neither is technical documentation of how the system
       was developed.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "Transparency M1.1"
@@ -154,4 +154,4 @@ mappings:
       open-source models without systemic risk, AI Act Art.53(2)); S&S M10.1 adds detailed
       descriptions of architecture, integration, evaluations and safety mitigations for
       systemic-risk models.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

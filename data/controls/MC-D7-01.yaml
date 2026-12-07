@@ -109,7 +109,7 @@ mappings:
       which must specify, to the extent possible, methods for the deployer to monitor the
       covered ADMT, including collecting aggregate data (Rule 5.2.D.2). No one is required
       to monitor the system in operation. Judgement call: partial rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: "GenAI Art.15"
@@ -124,7 +124,7 @@ mappings:
       response times. It surfaces issues in operation but is not a monitoring plan. See also
       GenAI Art.14 para.1 (acting on unlawful content once discovered; no monitoring duty as
       such). Judgement call: partial rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: "C.R.S. 6-1-1710(4)"
@@ -141,7 +141,7 @@ mappings:
       whether operators monitor for prohibited outputs and act on user reports (Rules
       12.3(A)(7), 12.4(A)(3), (5)). Limited to these harms; no general post-deployment
       monitoring plan. Judgement call: partial rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: "Art.13 para.1"
@@ -155,7 +155,7 @@ mappings:
       strengthened security monitoring and prompt correction of system deviations; Art.18
       para.2 requires reacting to signs of over-dependence. Monitoring duties without a stated
       monitoring plan.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "S&S M3.5"
@@ -173,4 +173,4 @@ mappings:
       standing in for a monitoring plan. Judgement call: full; partial is arguable because
       there is no separate monitoring plan and it serves systemic-risk assessment only (Safety
       and Security chapter: providers of models with systemic risk only).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

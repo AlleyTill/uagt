@@ -114,7 +114,7 @@ mappings:
       documentation, and Rule 4.2(D) confirms that a party whose non-covered ADMT is
       integrated without its knowledge is not a developer; these are documentation duties,
       not model-level ones.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: null
@@ -127,7 +127,7 @@ mappings:
       a public service is excluded (GenAI Art.2 para.3). GenAI Art.7(1) and (2) bind the
       provider's training-data activity and set no documentation or copyright-policy duty. None
       of the three instruments sets a model-level regime.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: null
@@ -139,7 +139,7 @@ mappings:
       behind them. A service built on a general-purpose model is covered as a service; a tool
       primarily designed and marketed for developers or researchers is excluded
       (6-1-1701(3.5)(b)(I)).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: null
@@ -150,7 +150,7 @@ mappings:
       The Measures regulate the emotional-interaction service, not general-purpose models. The
       training-data rules apply to the provider's own pre-training and fine-tuning (Art.11;
       credited under MC-D3).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "Transparency; S&S C1-C10"
@@ -168,4 +168,4 @@ mappings:
       demonstrate compliance but is not conclusive evidence of it. The Transparency measures
       do not apply to qualifying open-source models without systemic risk (AI Act
       Art.53(2)).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

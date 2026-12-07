@@ -99,7 +99,7 @@ mappings:
     confidence: medium
     rationale: >
       The Act sets no performance-evaluation, audit or continual-improvement requirement.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: null
@@ -109,7 +109,7 @@ mappings:
     rationale: >
       The three instruments set no performance-evaluation, audit or continual-improvement
       requirement for a management system.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: null
@@ -118,7 +118,7 @@ mappings:
     confidence: medium
     rationale: >
       No management-system evaluation, audit or improvement duty.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: null
@@ -130,7 +130,7 @@ mappings:
       audits of minors' personal-information processing (credited under MC-D3-04), and Art.27
       has provincial authorities review assessment reports each year; neither evaluates the
       provider's AI management system.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "S&S M1.3, M8.1"
@@ -146,4 +146,4 @@ mappings:
       supervisory management body (S&S M8.1). Judgement call: full for the systemic-risk
       framework; partial is arguable because it covers that framework only (Safety and
       Security chapter: providers of models with systemic risk only).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

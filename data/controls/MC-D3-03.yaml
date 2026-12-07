@@ -113,7 +113,7 @@ mappings:
       discrimination under state anti-discrimination laws such as the Colorado
       Anti-Discrimination Act (6-1-1707(1)), where they allocate fault between developers and
       deployers, limit developer liability and void certain indemnities.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: "GenAI Art.4(2)"
@@ -127,7 +127,7 @@ mappings:
       provision. There is no duty to examine datasets for bias or representativeness. GenAI
       Art.4 binds both providers and users of the service. See also GenAI Art.7(4)
       (training-data diversity).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: null
@@ -136,7 +136,7 @@ mappings:
     confidence: high
     rationale: >
       The Act does not address dataset representativeness or bias.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: "Art.11(3)"
@@ -151,7 +151,7 @@ mappings:
       adversarial training, to improve the safety of generated content. Diversity for safety,
       not an examination of representativeness or bias. Judgement call: partial rather than
       none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "Transparency M1.1"
@@ -166,4 +166,4 @@ mappings:
       risk identification (S&S Appendix 1.1). Disclosure of existing measures (not for
       qualifying open-source models without systemic risk, AI Act Art.53(2)), not a duty to
       examine or mitigate bias. Judgement call: partial rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

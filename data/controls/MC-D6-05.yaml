@@ -114,7 +114,7 @@ mappings:
       The Act sets no design or development process duty. SB24-205's developer duty of
       reasonable care against algorithmic discrimination (former 6-1-1702(1)) was repealed
       by this law and not reenacted.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: "GenAI Art.4(2)"
@@ -129,7 +129,7 @@ mappings:
       training-data selection, model generation and optimisation, and service provision. One
       risk only, not a documented design and development process. GenAI Art.4 binds both
       providers and users of the service. Judgement call: partial rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: "C.R.S. 6-1-1710(2)(b), (2)(d), (5)"
@@ -147,7 +147,7 @@ mappings:
       licensed-professional equivalence (6-1-1710(5)). Rule 9.2 treats anthropomorphic and
       sycophantic design as signs that a service simulates companionship. Specific
       prohibitions, not a design-and-development process.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
 
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
@@ -163,7 +163,7 @@ mappings:
       psychology or inducing addiction a service goal (Art.10 para.2); may not obstruct exit
       (Art.19); and may not offer virtual-relative or virtual-partner services to minors
       (Art.14 para.1). Specific design limits, not a design-and-development process.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "S&S M7.1(4), Copyright M1.4"
@@ -180,4 +180,4 @@ mappings:
       decision rationale (Transparency M1.1) (not for qualifying open-source models without
       systemic risk, AI Act Art.53(2)). Design documentation and specific safeguards, not a
       design-and-development process.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

@@ -100,7 +100,7 @@ mappings:
       No risk tolerance or acceptance criteria are required. The SB24-205 risk management
       policy and program (former 6-1-1703(2)) was repealed by this law and not replaced, so
       there is no risk process for acceptance criteria to attach to.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: null
@@ -111,7 +111,7 @@ mappings:
       The three instruments set no risk tolerance or residual-risk acceptance criteria. GenAI
       Art.3 states the State's policy of inclusive, prudent, classified and graded supervision;
       it imposes no duty on providers.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: null
@@ -120,7 +120,7 @@ mappings:
     confidence: high
     rationale: >
       The Act sets no risk tolerance or acceptance criteria.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: null
@@ -131,7 +131,7 @@ mappings:
       No risk tolerance or acceptance criteria. Art.10 para.2 bars service goals such as
       replacing social interaction, controlling users' psychology or inducing addiction; those
       are prohibitions, not acceptance criteria (credited under MC-D6-05).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "S&S C4 (M4.1-M4.2)"
@@ -147,4 +147,4 @@ mappings:
       acceptable, otherwise restricting, withdrawing or mitigating. Judgement call: full for
       systemic risk; partial is arguable for the same scope reason (Safety and Security
       chapter: providers of models with systemic risk only).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

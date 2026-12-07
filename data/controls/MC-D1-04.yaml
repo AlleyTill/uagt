@@ -101,7 +101,7 @@ mappings:
       The Act sets no AI-literacy or general training duty. Its only training element is
       that the person conducting meaningful human review must be trained to do it
       (6-1-1701(15)(b)); that is mapped under MC-D5-02, not here.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: null
@@ -113,7 +113,7 @@ mappings:
       requires providers to give data annotators necessary training, but its stated aim is the
       annotators' awareness of and compliance with the law, not AI competence, and it
       covers one role only. Judgement call: none rather than partial.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: null
@@ -122,7 +122,7 @@ mappings:
     confidence: high
     rationale: >
       The Act sets no AI literacy or training duty for personnel.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: null
@@ -132,7 +132,7 @@ mappings:
     rationale: >
       No training or literacy duty for personnel. Art.7 has the state promote public awareness
       and AI literacy; Art.9 requires staff matched to the service but not their training.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "S&S Appendix 3.4"
@@ -150,4 +150,4 @@ mappings:
       Competence for specific roles (Safety and Security chapter: providers of models with
       systemic risk only), not AI literacy for personnel generally. Judgement call: partial
       rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

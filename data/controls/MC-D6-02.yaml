@@ -99,7 +99,7 @@ mappings:
     rationale: >
       The Act sets no robustness or safety requirement. It regulates disclosure and consumer
       rights around decisions, not the system's technical behaviour.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: "GenAI Art.13"
@@ -114,7 +114,7 @@ mappings:
       that users can use it normally. An operating duty: it reaches faults that interrupt the
       service, but not errors in outputs, drift or adversarial conditions, and it sets no
       robustness measures. Judgement call: partial rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: "C.R.S. 6-1-1710(2)(c)-(f), (4)"
@@ -131,7 +131,7 @@ mappings:
       explicit sexual conduct with a minor (6-1-1710(2)(c)-(f)). Rule 12.4(A)(2) looks at
       whether safeguards stay effective after model updates and in prolonged conversations.
       Safety against named harms, not robustness to errors, faults or drift generally.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: "Art.13 para.2"
@@ -149,7 +149,7 @@ mappings:
       and Art.10 para.2 requires over-dependence early warning and mental-health protection
       capabilities. Safety against named harms, not robustness to errors, faults or drift
       generally.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "S&S C5 (M5.1)"
@@ -163,4 +163,4 @@ mappings:
       jailbreaking (M5.1), with examples from data filtering to input and output filtering and
       staged access. Aimed at systemic risks (Safety and Security chapter: providers of models
       with systemic risk only), not robustness to errors, faults or drift generally.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

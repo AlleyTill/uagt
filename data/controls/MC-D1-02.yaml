@@ -112,7 +112,7 @@ mappings:
       a third party's covered ADMT keeps all deployer obligations (Rule 4.3(A)). These
       assign accountability at specific points, not a roles-and-responsibilities framework.
       Judgement call: partial rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: "GenAI Art.9 para.1"
@@ -127,7 +127,7 @@ mappings:
       responsibilities and network information security obligations, and a personal-information
       handler's where personal information is involved. It fixes where legal accountability for
       the service lies but assigns no internal roles. Judgement call: partial rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: null
@@ -139,7 +139,7 @@ mappings:
       available, or offers to consumers, a conversational AI service (6-1-1701(15.5)(a)); an
       app store or search engine is not an operator solely because it provides access
       (6-1-1701(15.5)(b)). It does not require internal roles or lines of accountability.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: "Art.9"
@@ -154,7 +154,7 @@ mappings:
       content-management measures and staff matched to the service's type, scale and users.
       Art.29 lets regulators summon the legal representative or principal person in charge. No
       allocation of internal roles beyond that. Judgement call: partial rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "S&S C8 (M8.1-8.3); Copyright M1.1"
@@ -171,4 +171,4 @@ mappings:
       roles cover managing systemic risk only (Safety and Security chapter: providers of
       models with systemic risk only), allocated as suits the signatory's governance
       structure, with assurance providers only if available.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

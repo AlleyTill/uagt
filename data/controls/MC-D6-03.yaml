@@ -104,7 +104,7 @@ mappings:
       integrity of cybersecurity, fraud-prevention, anti-money-laundering,
       counter-terrorist-financing or economic-sanctions compliance programmes required by
       law (6-1-1704(7)).
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: "GenAI Art.13"
@@ -123,7 +123,7 @@ mappings:
       1 Jan 2026) and Network Data Security Management Regulations Art.19
       (training-data security). See also GB/T 45654-2025 (recommended companion, not mapped).
       Judgement call: partial rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: null
@@ -134,7 +134,7 @@ mappings:
       No cybersecurity duty for the service. Rule 12.5(D) requires reasonable data security
       for personal data retained under Rules 9-14, and Rule 10.2(B)(9) asks for measures to
       detect fraudulent age information; neither protects the AI system against attack.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: "Art.11(2), (6)"
@@ -148,7 +148,7 @@ mappings:
       control for interaction data, and Art.9 network and data security systems. Adversarial
       manipulation is addressed through data; resilience of the deployed system is not
       addressed as such.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "S&S C6, M5.1"
@@ -174,4 +174,4 @@ mappings:
       but not resilience to failures or availability. Separately, models less capable than an
       openly released model are exempt from C6, a limit on which models are covered (Safety
       and Security chapter: providers of models with systemic risk only), not on content.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"

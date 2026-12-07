@@ -103,7 +103,7 @@ mappings:
       from assisting the review (8.7(C)(5)) and puts on the deployer the burden of showing
       review is not commercially reasonable (8.7(E)(3)). This is after-the-fact review on
       request, not oversight during operation or a stop capability.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     ref: null
@@ -115,7 +115,7 @@ mappings:
       requires stopping generation and transmission of unlawful content once found, which is a
       content-handling duty triggered by the content, not a means for people to interpret,
       intervene in or stop the system in use. Judgement call: none rather than partial.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: US-CO-CHATBOT
     version: "HB26-1263 (Sess. Laws 2026, ch. 208) + 4 CCR 904-6 Rules 9-14 (adopted 19 Nov 2026)"
     ref: null
@@ -127,7 +127,7 @@ mappings:
       procedures for repeated or severe crisis indicators (6-1-1710(4)), and the annual report
       may describe whether and when a situation is elevated to human review (Rule 14.3(A)(3)),
       but human review is not required.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: CN-ANTHRO
     version: "CAC Order No. 21 (2026)"
     ref: "Art.24"
@@ -144,7 +144,7 @@ mappings:
       including contacting a guardian or emergency contact, when a user faces threats to life
       or health. Provider-level intervention and stop, not human oversight of individual
       outputs. Judgement call: partial rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
   - framework: EU-GPAI-COP
     version: "Final, 10 Jul 2025"
     ref: "S&S Appendix 1.4(2), M4.2"
@@ -161,4 +161,4 @@ mappings:
       recall the model (S&S M4.2). Model-level controls (Safety and Security chapter:
       providers of models with systemic risk only), not oversight of a system during use.
       Judgement call: partial rather than none.
-    reviewer: "PENDING REVIEW"
+    reviewer: "UNREVIEWED"
