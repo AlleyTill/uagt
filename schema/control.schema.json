@@ -88,6 +88,11 @@
           "type": "string",
           "enum": ["high", "medium", "low"]
         },
+        "applies_to": {
+          "type": ["string", "null"],
+          "maxLength": 120,
+          "description": "Optional. Who or what the cited provision applies to (for example a role, a model class or a sector), when narrower than the framework as a whole. Omit or leave null when it applies generally."
+        },
         "rationale": {
           "type": "string",
           "minLength": 10

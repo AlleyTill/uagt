@@ -349,6 +349,7 @@ def build_rows(controls: list[dict]) -> list[dict]:
                     "confidence": m["confidence"],
                     "rationale": " ".join((m.get("rationale") or "").split()),
                     "reviewer": m["reviewer"],
+                    "applies_to": m.get("applies_to") or "",  # last, so column positions do not shift
                 }
             )
     return rows
