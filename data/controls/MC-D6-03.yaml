@@ -126,7 +126,7 @@ mappings:
     relationship: none
     confidence: medium
     rationale: >
-      No cybersecurity duty for the service. Rule 12.5(E) requires reasonable data security
+      No cybersecurity duty for the service. Rule 12.5(D) requires reasonable data security
       for personal data retained under Rules 9-14, and Rule 10.2(B)(9) asks for measures to
       detect fraudulent age information; neither protects the AI system against attack.
     reviewer: "PENDING REVIEW"
